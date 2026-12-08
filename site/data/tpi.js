@@ -1,6 +1,6 @@
 /* Tok Pisin — Word Bistro Tasting Menu data file. Not yet checked by a native speaker. */
 WordBistro.addLanguage({
-  code: 'tpi', name: 'Tok Pisin', native: 'Tok Pisin', speech: 'en-US', dir: 'ltr', roman: false, noSpaces: false,
+  code: 'tpi', name: 'Tok Pisin', native: 'Tok Pisin', speech: 'en-PG', dir: 'ltr', roman: false, noSpaces: false,
   level: 'tasting',
   units: [
     { id: 'essentials', title: 'Greetings & Essentials',
