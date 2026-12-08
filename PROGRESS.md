@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**89 / 200 languages live** (10 Full Menu + 79 of 190 Tasting Menu).
+**98 / 200 languages live** (10 Full Menu + 88 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -201,13 +201,13 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `bem` | Bemba 🧪 | Latin | ⏳ to do |
 | `war` | Waray 🧪 | Latin | ⏳ to do |
 | `ban` | Balinese 🧪 | Latin | ⏳ to do |
-| `lt` | Lithuanian | Latin | ⏳ to do |
+| `lt` | Lithuanian | Latin | ✅ live |
 | `jam` | Jamaican Patois 🧪 | Latin | ⏳ to do |
 | `bik` | Central Bikol 🧪 | Latin | ⏳ to do |
-| `sl` | Slovenian | Latin | ⏳ to do |
-| `bs` | Bosnian | Latin | ⏳ to do |
+| `sl` | Slovenian | Latin | ✅ live |
+| `bs` | Bosnian | Latin | ✅ live |
 | `ss` | Swati 🧪 | Latin | ⏳ to do |
-| `gl` | Galician | Latin | ⏳ to do |
+| `gl` | Galician | Latin | ✅ live |
 
 ### Batch 13 ⏳
 
@@ -216,7 +216,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `pam` | Kapampangan 🧪 | Latin | ⏳ to do |
 | `kok` | Konkani 🧪 | Devanagari | ⏳ to do |
 | `mk` | Macedonian | Cyrillic | ⏳ to do |
-| `lv` | Latvian | Latin | ⏳ to do |
+| `lv` | Latvian | Latin | ✅ live |
 | `ay` | Aymara 🧪 | Latin | ⏳ to do |
 | `nd` | Northern Ndebele 🧪 | Latin | ⏳ to do |
 | `nds` | Low German 🧪 | Latin | ⏳ to do |
@@ -231,7 +231,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `yi` | Yiddish 🧪 | Hebrew | ⏳ to do |
 | `sco` | Scots 🧪 | Latin | ⏳ to do |
 | `ve` | Venda 🧪 | Latin | ⏳ to do |
-| `et` | Estonian | Latin | ⏳ to do |
+| `et` | Estonian | Latin | ✅ live |
 | `sc` | Sardinian 🧪 | Latin | ⏳ to do |
 | `quc` | K'iche' 🧪 | Latin | ⏳ to do |
 | `tet` | Tetum 🧪 | Latin | ⏳ to do |
@@ -243,16 +243,16 @@ git add -A && git commit -m "Batch N: ..." && git push
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `eu` | Basque | Latin | ⏳ to do |
+| `eu` | Basque | Latin | ✅ live |
 | `yua` | Yucatec Maya 🧪 | Latin | ⏳ to do |
 | `lb` | Luxembourgish 🧪 | Latin | ⏳ to do |
 | `fj` | Fijian 🧪 | Latin | ⏳ to do |
-| `mt` | Maltese 🧪 | Latin | ⏳ to do |
+| `mt` | Maltese 🧪 | Latin | ✅ live |
 | `sm` | Samoan 🧪 | Latin | ⏳ to do |
 | `fy` | West Frisian 🧪 | Latin | ⏳ to do |
 | `oc` | Occitan 🧪 | Latin | ⏳ to do |
 | `ryu` | Okinawan 🧪 | Japanese kana & kanji | ⏳ to do |
-| `is` | Icelandic | Latin | ⏳ to do |
+| `is` | Icelandic | Latin | ✅ live |
 
 ### Batch 16 ⏳
 
