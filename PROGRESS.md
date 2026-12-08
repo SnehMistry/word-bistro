@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**149 / 200 languages live** (10 Full Menu + 139 of 190 Tasting Menu).
+**154 / 200 languages live** (10 Full Menu + 144 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -188,7 +188,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `tt` | Tatar 🧪 | Cyrillic | ✅ live |
 | `gsw` | Swiss German 🧪 | Latin | ✅ live |
 | `tzm` | Tamazight 🧪 | Tifinagh | ⏳ to do |
-| `scn` | Sicilian 🧪 | Latin | ⏳ to do |
+| `scn` | Sicilian 🧪 | Latin | ✅ live |
 | `tpi` | Tok Pisin 🧪 | Latin | ✅ live |
 | `ka` | Georgian | Georgian | ✅ live |
 | `ts` | Tsonga 🧪 | Latin | ✅ live |
@@ -219,7 +219,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `lv` | Latvian | Latin | ✅ live |
 | `ay` | Aymara 🧪 | Latin | ⏳ to do |
 | `nd` | Northern Ndebele 🧪 | Latin | ✅ live |
-| `nds` | Low German 🧪 | Latin | ⏳ to do |
+| `nds` | Low German 🧪 | Latin | ✅ live |
 | `ga` | Irish | Latin | ✅ live |
 | `nah` | Nahuatl 🧪 | Latin | ✅ live |
 | `ce` | Chechen 🧪 | Cyrillic | ⏳ to do |
@@ -266,7 +266,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `bi` | Bislama 🧪 | Latin | ✅ live |
 | `mi` | Māori | Latin | ✅ live |
 | `nv` | Navajo 🧪 | Latin | ⏳ to do |
-| `co` | Corsican 🧪 | Latin | ⏳ to do |
+| `co` | Corsican 🧪 | Latin | ✅ live |
 | `cr` | Plains Cree 🧪 | Latin | ⏳ to do |
 
 ### Batch 17 ⏳
@@ -274,10 +274,10 @@ git add -A && git commit -m "Batch N: ..." && git push
 | Code | Language | Script | Status |
 |---|---|---|---|
 | `gil` | Kiribati 🧪 | Latin | ⏳ to do |
-| `lad` | Ladino 🧪 | Latin | ⏳ to do |
+| `lad` | Ladino 🧪 | Latin | ✅ live |
 | `ty` | Tahitian 🧪 | Latin | ⏳ to do |
 | `fo` | Faroese 🧪 | Latin | ✅ live |
-| `rm` | Romansh 🧪 | Latin | ⏳ to do |
+| `rm` | Romansh 🧪 | Latin | ✅ live |
 | `ch` | Chamorro 🧪 | Latin | ⏳ to do |
 | `mh` | Marshallese 🧪 | Latin | ⏳ to do |
 | `kl` | Greenlandic 🧪 | Latin | ⏳ to do |
