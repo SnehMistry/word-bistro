@@ -16,3 +16,6 @@ screenshots/
 *.png.tmp
 .claude/settings.local.json
 .env
+
+# Private build journal (never publish)
+_my-build-journal/
