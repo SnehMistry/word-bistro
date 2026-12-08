@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**131 / 200 languages live** (10 Full Menu + 121 of 190 Tasting Menu).
+**141 / 200 languages live** (10 Full Menu + 131 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -155,12 +155,12 @@ git add -A && git commit -m "Batch N: ..." && git push
 |---|---|---|---|
 | `qu` | Quechua 🧪 | Latin | ⏳ to do |
 | `bg` | Bulgarian | Cyrillic | ✅ live |
-| `kri` | Krio 🧪 | Latin | ⏳ to do |
-| `ki` | Kikuyu 🧪 | Latin | ⏳ to do |
+| `kri` | Krio 🧪 | Latin | ✅ live |
+| `ki` | Kikuyu 🧪 | Latin | ✅ live |
 | `sq` | Albanian | Latin | ✅ live |
 | `hy` | Armenian | Armenian | ✅ live |
 | `kab` | Kabyle 🧪 | Latin | ⏳ to do |
-| `ee` | Ewe 🧪 | Latin | ⏳ to do |
+| `ee` | Ewe 🧪 | Latin | ✅ live |
 | `tk` | Turkmen 🧪 | Latin | ✅ live |
 | `kg` | Kikongo 🧪 | Latin | ⏳ to do |
 
@@ -175,8 +175,8 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `mn` | Mongolian | Cyrillic | ✅ live |
 | `bo` | Tibetan 🧪 | Tibetan | ⏳ to do |
 | `ckb` | Kurdish (Sorani) 🧪 | Arabic | ⏳ to do |
-| `nso` | Northern Sotho 🧪 | Latin | ⏳ to do |
-| `be` | Belarusian 🧪 | Cyrillic | ⏳ to do |
+| `nso` | Northern Sotho 🧪 | Latin | ✅ live |
+| `be` | Belarusian 🧪 | Cyrillic | ✅ live |
 | `no` | Norwegian | Latin | ✅ live |
 
 ### Batch 11 ⏳
@@ -185,13 +185,13 @@ git add -A && git commit -m "Batch N: ..." && git push
 |---|---|---|---|
 | `sk` | Slovak | Latin | ✅ live |
 | `ky` | Kyrgyz 🧪 | Cyrillic | ✅ live |
-| `tt` | Tatar 🧪 | Cyrillic | ⏳ to do |
+| `tt` | Tatar 🧪 | Cyrillic | ✅ live |
 | `gsw` | Swiss German 🧪 | Latin | ✅ live |
 | `tzm` | Tamazight 🧪 | Tifinagh | ⏳ to do |
 | `scn` | Sicilian 🧪 | Latin | ⏳ to do |
 | `tpi` | Tok Pisin 🧪 | Latin | ✅ live |
 | `ka` | Georgian | Georgian | ✅ live |
-| `ts` | Tsonga 🧪 | Latin | ⏳ to do |
+| `ts` | Tsonga 🧪 | Latin | ✅ live |
 | `hmn` | Hmong 🧪 | Latin | ⏳ to do |
 
 ### Batch 12 ⏳
@@ -215,10 +215,10 @@ git add -A && git commit -m "Batch N: ..." && git push
 |---|---|---|---|
 | `pam` | Kapampangan 🧪 | Latin | ⏳ to do |
 | `kok` | Konkani 🧪 | Devanagari | ⏳ to do |
-| `mk` | Macedonian | Cyrillic | ⏳ to do |
+| `mk` | Macedonian | Cyrillic | ✅ live |
 | `lv` | Latvian | Latin | ✅ live |
 | `ay` | Aymara 🧪 | Latin | ⏳ to do |
-| `nd` | Northern Ndebele 🧪 | Latin | ⏳ to do |
+| `nd` | Northern Ndebele 🧪 | Latin | ✅ live |
 | `nds` | Low German 🧪 | Latin | ⏳ to do |
 | `ga` | Irish | Latin | ✅ live |
 | `nah` | Nahuatl 🧪 | Latin | ⏳ to do |
@@ -228,7 +228,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `yi` | Yiddish 🧪 | Hebrew | ⏳ to do |
+| `yi` | Yiddish 🧪 | Hebrew | ✅ live |
 | `sco` | Scots 🧪 | Latin | ✅ live |
 | `ve` | Venda 🧪 | Latin | ⏳ to do |
 | `et` | Estonian | Latin | ✅ live |
