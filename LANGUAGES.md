@@ -161,11 +161,11 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 150 | Welsh | Cymraeg | Europe | Latin | 900k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Welsh%20language) (≈) |
 | 151 | Basque | Euskara | Europe | Latin | 900k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Basque%20language) (≈) |
 | 152 | Yucatec Maya | Maaya t'aan | Americas | Latin | 800k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Yucatec%20Maya%20language) (≈) |
-| 153 | Luxembourgish | Lëtzebuergesch | Europe | Latin | 600k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Luxembourgish%20language) (≈) |
+| 153 | Luxembourgish | Lëtzebuergesch | Europe | Latin | 600k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Luxembourgish%20language) (≈) |
 | 154 | Fijian | Na vosa vakaViti | Southeast Asia & Pacific | Latin | 600k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Fijian%20language) (≈) |
 | 155 | Maltese | Malti | Europe | Latin | 500k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Maltese%20language) (≈) |
 | 156 | Samoan | Gagana Sāmoa | Southeast Asia & Pacific | Latin | 500k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Samoan%20language) (≈) |
-| 157 | West Frisian | Frysk | Europe | Latin | 500k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=West%20Frisian%20language) (≈) |
+| 157 | West Frisian | Frysk | Europe | Latin | 500k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=West%20Frisian%20language) (≈) |
 | 158 | Occitan | Occitan | Europe | Latin | 500k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Occitan%20language) (≈) |
 | 159 | Okinawan | ウチナーグチ | East & Central Asia | Japanese kana & kanji | 500k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Okinawan%20language) (≈) |
 | 160 | Icelandic | Íslenska | Europe | Latin | 400k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Icelandic%20language) (≈) |
@@ -193,10 +193,10 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 182 | Sanskrit | संस्कृतम् | Classical & Constructed | Devanagari | 30k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sanskrit%20language) (≈) |
 | 183 | Northern Sámi | Davvisámegiella | Europe | Latin | 25k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Northern%20S%C3%A1mi%20language) (≈) |
 | 184 | Cook Islands Māori | Te reo Māori Kūki ʻĀirani | Southeast Asia & Pacific | Latin | 20k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Cook%20Islands%20M%C4%81ori%20language) (≈) |
-| 185 | Hawaiian | ʻŌlelo Hawaiʻi | Southeast Asia & Pacific | Latin | 20k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Hawaiian%20language) (≈) |
+| 185 | Hawaiian | ʻŌlelo Hawaiʻi | Southeast Asia & Pacific | Latin | 20k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Hawaiian%20language) (≈) |
 | 186 | Upper Sorbian | Hornjoserbšćina | Europe | Latin | 13k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Upper%20Sorbian%20language) (≈) |
 | 187 | Choctaw | Chahta | Americas | Latin | 10k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Choctaw%20language) (≈) |
-| 188 | Toki Pona | toki pona | Classical & Constructed | Latin | 5k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Toki%20Pona%20language) (≈) |
+| 188 | Toki Pona | toki pona | Classical & Constructed | Latin | 5k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Toki%20Pona%20language) (≈) |
 | 189 | Cornish | Kernewek | Europe | Latin | 3k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Cornish%20language) (≈) |
 | 190 | Cherokee | ᏣᎳᎩ | Americas | Cherokee syllabary | 2k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Cherokee%20language) (≈) |
 | 191 | Lakota | Lakȟótiyapi | Americas | Latin | 2k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lakota%20language) (≈) |

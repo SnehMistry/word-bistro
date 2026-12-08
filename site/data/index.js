@@ -94,7 +94,11 @@ WordBistro.setIndex([{"c":"zh","n":"Mandarin Chinese","nn":"中文","r":"eastasi
 {"c":"eo","n":"Esperanto","nn":"Esperanto","r":"classical","s":"latin","sp":1,"t":"eo","f":"","d":"World fusion plate","k":"pan:#4e8a3e:#f2d04a:#d9452b"},
 {"c":"cy","n":"Welsh","nn":"Cymraeg","r":"europe","s":"latin","sp":0.9,"t":"cy-GB","f":"","d":"Welsh cakes","k":"cake:#e3a857:#6b3f1f:#f6eedd"},
 {"c":"eu","n":"Basque","nn":"Euskara","r":"europe","s":"latin","sp":0.9,"t":"eu-ES","f":"","d":"Pintxos","k":"bun:#e3a857:#d9452b:#4e8a3e"},
+{"c":"lb","n":"Luxembourgish","nn":"Lëtzebuergesch","r":"europe","s":"latin","sp":0.6,"t":"lb-LU","f":"B","d":"Gromperekichelcher","k":"cake:#e8b04a:#a0682d:#4e8a3e"},
 {"c":"mt","n":"Maltese","nn":"Malti","r":"europe","s":"latin","sp":0.5,"t":"mt-MT","f":"B","d":"Pastizzi","k":"pastry:#e3a857:#fbf4e6:#7fbf6a"},
+{"c":"fy","n":"West Frisian","nn":"Frysk","r":"europe","s":"latin","sp":0.5,"t":"fy-NL","f":"B","d":"Fryske dúmkes","k":"cake:#e3a857:#a0682d:#f6eedd"},
 {"c":"is","n":"Icelandic","nn":"Íslenska","r":"europe","s":"latin","sp":0.4,"t":"is-IS","f":"","d":"Skyr","k":"cup:#f6eedd:#7a4b8a:#e8b04a"},
 {"c":"mi","n":"Māori","nn":"Te Reo Māori","r":"sea","s":"latin","sp":0.19,"t":"mi-NZ","f":"","d":"Hāngī","k":"pan:#a0522d:#f2b632:#7fbf6a"},
+{"c":"haw","n":"Hawaiian","nn":"ʻŌlelo Hawaiʻi","r":"sea","s":"latin","sp":0.02,"t":"haw-US","f":"B","d":"Poke bowl","k":"bowl:#f28c6b:#fbf4e6:#4e8a3e"},
+{"c":"tok","n":"Toki Pona","nn":"toki pona","r":"classical","s":"latin","sp":0.005,"t":"en-US","f":"B","d":"Kili (fruit bowl)","k":"fruit:#d9452b:#f2b632:#7fbf6a"},
 {"c":"la","n":"Latin","nn":"Latina","r":"classical","s":"latin","sp":0,"t":"it-IT","f":"B","d":"Moretum & panis","k":"bun:#c98a4b:#f6eedd:#4e8a3e"}]);
