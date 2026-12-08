@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**102 / 200 languages live** (10 Full Menu + 92 of 190 Tasting Menu).
+**108 / 200 languages live** (10 Full Menu + 98 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -123,23 +123,23 @@ git add -A && git commit -m "Batch N: ..." && git push
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `ny` | Chichewa 🧪 | Latin | ⏳ to do |
-| `sn` | Shona 🧪 | Latin | ⏳ to do |
-| `st` | Sesotho 🧪 | Latin | ⏳ to do |
-| `tn` | Setswana 🧪 | Latin | ⏳ to do |
+| `ny` | Chichewa 🧪 | Latin | ✅ live |
+| `sn` | Shona 🧪 | Latin | ✅ live |
+| `st` | Sesotho 🧪 | Latin | ✅ live |
+| `tn` | Setswana 🧪 | Latin | ✅ live |
 | `hu` | Hungarian | Latin | ✅ live |
 | `el` | Greek | Greek | ✅ live |
 | `sv` | Swedish | Latin | ✅ live |
 | `ht` | Haitian Creole 🧪 | Latin | ⏳ to do |
 | `nan` | Taiwanese Hokkien 🧪 | Chinese (Traditional) | ⏳ to do |
-| `rn` | Kirundi 🧪 | Latin | ⏳ to do |
+| `rn` | Kirundi 🧪 | Latin | ✅ live |
 
 ### Batch 8 ⏳
 
 | Code | Language | Script | Status |
 |---|---|---|---|
 | `cs` | Czech | Latin | ✅ live |
-| `lg` | Luganda 🧪 | Latin | ⏳ to do |
+| `lg` | Luganda 🧪 | Latin | ✅ live |
 | `ilo` | Ilocano 🧪 | Latin | ⏳ to do |
 | `ug` | Uyghur 🧪 | Arabic | ⏳ to do |
 | `ti` | Tigrinya 🧪 | Ge'ez (Ethiopic) | ⏳ to do |
