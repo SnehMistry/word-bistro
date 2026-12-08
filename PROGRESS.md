@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**20 / 200 languages live** (10 Full Menu + 10 of 190 Tasting Menu).
+**30 / 200 languages live** (10 Full Menu + 20 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -43,20 +43,20 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `vi` | Vietnamese | Latin | ✅ live |
 | `te` | Telugu | Telugu | ✅ live |
 
-### Batch 2 ⏳
+### Batch 2 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `sw` | Swahili | Latin | ⏳ to do |
-| `ha` | Hausa 🧪 | Latin | ⏳ to do |
-| `tr` | Turkish | Latin | ⏳ to do |
-| `tl` | Filipino (Tagalog) | Latin | ⏳ to do |
-| `ta` | Tamil | Tamil | ⏳ to do |
-| `yue` | Cantonese | Chinese (Traditional) | ⏳ to do |
-| `fa` | Persian | Arabic | ⏳ to do |
-| `ms` | Malay | Latin | ⏳ to do |
-| `am` | Amharic | Ge'ez (Ethiopic) | ⏳ to do |
-| `th` | Thai | Thai | ⏳ to do |
+| `sw` | Swahili | Latin | ✅ live |
+| `ha` | Hausa 🧪 | Latin | ✅ live |
+| `tr` | Turkish | Latin | ✅ live |
+| `tl` | Filipino (Tagalog) | Latin | ✅ live |
+| `ta` | Tamil | Tamil | ✅ live |
+| `yue` | Cantonese | Chinese (Traditional) | ✅ live |
+| `fa` | Persian | Arabic | ✅ live |
+| `ms` | Malay | Latin | ✅ live |
+| `am` | Amharic | Ge'ez (Ethiopic) | ✅ live |
+| `th` | Thai | Thai | ✅ live |
 
 ### Batch 3 ⏳
 

@@ -200,11 +200,11 @@ module.exports = [
   ['la', 'Latin', 'Latina', 'classical', 'latin', 0, 'it-IT', 'B', 'Moretum & panis', 'bun:#c98a4b:#f6eedd:#4e8a3e'],
   ['grc', 'Ancient Greek', 'Ἑλληνική', 'classical', 'greek', 0, 'el-GR', 'B', 'Olives, figs & bread', 'fruit:#6b7a2b:#7a2b4a:#e3a857'],
   ['sa', 'Sanskrit', 'संस्कृतम्', 'classical', 'devanagari', 0.03, 'hi-IN', 'B', 'Kheer', 'cup:#f6eedd:#e8b04a:#4e8a3e'],
-  ['pi', 'Pali', 'Pāḷi', 'classical', 'latin', 0, 'si-LK', 'B', 'Almsbowl rice', 'rice:#fbf4e6:#e8b04a:#4e8a3e'],
+  ['pi', 'Pali', 'Pāḷi', 'classical', 'latin', 0, '', 'B', 'Almsbowl rice', 'rice:#fbf4e6:#e8b04a:#4e8a3e'],
   ['eo', 'Esperanto', 'Esperanto', 'classical', 'latin', 1, 'eo', '', 'World fusion plate', 'pan:#4e8a3e:#f2d04a:#d9452b'],
   ['tok', 'Toki Pona', 'toki pona', 'classical', 'latin', 0.005, 'en-US', 'B', 'Kili (fruit bowl)', 'fruit:#d9452b:#f2b632:#7fbf6a'],
   ['ia', 'Interlingua', 'Interlingua', 'classical', 'latin', 0.001, 'it-IT', 'B', 'Pan e caseo', 'bun:#e3a857:#f2d04a:#4e8a3e'],
-  ['jbo', 'Lojban', 'la .lojban.', 'classical', 'latin', 0.001, 'en-US', 'B', 'Logic loaf', 'bun:#c98a4b:#7a4b8a:#f2d04a'],
-  ['ang', 'Old English', 'Ænglisc', 'classical', 'latin', 0, 'en-GB', 'B', 'Pottage & bread', 'stew:#8a6a4b:#e9cf9a:#4e8a3e'],
-  ['non', 'Old Norse', 'Dǫnsk tunga', 'classical', 'latin', 0, 'is-IS', 'B', 'Skyr & flatbrauð', 'flatbread:#c98a4b:#f6eedd:#7a4b8a']
+  ['jbo', 'Lojban', 'la .lojban.', 'classical', 'latin', 0.001, '', 'B', 'Logic loaf', 'bun:#c98a4b:#7a4b8a:#f2d04a'],
+  ['ang', 'Old English', 'Ænglisc', 'classical', 'latin', 0, '', 'B', 'Pottage & bread', 'stew:#8a6a4b:#e9cf9a:#4e8a3e'],
+  ['non', 'Old Norse', 'Dǫnsk tunga', 'classical', 'latin', 0, '', 'B', 'Skyr & flatbrauð', 'flatbread:#c98a4b:#f6eedd:#7a4b8a']
 ];

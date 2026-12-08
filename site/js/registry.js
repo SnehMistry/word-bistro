@@ -44,6 +44,7 @@
       if (!def.colors) def.colors = m.colors || ['#f2b632', '#d9452b'];
       if (!def.blurb) def.blurb = 'A tasting menu of ' + (def.dishName || 'local dishes') + '.';
       if (!def.speech) def.speech = m.speech;
+      if (m.name) def.name = m.name; // the menu index name wins, so menu and pages always match
       byCode[def.code] = def;
       langs.push(def);
     } catch (e) {

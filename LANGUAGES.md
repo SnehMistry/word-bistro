@@ -27,17 +27,17 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 16 | Marathi | मराठी | South Asia | Devanagari | 99M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
 | 17 | Vietnamese | Tiếng Việt | Southeast Asia & Pacific | Latin | 97M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
 | 18 | Telugu | తెలుగు | South Asia | Telugu | 96M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 19 | Swahili | Kiswahili | Sub-Saharan Africa | Latin | 95M | 🥄 Tasting | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 20 | Hausa | Hausa | Sub-Saharan Africa | Latin | 94M | 🥄 Tasting 🧪 | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 21 | Turkish | Türkçe | Middle East & North Africa | Latin | 94M | 🥄 Tasting | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 22 | Filipino (Tagalog) | Filipino | Southeast Asia & Pacific | Latin | 87M | 🥄 Tasting | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 23 | Tamil | தமிழ் | South Asia | Tamil | 86M | 🥄 Tasting | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 24 | Cantonese | 粵語 | East & Central Asia | Chinese (Traditional) | 86M | 🥄 Tasting | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 25 | Persian | فارسی | Middle East & North Africa | Arabic | 82M | 🥄 Tasting | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 19 | Swahili | Kiswahili | Sub-Saharan Africa | Latin | 95M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 20 | Hausa | Hausa | Sub-Saharan Africa | Latin | 94M | 🥄 Tasting 🧪 | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 21 | Turkish | Türkçe | Middle East & North Africa | Latin | 94M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 22 | Filipino (Tagalog) | Filipino | Southeast Asia & Pacific | Latin | 87M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 23 | Tamil | தமிழ் | South Asia | Tamil | 86M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 24 | Cantonese | 粵語 | East & Central Asia | Chinese (Traditional) | 86M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 25 | Persian | فارسی | Middle East & North Africa | Arabic | 82M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
 | 26 | Korean | 한국어 | East & Central Asia | Hangul | 82M | 🍽️ Full | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 27 | Malay | Bahasa Melayu | Southeast Asia & Pacific | Latin | 80M | 🥄 Tasting | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Malay%20language) (≈) |
-| 28 | Amharic | አማርኛ | Sub-Saharan Africa | Ge'ez (Ethiopic) | 78M | 🥄 Tasting | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 29 | Thai | ไทย | Southeast Asia & Pacific | Thai | 71M | 🥄 Tasting | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 27 | Malay | Bahasa Melayu | Southeast Asia & Pacific | Latin | 80M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Malay%20language) (≈) |
+| 28 | Amharic | አማርኛ | Sub-Saharan Africa | Ge'ez (Ethiopic) | 78M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 29 | Thai | ไทย | Southeast Asia & Pacific | Thai | 71M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
 | 30 | Javanese | Basa Jawa | Southeast Asia & Pacific | Latin | 69M | 🥄 Tasting 🧪 | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
 | 31 | Italian | Italiano | Europe | Latin | 66M | 🍽️ Full | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
 | 32 | Gujarati | ગુજરાતી | South Asia | Gujarati | 62M | 🥄 Tasting | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
