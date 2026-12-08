@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**145 / 200 languages live** (10 Full Menu + 135 of 190 Tasting Menu).
+**149 / 200 languages live** (10 Full Menu + 139 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -153,7 +153,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `qu` | Quechua 🧪 | Latin | ⏳ to do |
+| `qu` | Quechua 🧪 | Latin | ✅ live |
 | `bg` | Bulgarian | Cyrillic | ✅ live |
 | `kri` | Krio 🧪 | Latin | ✅ live |
 | `ki` | Kikuyu 🧪 | Latin | ✅ live |
@@ -168,7 +168,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `gn` | Guarani 🧪 | Latin | ⏳ to do |
+| `gn` | Guarani 🧪 | Latin | ✅ live |
 | `da` | Danish | Latin | ✅ live |
 | `fi` | Finnish | Latin | ✅ live |
 | `hr` | Croatian | Latin | ✅ live |
@@ -221,7 +221,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `nd` | Northern Ndebele 🧪 | Latin | ✅ live |
 | `nds` | Low German 🧪 | Latin | ⏳ to do |
 | `ga` | Irish | Latin | ✅ live |
-| `nah` | Nahuatl 🧪 | Latin | ⏳ to do |
+| `nah` | Nahuatl 🧪 | Latin | ✅ live |
 | `ce` | Chechen 🧪 | Cyrillic | ⏳ to do |
 
 ### Batch 14 ⏳
@@ -244,7 +244,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | Code | Language | Script | Status |
 |---|---|---|---|
 | `eu` | Basque | Latin | ✅ live |
-| `yua` | Yucatec Maya 🧪 | Latin | ⏳ to do |
+| `yua` | Yucatec Maya 🧪 | Latin | ✅ live |
 | `lb` | Luxembourgish 🧪 | Latin | ✅ live |
 | `fj` | Fijian 🧪 | Latin | ✅ live |
 | `mt` | Maltese 🧪 | Latin | ✅ live |

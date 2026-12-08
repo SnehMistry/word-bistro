@@ -99,7 +99,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 88 | Hiligaynon | Ilonggo | Southeast Asia & Pacific | Latin | 9M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Hiligaynon%20language) (≈) |
 | 89 | Tajik | Тоҷикӣ | East & Central Asia | Cyrillic | 9M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tajik%20language) (≈) |
 | 90 | Hebrew | עברית | Middle East & North Africa | Hebrew | 9M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Hebrew%20language) (≈) |
-| 91 | Quechua | Runa Simi | Americas | Latin | 8M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Quechua%20language) (≈) |
+| 91 | Quechua | Runa Simi | Americas | Latin | 8M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Quechua%20language) (≈) |
 | 92 | Bulgarian | Български | Europe | Cyrillic | 8M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Bulgarian%20language) (≈) |
 | 93 | Krio | Krio | Sub-Saharan Africa | Latin | 8M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Krio%20language) (≈) |
 | 94 | Kikuyu | Gĩkũyũ | Sub-Saharan Africa | Latin | 8M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Kikuyu%20language) (≈) |
@@ -109,7 +109,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 98 | Ewe | Eʋegbe | Sub-Saharan Africa | Latin | 7M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ewe%20language) (≈) |
 | 99 | Turkmen | Türkmençe | East & Central Asia | Latin | 7M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Turkmen%20language) (≈) |
 | 100 | Kikongo | Kikongo | Sub-Saharan Africa | Latin | 7M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Kikongo%20language) (≈) |
-| 101 | Guarani | Avañe'ẽ | Americas | Latin | 6.5M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Guarani%20language) (≈) |
+| 101 | Guarani | Avañe'ẽ | Americas | Latin | 6.5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Guarani%20language) (≈) |
 | 102 | Danish | Dansk | Europe | Latin | 6M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Danish%20language) (≈) |
 | 103 | Finnish | Suomi | Europe | Latin | 6M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Finnish%20language) (≈) |
 | 104 | Croatian | Hrvatski | Europe | Latin | 6M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Croatian%20language) (≈) |
@@ -147,7 +147,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 136 | Northern Ndebele | isiNdebele | Sub-Saharan Africa | Latin | 2M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Northern%20Ndebele%20language) (≈) |
 | 137 | Low German | Plattdüütsch | Europe | Latin | 2M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Low%20German%20language) (≈) |
 | 138 | Irish | Gaeilge | Europe | Latin | 1.9M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Irish%20language) (≈) |
-| 139 | Nahuatl | Nāhuatl | Americas | Latin | 1.7M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Nahuatl%20language) (≈) |
+| 139 | Nahuatl | Nāhuatl | Americas | Latin | 1.7M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Nahuatl%20language) (≈) |
 | 140 | Chechen | Нохчийн | Europe | Cyrillic | 1.7M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Chechen%20language) (≈) |
 | 141 | Yiddish | ייִדיש | Europe | Hebrew | 1.5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Yiddish%20language) (≈) |
 | 142 | Scots | Scots | Europe | Latin | 1.5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Scots%20language) (≈) |
@@ -160,7 +160,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 149 | Romani | Romani čhib | Europe | Latin | 900k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Romani%20language) (≈) |
 | 150 | Welsh | Cymraeg | Europe | Latin | 900k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Welsh%20language) (≈) |
 | 151 | Basque | Euskara | Europe | Latin | 900k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Basque%20language) (≈) |
-| 152 | Yucatec Maya | Maaya t'aan | Americas | Latin | 800k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Yucatec%20Maya%20language) (≈) |
+| 152 | Yucatec Maya | Maaya t'aan | Americas | Latin | 800k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Yucatec%20Maya%20language) (≈) |
 | 153 | Luxembourgish | Lëtzebuergesch | Europe | Latin | 600k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Luxembourgish%20language) (≈) |
 | 154 | Fijian | Na vosa vakaViti | Southeast Asia & Pacific | Latin | 600k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Fijian%20language) (≈) |
 | 155 | Maltese | Malti | Europe | Latin | 500k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Maltese%20language) (≈) |
