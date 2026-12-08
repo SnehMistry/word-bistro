@@ -3,7 +3,8 @@
    - site/data/index.js : the small menu index (only languages whose data file exists)
    - LANGUAGES.md       : the full 200-language list with speakers and sources
    - PROGRESS.md        : batch plan and status of every language
-   Usage: node tools/build.js */
+   Usage: node tools/build.js         (every data file on disk)
+          git add site/data/xx.js ... && node tools/build.js --git   (only reviewed + staged files) */
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -26,11 +27,17 @@ const SCRIPTS = {
 const ETHNOLOGUE = new Set(['zh', 'hi', 'es', 'ar', 'fr', 'bn', 'pt', 'id', 'ur', 'ru', 'de', 'ja', 'pcm', 'arz', 'mr', 'vi', 'te', 'sw', 'ha', 'tr', 'tl', 'ta', 'yue', 'fa', 'ko', 'am', 'th', 'jv', 'it', 'gu', 'kn', 'apc', 'yo', 'bho']);
 const WIKI_LIST = 'https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers';
 
+// --git: only list data files that git tracks or has staged (so unreviewed files never reach the live menu).
+let gitFiles = null;
+if (process.argv.includes('--git')) {
+  gitFiles = new Set(require('child_process').execSync('git ls-files site/data', { cwd: ROOT }).toString().split('\n').filter(Boolean));
+}
+const hasData = c => fs.existsSync(path.join(ROOT, 'site/data', c + '.js')) && (!gitFiles || gitFiles.has('site/data/' + c + '.js'));
 const rows = LIST.map((r, i) => ({
   code: r[0], name: r[1], native: r[2], region: r[3], script: r[4], speakers: r[5], speech: r[6], flags: r[7],
   dish: r[8], kit: r[9], order: i,
   full: r[7].includes('F'), beta: r[7].includes('B'), rtl: r[7].includes('R'), nospace: r[7].includes('N'),
-  exists: fs.existsSync(path.join(ROOT, 'site/data', r[0] + '.js'))
+  exists: hasData(r[0])
 }));
 // Most-spoken first (stable), classical languages by their small numbers too.
 const ranked = rows.slice().sort((a, b) => b.speakers - a.speakers || a.order - b.order);
@@ -72,7 +79,7 @@ const done = tasting.filter(r => r.exists).length;
 let pg = `# Word Bistro: 200 languages progress\n\n` +
   `**${live.length} / ${rows.length} languages live** (${rows.filter(r => r.full).length} Full Menu + ${done} of ${tasting.length} Tasting Menu).\n\n` +
   `To resume, find the first batch below with ⏳ entries, write those files (see \`tools/TASTING_TEMPLATE.md\`), then run:\n` +
-  '```bash\nnode tools/validate.js <codes>   # must report 0 errors\nnode tools/build.js              # regenerates index, LANGUAGES.md, PROGRESS.md\nnode tools/test-batch.js <codes> # browser tests (needs a local server, see file header)\ngit add -A && git commit -m "Batch N: ..." && git push\n```\n\n' +
+  '```bash\nnode tools/validate.js <codes>   # must report 0 errors\ngit add site/data/<codes>.js node tools/build.js              # regenerates index, LANGUAGES.md, PROGRESS.mdnode tools/build.js              # regenerates index, LANGUAGES.md, PROGRESS.md node tools/build.js --git   # regenerates index, LANGUAGES.md, PROGRESS.md from reviewed files only\nnode tools/test-batch.js <codes> # browser tests (needs a local server, see file header)\ngit add -A && git commit -m "Batch N: ..." && git push\n```\n\n' +
   notes + '\n## Batches (Tasting Menu, most-spoken first)\n\n';
 let b = 0;
 tasting.forEach(r => {
