@@ -15,3 +15,4 @@
 
 ## Swaps (accuracy rule: if a language can't be written confidently, pick another)
 - **Aymara → Dholuo (Luo)** and **Mapudungun → Fula (Fulfulde)**. Aymara and Mapudungun were left out because the core phrases couldn't be written with confidence. Fula (about 37M speakers) was the biggest gap in the list.
+- **Tamazight → Algerian Arabic** and **Kikongo → Sudanese Arabic**. Tamazight couldn't reach the minimum with confident items, and "Kikongo" mixes two different varieties (Kituba and Kikongo proper). Both replacements are large languages that were missing from the list (about 36M and 37M speakers).
