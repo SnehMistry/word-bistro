@@ -54,8 +54,8 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 43 | Sundanese | Basa Sunda | Southeast Asia & Pacific | Latin | 40M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sundanese%20language) (≈) |
 | 44 | Ukrainian | Українська | Europe | Cyrillic | 39M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ukrainian%20language) (≈) |
 | 45 | Malayalam | മലയാളം | South Asia | Malayalam | 38M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Malayalam%20language) (≈) |
-| 46 | Sudanese Arabic | عربي سوداني | Middle East & North Africa | Arabic | 37M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sudanese%20Arabic%20language) (≈) |
-| 47 | Algerian Arabic | الدزيرية | Middle East & North Africa | Arabic | 36M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Algerian%20Arabic%20language) (≈) |
+| 46 | Sudanese Arabic | عربي سوداني | Middle East & North Africa | Arabic | 37M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sudanese%20Arabic%20language) (≈) |
+| 47 | Algerian Arabic | الدزيرية | Middle East & North Africa | Arabic | 36M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Algerian%20Arabic%20language) (≈) |
 | 48 | Uzbek | Oʻzbekcha | East & Central Asia | Latin | 35M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Uzbek%20language) (≈) |
 | 49 | Maithili | मैथिली | South Asia | Devanagari | 34M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Maithili%20language) (≈) |
 | 50 | Sindhi | سنڌي | South Asia | Arabic | 33M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sindhi%20language) (≈) |
@@ -115,8 +115,8 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 104 | Finnish | Suomi | Europe | Latin | 6M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Finnish%20language) (≈) |
 | 105 | Croatian | Hrvatski | Europe | Latin | 6M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Croatian%20language) (≈) |
 | 106 | Mongolian | Монгол | East & Central Asia | Cyrillic | 6M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Mongolian%20language) (≈) |
-| 107 | Tibetan | བོད་སྐད | East & Central Asia | Tibetan | 6M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tibetan%20language) (≈) |
-| 108 | Kurdish (Sorani) | کوردی | Middle East & North Africa | Arabic | 6M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Kurdish%20(Sorani)%20language) (≈) |
+| 107 | Tibetan | བོད་སྐད | East & Central Asia | Tibetan | 6M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tibetan%20language) (≈) |
+| 108 | Kurdish (Sorani) | کوردی | Middle East & North Africa | Arabic | 6M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Kurdish%20(Sorani)%20language) (≈) |
 | 109 | Neapolitan | Napulitano | Europe | Latin | 5.7M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Neapolitan%20language) (≈) |
 | 110 | Northern Sotho | Sesotho sa Leboa | Sub-Saharan Africa | Latin | 5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Northern%20Sotho%20language) (≈) |
 | 111 | Belarusian | Беларуская | Europe | Cyrillic | 5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Belarusian%20language) (≈) |
@@ -142,7 +142,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 131 | Swati | siSwati | Sub-Saharan Africa | Latin | 2.5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Swati%20language) (≈) |
 | 132 | Galician | Galego | Europe | Latin | 2.4M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Galician%20language) (≈) |
 | 133 | Kapampangan | Kapampangan | Southeast Asia & Pacific | Latin | 2.4M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Kapampangan%20language) (≈) |
-| 134 | Konkani | कोंकणी | South Asia | Devanagari | 2.3M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Konkani%20language) (≈) |
+| 134 | Konkani | कोंकणी | South Asia | Devanagari | 2.3M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Konkani%20language) (≈) |
 | 135 | Macedonian | Македонски | Europe | Cyrillic | 2M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Macedonian%20language) (≈) |
 | 136 | Latvian | Latviešu | Europe | Latin | 2M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Latvian%20language) (≈) |
 | 137 | Northern Ndebele | isiNdebele | Sub-Saharan Africa | Latin | 2M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Northern%20Ndebele%20language) (≈) |

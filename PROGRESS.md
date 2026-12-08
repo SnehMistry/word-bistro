@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**175 / 200 languages live** (10 Full Menu + 165 of 190 Tasting Menu).
+**180 / 200 languages live** (10 Full Menu + 170 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -79,7 +79,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `my` | Burmese 🧪 | Myanmar | ✅ live |
 | `pl` | Polish | Latin | ✅ live |
 
-### Batch 4 ⏳
+### Batch 4 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -88,8 +88,8 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `su` | Sundanese 🧪 | Latin | ✅ live |
 | `uk` | Ukrainian | Cyrillic | ✅ live |
 | `ml` | Malayalam | Malayalam | ✅ live |
-| `apd` | Sudanese Arabic 🧪 | Arabic | ⏳ to do |
-| `arq` | Algerian Arabic 🧪 | Arabic | ⏳ to do |
+| `apd` | Sudanese Arabic 🧪 | Arabic | ✅ live |
+| `arq` | Algerian Arabic 🧪 | Arabic | ✅ live |
 | `uz` | Uzbek | Latin | ✅ live |
 | `mai` | Maithili 🧪 | Devanagari | ✅ live |
 | `sd` | Sindhi 🧪 | Arabic | ✅ live |
@@ -169,7 +169,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `kab` | Kabyle 🧪 | Latin | ✅ live |
 | `ee` | Ewe 🧪 | Latin | ✅ live |
 
-### Batch 10 ⏳
+### Batch 10 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -179,8 +179,8 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `fi` | Finnish | Latin | ✅ live |
 | `hr` | Croatian | Latin | ✅ live |
 | `mn` | Mongolian | Cyrillic | ✅ live |
-| `bo` | Tibetan 🧪 | Tibetan | ⏳ to do |
-| `ckb` | Kurdish (Sorani) 🧪 | Arabic | ⏳ to do |
+| `bo` | Tibetan 🧪 | Tibetan | ✅ live |
+| `ckb` | Kurdish (Sorani) 🧪 | Arabic | ✅ live |
 | `nap` | Neapolitan 🧪 | Latin | ✅ live |
 | `nso` | Northern Sotho 🧪 | Latin | ✅ live |
 
@@ -214,14 +214,14 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `sl` | Slovenian | Latin | ✅ live |
 | `bs` | Bosnian | Latin | ✅ live |
 
-### Batch 13 ⏳
+### Batch 13 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
 | `ss` | Swati 🧪 | Latin | ✅ live |
 | `gl` | Galician | Latin | ✅ live |
 | `pam` | Kapampangan 🧪 | Latin | ✅ live |
-| `kok` | Konkani 🧪 | Devanagari | ⏳ to do |
+| `kok` | Konkani 🧪 | Devanagari | ✅ live |
 | `mk` | Macedonian | Cyrillic | ✅ live |
 | `lv` | Latvian | Latin | ✅ live |
 | `nd` | Northern Ndebele 🧪 | Latin | ✅ live |
