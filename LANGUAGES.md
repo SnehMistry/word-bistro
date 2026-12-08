@@ -172,7 +172,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 161 | Icelandic | Íslenska | Europe | Latin | 400k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Icelandic%20language) (≈) |
 | 162 | Asturian | Asturianu | Europe | Latin | 350k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Asturian%20language) (≈) |
 | 163 | Papiamento | Papiamentu | Americas | Latin | 300k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Papiamento%20language) (≈) |
-| 164 | Tongan | lea faka-Tonga | Southeast Asia & Pacific | Latin | 200k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tongan%20language) (≈) |
+| 164 | Tongan | lea faka-Tonga | Southeast Asia & Pacific | Latin | 200k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tongan%20language) (≈) |
 | 165 | Breton | Brezhoneg | Europe | Latin | 200k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Breton%20language) (≈) |
 | 166 | Bislama | Bislama | Southeast Asia & Pacific | Latin | 200k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Bislama%20language) (≈) |
 | 167 | Māori | Te Reo Māori | Southeast Asia & Pacific | Latin | 190k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=M%C4%81ori%20language) (≈) |
@@ -181,10 +181,10 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 170 | Plains Cree | nēhiyawēwin | Americas | Latin | 100k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Plains%20Cree%20language) (≈) |
 | 171 | Kiribati | Taetae ni Kiribati | Southeast Asia & Pacific | Latin | 100k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Kiribati%20language) (≈) |
 | 172 | Ladino | Djudeo-espanyol | Europe | Latin | 100k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ladino%20language) (≈) |
-| 173 | Tahitian | Reo Tahiti | Southeast Asia & Pacific | Latin | 70k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tahitian%20language) (≈) |
+| 173 | Tahitian | Reo Tahiti | Southeast Asia & Pacific | Latin | 70k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tahitian%20language) (≈) |
 | 174 | Faroese | Føroyskt | Europe | Latin | 70k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Faroese%20language) (≈) |
 | 175 | Romansh | Rumantsch | Europe | Latin | 60k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Romansh%20language) (≈) |
-| 176 | Chamorro | Finu' Chamoru | Southeast Asia & Pacific | Latin | 60k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Chamorro%20language) (≈) |
+| 176 | Chamorro | Finu' Chamoru | Southeast Asia & Pacific | Latin | 60k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Chamorro%20language) (≈) |
 | 177 | Marshallese | Kajin M̧ajeļ | Southeast Asia & Pacific | Latin | 60k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Marshallese%20language) (≈) |
 | 178 | Greenlandic | Kalaallisut | Americas | Latin | 60k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Greenlandic%20language) (≈) |
 | 179 | Scottish Gaelic | Gàidhlig | Europe | Latin | 60k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Scottish%20Gaelic%20language) (≈) |

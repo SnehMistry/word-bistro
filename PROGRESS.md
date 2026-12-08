@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**180 / 200 languages live** (10 Full Menu + 170 of 190 Tasting Menu).
+**183 / 200 languages live** (10 Full Menu + 173 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -266,7 +266,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `is` | Icelandic | Latin | ✅ live |
 | `ast` | Asturian 🧪 | Latin | ✅ live |
 | `pap` | Papiamento 🧪 | Latin | ✅ live |
-| `to` | Tongan 🧪 | Latin | ⏳ to do |
+| `to` | Tongan 🧪 | Latin | ✅ live |
 | `br` | Breton 🧪 | Latin | ✅ live |
 | `bi` | Bislama 🧪 | Latin | ✅ live |
 | `mi` | Māori | Latin | ✅ live |
@@ -280,10 +280,10 @@ git add -A && git commit -m "Batch N: ..." && git push
 |---|---|---|---|
 | `gil` | Kiribati 🧪 | Latin | ⏳ to do |
 | `lad` | Ladino 🧪 | Latin | ✅ live |
-| `ty` | Tahitian 🧪 | Latin | ⏳ to do |
+| `ty` | Tahitian 🧪 | Latin | ✅ live |
 | `fo` | Faroese 🧪 | Latin | ✅ live |
 | `rm` | Romansh 🧪 | Latin | ✅ live |
-| `ch` | Chamorro 🧪 | Latin | ⏳ to do |
+| `ch` | Chamorro 🧪 | Latin | ✅ live |
 | `mh` | Marshallese 🧪 | Latin | ⏳ to do |
 | `kl` | Greenlandic 🧪 | Latin | ⏳ to do |
 | `gd` | Scottish Gaelic 🧪 | Latin | ✅ live |
