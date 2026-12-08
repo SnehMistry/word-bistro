@@ -130,7 +130,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 119 | Tsonga | Xitsonga | Sub-Saharan Africa | Latin | 4M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tsonga%20language) (≈) |
 | 120 | Hmong | Hmoob | Southeast Asia & Pacific | Latin | 4M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Hmong%20language) (≈) |
 | 121 | Bemba | Ichibemba | Sub-Saharan Africa | Latin | 4M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Bemba%20language) (≈) |
-| 122 | Waray | Winaray | Southeast Asia & Pacific | Latin | 3.6M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Waray%20language) (≈) |
+| 122 | Waray | Winaray | Southeast Asia & Pacific | Latin | 3.6M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Waray%20language) (≈) |
 | 123 | Balinese | Basa Bali | Southeast Asia & Pacific | Latin | 3.3M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Balinese%20language) (≈) |
 | 124 | Lithuanian | Lietuvių | Europe | Latin | 3M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lithuanian%20language) (≈) |
 | 125 | Jamaican Patois | Patwa | Americas | Latin | 3M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Jamaican%20Patois%20language) (≈) |
@@ -169,12 +169,12 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 158 | Occitan | Occitan | Europe | Latin | 500k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Occitan%20language) (≈) |
 | 159 | Okinawan | ウチナーグチ | East & Central Asia | Japanese kana & kanji | 500k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Okinawan%20language) (≈) |
 | 160 | Icelandic | Íslenska | Europe | Latin | 400k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Icelandic%20language) (≈) |
-| 161 | Asturian | Asturianu | Europe | Latin | 350k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Asturian%20language) (≈) |
+| 161 | Asturian | Asturianu | Europe | Latin | 350k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Asturian%20language) (≈) |
 | 162 | Papiamento | Papiamentu | Americas | Latin | 300k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Papiamento%20language) (≈) |
 | 163 | Mapudungun | Mapudungun | Americas | Latin | 250k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Mapudungun%20language) (≈) |
 | 164 | Tongan | lea faka-Tonga | Southeast Asia & Pacific | Latin | 200k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tongan%20language) (≈) |
 | 165 | Breton | Brezhoneg | Europe | Latin | 200k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Breton%20language) (≈) |
-| 166 | Bislama | Bislama | Southeast Asia & Pacific | Latin | 200k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Bislama%20language) (≈) |
+| 166 | Bislama | Bislama | Southeast Asia & Pacific | Latin | 200k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Bislama%20language) (≈) |
 | 167 | Māori | Te Reo Māori | Southeast Asia & Pacific | Latin | 190k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=M%C4%81ori%20language) (≈) |
 | 168 | Navajo | Diné bizaad | Americas | Latin | 170k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Navajo%20language) (≈) |
 | 169 | Corsican | Corsu | Europe | Latin | 150k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Corsican%20language) (≈) |
@@ -197,7 +197,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 186 | Upper Sorbian | Hornjoserbšćina | Europe | Latin | 13k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Upper%20Sorbian%20language) (≈) |
 | 187 | Choctaw | Chahta | Americas | Latin | 10k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Choctaw%20language) (≈) |
 | 188 | Toki Pona | toki pona | Classical & Constructed | Latin | 5k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Toki%20Pona%20language) (≈) |
-| 189 | Cornish | Kernewek | Europe | Latin | 3k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Cornish%20language) (≈) |
+| 189 | Cornish | Kernewek | Europe | Latin | 3k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Cornish%20language) (≈) |
 | 190 | Cherokee | ᏣᎳᎩ | Americas | Cherokee syllabary | 2k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Cherokee%20language) (≈) |
 | 191 | Lakota | Lakȟótiyapi | Americas | Latin | 2k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lakota%20language) (≈) |
 | 192 | Manx | Gaelg | Europe | Latin | 2k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Manx%20language) (≈) |
