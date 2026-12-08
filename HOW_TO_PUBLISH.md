@@ -19,10 +19,24 @@ Every time you push to the `main` branch, a GitHub Action (`.github/workflows/pa
 
 If an update doesn't show up, do a hard refresh (Cmd+Shift+R on Mac) to clear the browser cache.
 
+## Publishing language changes
+The menu reads `site/data/index.js`, which is generated from `tools/languages.js`. After you add a language, change its row, or rename it, run the checks before pushing:
+
+```bash
+node tools/validate.js <codes>     # 0 errors and 0 warnings
+git add site/data/<codes>.js
+node tools/build.js --git          # regenerate the index, LANGUAGES.md and PROGRESS.md
+node tools/test-batch.js <codes>   # optional browser test, see the comment at the top of the file
+git add -A && git commit -m "Add <language>" && git push
+```
+
+If you only fix words in an existing language file, just run `validate.js` and push. See [ADDING_A_LANGUAGE.md](ADDING_A_LANGUAGE.md) for details.
+
 ## Good to know
 - Learners' progress is saved in *their own* browser, so updating the site never erases anyone's progress.
 - Learners can back up their progress on the **Progress** page (Export / Import).
 - All links are relative, so the site works both in the `/word-bistro/` subfolder and at a domain root.
+- Language files load only when a learner opens that language, so the site stays fast with 200 languages.
 
 ## Alternative: Cloudflare Drop (no Git needed)
 1. Make the zip: `cd site && zip -r ../word-bistro-site.zip . && cd ..` (or right-click `site` → Compress, then rename the zip to `word-bistro-site.zip`).
