@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**77 / 200 languages live** (10 Full Menu + 67 of 190 Tasting Menu).
+**89 / 200 languages live** (10 Full Menu + 79 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -104,20 +104,20 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `az` | Azerbaijani | Latin | ✅ live |
 | `so` | Somali 🧪 | Latin | ✅ live |
 
-### Batch 6 ⏳
+### Batch 6 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `wo` | Wolof 🧪 | Latin | ⏳ to do |
-| `ak` | Twi (Akan) 🧪 | Latin | ⏳ to do |
+| `wo` | Wolof 🧪 | Latin | ✅ live |
+| `ak` | Twi (Akan) 🧪 | Latin | ✅ live |
 | `xh` | Xhosa 🧪 | Latin | ✅ live |
-| `si` | Sinhala | Sinhala | ⏳ to do |
+| `si` | Sinhala | Sinhala | ✅ live |
 | `af` | Afrikaans | Latin | ✅ live |
-| `km` | Khmer 🧪 | Khmer | ⏳ to do |
+| `km` | Khmer 🧪 | Khmer | ✅ live |
 | `kk` | Kazakh | Cyrillic | ✅ live |
-| `ku` | Kurdish (Kurmanji) 🧪 | Latin | ⏳ to do |
-| `bm` | Bambara 🧪 | Latin | ⏳ to do |
-| `rw` | Kinyarwanda 🧪 | Latin | ⏳ to do |
+| `ku` | Kurdish (Kurmanji) 🧪 | Latin | ✅ live |
+| `bm` | Bambara 🧪 | Latin | ✅ live |
+| `rw` | Kinyarwanda 🧪 | Latin | ✅ live |
 
 ### Batch 7 ⏳
 
@@ -220,7 +220,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ay` | Aymara 🧪 | Latin | ⏳ to do |
 | `nd` | Northern Ndebele 🧪 | Latin | ⏳ to do |
 | `nds` | Low German 🧪 | Latin | ⏳ to do |
-| `ga` | Irish | Latin | ⏳ to do |
+| `ga` | Irish | Latin | ✅ live |
 | `nah` | Nahuatl 🧪 | Latin | ⏳ to do |
 | `ce` | Chechen 🧪 | Cyrillic | ⏳ to do |
 
@@ -235,9 +235,9 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `sc` | Sardinian 🧪 | Latin | ⏳ to do |
 | `quc` | K'iche' 🧪 | Latin | ⏳ to do |
 | `tet` | Tetum 🧪 | Latin | ⏳ to do |
-| `eo` | Esperanto | Latin | ⏳ to do |
+| `eo` | Esperanto | Latin | ✅ live |
 | `rom` | Romani 🧪 | Latin | ⏳ to do |
-| `cy` | Welsh | Latin | ⏳ to do |
+| `cy` | Welsh | Latin | ✅ live |
 
 ### Batch 15 ⏳
 
@@ -264,7 +264,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `to` | Tongan 🧪 | Latin | ⏳ to do |
 | `br` | Breton 🧪 | Latin | ⏳ to do |
 | `bi` | Bislama 🧪 | Latin | ⏳ to do |
-| `mi` | Māori | Latin | ⏳ to do |
+| `mi` | Māori | Latin | ✅ live |
 | `nv` | Navajo 🧪 | Latin | ⏳ to do |
 | `co` | Corsican 🧪 | Latin | ⏳ to do |
 | `cr` | Plains Cree 🧪 | Latin | ⏳ to do |
@@ -308,7 +308,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ain` | Ainu 🧪 | Japanese kana & kanji | ⏳ to do |
 | `ia` | Interlingua 🧪 | Latin | ⏳ to do |
 | `jbo` | Lojban 🧪 | Latin | ⏳ to do |
-| `la` | Latin 🧪 | Latin | ⏳ to do |
+| `la` | Latin 🧪 | Latin | ✅ live |
 | `grc` | Ancient Greek 🧪 | Greek | ⏳ to do |
 | `pi` | Pali 🧪 | Latin | ⏳ to do |
 | `ang` | Old English 🧪 | Latin | ⏳ to do |
