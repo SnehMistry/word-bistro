@@ -162,7 +162,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 151 | Basque | Euskara | Europe | Latin | 900k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Basque%20language) (≈) |
 | 152 | Yucatec Maya | Maaya t'aan | Americas | Latin | 800k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Yucatec%20Maya%20language) (≈) |
 | 153 | Luxembourgish | Lëtzebuergesch | Europe | Latin | 600k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Luxembourgish%20language) (≈) |
-| 154 | Fijian | Na vosa vakaViti | Southeast Asia & Pacific | Latin | 600k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Fijian%20language) (≈) |
+| 154 | Fijian | Na vosa vakaViti | Southeast Asia & Pacific | Latin | 600k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Fijian%20language) (≈) |
 | 155 | Maltese | Malti | Europe | Latin | 500k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Maltese%20language) (≈) |
 | 156 | Samoan | Gagana Sāmoa | Southeast Asia & Pacific | Latin | 500k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Samoan%20language) (≈) |
 | 157 | West Frisian | Frysk | Europe | Latin | 500k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=West%20Frisian%20language) (≈) |
@@ -170,7 +170,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 159 | Okinawan | ウチナーグチ | East & Central Asia | Japanese kana & kanji | 500k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Okinawan%20language) (≈) |
 | 160 | Icelandic | Íslenska | Europe | Latin | 400k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Icelandic%20language) (≈) |
 | 161 | Asturian | Asturianu | Europe | Latin | 350k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Asturian%20language) (≈) |
-| 162 | Papiamento | Papiamentu | Americas | Latin | 300k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Papiamento%20language) (≈) |
+| 162 | Papiamento | Papiamentu | Americas | Latin | 300k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Papiamento%20language) (≈) |
 | 163 | Mapudungun | Mapudungun | Americas | Latin | 250k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Mapudungun%20language) (≈) |
 | 164 | Tongan | lea faka-Tonga | Southeast Asia & Pacific | Latin | 200k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tongan%20language) (≈) |
 | 165 | Breton | Brezhoneg | Europe | Latin | 200k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Breton%20language) (≈) |
@@ -202,7 +202,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 191 | Lakota | Lakȟótiyapi | Americas | Latin | 2k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lakota%20language) (≈) |
 | 192 | Manx | Gaelg | Europe | Latin | 2k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Manx%20language) (≈) |
 | 193 | Ainu | アイヌ・イタㇰ | East & Central Asia | Japanese kana & kanji | 1k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ainu%20language) (≈) |
-| 194 | Interlingua | Interlingua | Classical & Constructed | Latin | 1k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Interlingua%20language) (≈) |
+| 194 | Interlingua | Interlingua | Classical & Constructed | Latin | 1k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Interlingua%20language) (≈) |
 | 195 | Lojban | la .lojban. | Classical & Constructed | Latin | 1k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lojban%20language) (≈) |
 | 196 | Latin | Latina | Classical & Constructed | Latin | no native speakers | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Latin%20language) (≈) |
 | 197 | Ancient Greek | Ἑλληνική | Classical & Constructed | Greek | no native speakers | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ancient%20Greek%20language) (≈) |

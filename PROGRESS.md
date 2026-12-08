@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**119 / 200 languages live** (10 Full Menu + 109 of 190 Tasting Menu).
+**122 / 200 languages live** (10 Full Menu + 112 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -246,7 +246,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `eu` | Basque | Latin | ✅ live |
 | `yua` | Yucatec Maya 🧪 | Latin | ⏳ to do |
 | `lb` | Luxembourgish 🧪 | Latin | ✅ live |
-| `fj` | Fijian 🧪 | Latin | ⏳ to do |
+| `fj` | Fijian 🧪 | Latin | ✅ live |
 | `mt` | Maltese 🧪 | Latin | ✅ live |
 | `sm` | Samoan 🧪 | Latin | ✅ live |
 | `fy` | West Frisian 🧪 | Latin | ✅ live |
@@ -259,7 +259,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | Code | Language | Script | Status |
 |---|---|---|---|
 | `ast` | Asturian 🧪 | Latin | ⏳ to do |
-| `pap` | Papiamento 🧪 | Latin | ⏳ to do |
+| `pap` | Papiamento 🧪 | Latin | ✅ live |
 | `arn` | Mapudungun 🧪 | Latin | ⏳ to do |
 | `to` | Tongan 🧪 | Latin | ⏳ to do |
 | `br` | Breton 🧪 | Latin | ✅ live |
@@ -306,7 +306,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `lkt` | Lakota 🧪 | Latin | ⏳ to do |
 | `gv` | Manx 🧪 | Latin | ⏳ to do |
 | `ain` | Ainu 🧪 | Japanese kana & kanji | ⏳ to do |
-| `ia` | Interlingua 🧪 | Latin | ⏳ to do |
+| `ia` | Interlingua 🧪 | Latin | ✅ live |
 | `jbo` | Lojban 🧪 | Latin | ⏳ to do |
 | `la` | Latin 🧪 | Latin | ✅ live |
 | `grc` | Ancient Greek 🧪 | Greek | ⏳ to do |
