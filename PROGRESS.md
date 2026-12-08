@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**43 / 200 languages live** (10 Full Menu + 33 of 190 Tasting Menu).
+**54 / 200 languages live** (10 Full Menu + 44 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -77,14 +77,14 @@ git add -A && git commit -m "Batch N: ..." && git push
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `ln` | Lingala 🧪 | Latin | ⏳ to do |
-| `or` | Odia 🧪 | Odia | ⏳ to do |
-| `su` | Sundanese 🧪 | Latin | ⏳ to do |
+| `ln` | Lingala 🧪 | Latin | ✅ live |
+| `or` | Odia 🧪 | Odia | ✅ live |
+| `su` | Sundanese 🧪 | Latin | ✅ live |
 | `uk` | Ukrainian | Cyrillic | ✅ live |
-| `ml` | Malayalam | Malayalam | ⏳ to do |
+| `ml` | Malayalam | Malayalam | ✅ live |
 | `uz` | Uzbek | Latin | ✅ live |
-| `mai` | Maithili 🧪 | Devanagari | ⏳ to do |
-| `sd` | Sindhi 🧪 | Arabic | ⏳ to do |
+| `mai` | Maithili 🧪 | Devanagari | ✅ live |
+| `sd` | Sindhi 🧪 | Arabic | ✅ live |
 | `ne` | Nepali | Devanagari | ✅ live |
 | `ig` | Igbo 🧪 | Latin | ⏳ to do |
 
@@ -96,11 +96,11 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `lo` | Lao 🧪 | Lao | ⏳ to do |
 | `ceb` | Cebuano 🧪 | Latin | ⏳ to do |
 | `zu` | Zulu | Latin | ⏳ to do |
-| `ro` | Romanian | Latin | ⏳ to do |
-| `nl` | Dutch | Latin | ⏳ to do |
+| `ro` | Romanian | Latin | ✅ live |
+| `nl` | Dutch | Latin | ✅ live |
 | `as` | Assamese 🧪 | Bengali–Assamese | ⏳ to do |
 | `mg` | Malagasy 🧪 | Latin | ⏳ to do |
-| `az` | Azerbaijani | Latin | ⏳ to do |
+| `az` | Azerbaijani | Latin | ✅ live |
 | `so` | Somali 🧪 | Latin | ⏳ to do |
 
 ### Batch 6 ⏳
@@ -111,9 +111,9 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ak` | Twi (Akan) 🧪 | Latin | ⏳ to do |
 | `xh` | Xhosa 🧪 | Latin | ⏳ to do |
 | `si` | Sinhala | Sinhala | ⏳ to do |
-| `af` | Afrikaans | Latin | ⏳ to do |
+| `af` | Afrikaans | Latin | ✅ live |
 | `km` | Khmer 🧪 | Khmer | ⏳ to do |
-| `kk` | Kazakh | Cyrillic | ⏳ to do |
+| `kk` | Kazakh | Cyrillic | ✅ live |
 | `ku` | Kurdish (Kurmanji) 🧪 | Latin | ⏳ to do |
 | `bm` | Bambara 🧪 | Latin | ⏳ to do |
 | `rw` | Kinyarwanda 🧪 | Latin | ⏳ to do |
