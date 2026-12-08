@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**108 / 200 languages live** (10 Full Menu + 98 of 190 Tasting Menu).
+**119 / 200 languages live** (10 Full Menu + 109 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -119,7 +119,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `bm` | Bambara 🧪 | Latin | ✅ live |
 | `rw` | Kinyarwanda 🧪 | Latin | ✅ live |
 
-### Batch 7 ⏳
+### Batch 7 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -130,8 +130,8 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `hu` | Hungarian | Latin | ✅ live |
 | `el` | Greek | Greek | ✅ live |
 | `sv` | Swedish | Latin | ✅ live |
-| `ht` | Haitian Creole 🧪 | Latin | ⏳ to do |
-| `nan` | Taiwanese Hokkien 🧪 | Chinese (Traditional) | ⏳ to do |
+| `ht` | Haitian Creole 🧪 | Latin | ✅ live |
+| `nan` | Taiwanese Hokkien 🧪 | Chinese (Traditional) | ✅ live |
 | `rn` | Kirundi 🧪 | Latin | ✅ live |
 
 ### Batch 8 ⏳
@@ -140,12 +140,12 @@ git add -A && git commit -m "Batch N: ..." && git push
 |---|---|---|---|
 | `cs` | Czech | Latin | ✅ live |
 | `lg` | Luganda 🧪 | Latin | ✅ live |
-| `ilo` | Ilocano 🧪 | Latin | ⏳ to do |
-| `ug` | Uyghur 🧪 | Arabic | ⏳ to do |
-| `ti` | Tigrinya 🧪 | Ge'ez (Ethiopic) | ⏳ to do |
+| `ilo` | Ilocano 🧪 | Latin | ✅ live |
+| `ug` | Uyghur 🧪 | Arabic | ✅ live |
+| `ti` | Tigrinya 🧪 | Ge'ez (Ethiopic) | ✅ live |
 | `ca` | Catalan | Latin | ✅ live |
 | `sr` | Serbian | Cyrillic | ✅ live |
-| `hil` | Hiligaynon 🧪 | Latin | ⏳ to do |
+| `hil` | Hiligaynon 🧪 | Latin | ✅ live |
 | `tg` | Tajik 🧪 | Cyrillic | ⏳ to do |
 | `he` | Hebrew | Hebrew | ✅ live |
 
@@ -189,7 +189,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `gsw` | Swiss German 🧪 | Latin | ⏳ to do |
 | `tzm` | Tamazight 🧪 | Tifinagh | ⏳ to do |
 | `scn` | Sicilian 🧪 | Latin | ⏳ to do |
-| `tpi` | Tok Pisin 🧪 | Latin | ⏳ to do |
+| `tpi` | Tok Pisin 🧪 | Latin | ✅ live |
 | `ka` | Georgian | Georgian | ⏳ to do |
 | `ts` | Tsonga 🧪 | Latin | ⏳ to do |
 | `hmn` | Hmong 🧪 | Latin | ⏳ to do |
@@ -248,9 +248,9 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `lb` | Luxembourgish 🧪 | Latin | ✅ live |
 | `fj` | Fijian 🧪 | Latin | ⏳ to do |
 | `mt` | Maltese 🧪 | Latin | ✅ live |
-| `sm` | Samoan 🧪 | Latin | ⏳ to do |
+| `sm` | Samoan 🧪 | Latin | ✅ live |
 | `fy` | West Frisian 🧪 | Latin | ✅ live |
-| `oc` | Occitan 🧪 | Latin | ⏳ to do |
+| `oc` | Occitan 🧪 | Latin | ✅ live |
 | `ryu` | Okinawan 🧪 | Japanese kana & kanji | ⏳ to do |
 | `is` | Icelandic | Latin | ✅ live |
 
@@ -262,7 +262,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `pap` | Papiamento 🧪 | Latin | ⏳ to do |
 | `arn` | Mapudungun 🧪 | Latin | ⏳ to do |
 | `to` | Tongan 🧪 | Latin | ⏳ to do |
-| `br` | Breton 🧪 | Latin | ⏳ to do |
+| `br` | Breton 🧪 | Latin | ✅ live |
 | `bi` | Bislama 🧪 | Latin | ⏳ to do |
 | `mi` | Māori | Latin | ✅ live |
 | `nv` | Navajo 🧪 | Latin | ⏳ to do |
@@ -281,7 +281,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ch` | Chamorro 🧪 | Latin | ⏳ to do |
 | `mh` | Marshallese 🧪 | Latin | ⏳ to do |
 | `kl` | Greenlandic 🧪 | Latin | ⏳ to do |
-| `gd` | Scottish Gaelic 🧪 | Latin | ⏳ to do |
+| `gd` | Scottish Gaelic 🧪 | Latin | ✅ live |
 | `oj` | Ojibwe 🧪 | Latin | ⏳ to do |
 
 ### Batch 18 ⏳
