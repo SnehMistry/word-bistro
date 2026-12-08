@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**169 / 200 languages live** (10 Full Menu + 159 of 190 Tasting Menu).
+**174 / 200 languages live** (10 Full Menu + 164 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -183,7 +183,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ckb` | Kurdish (Sorani) 🧪 | Arabic | ⏳ to do |
 | `nso` | Northern Sotho 🧪 | Latin | ✅ live |
 
-### Batch 11 ⏳
+### Batch 11 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -193,7 +193,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ky` | Kyrgyz 🧪 | Cyrillic | ✅ live |
 | `tt` | Tatar 🧪 | Cyrillic | ✅ live |
 | `gsw` | Swiss German 🧪 | Latin | ✅ live |
-| `luo` | Dholuo 🧪 | Latin | ⏳ to do |
+| `luo` | Dholuo 🧪 | Latin | ✅ live |
 | `scn` | Sicilian 🧪 | Latin | ✅ live |
 | `tpi` | Tok Pisin 🧪 | Latin | ✅ live |
 | `ka` | Georgian | Georgian | ✅ live |
@@ -203,13 +203,13 @@ git add -A && git commit -m "Batch N: ..." && git push
 | Code | Language | Script | Status |
 |---|---|---|---|
 | `ts` | Tsonga 🧪 | Latin | ✅ live |
-| `hmn` | Hmong 🧪 | Latin | ⏳ to do |
+| `hmn` | Hmong 🧪 | Latin | ✅ live |
 | `bem` | Bemba 🧪 | Latin | ✅ live |
 | `war` | Waray 🧪 | Latin | ✅ live |
 | `ban` | Balinese 🧪 | Latin | ⏳ to do |
 | `lt` | Lithuanian | Latin | ✅ live |
 | `jam` | Jamaican Patois 🧪 | Latin | ✅ live |
-| `bik` | Central Bikol 🧪 | Latin | ⏳ to do |
+| `bik` | Central Bikol 🧪 | Latin | ✅ live |
 | `sl` | Slovenian | Latin | ✅ live |
 | `bs` | Bosnian | Latin | ✅ live |
 
@@ -219,7 +219,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 |---|---|---|---|
 | `ss` | Swati 🧪 | Latin | ✅ live |
 | `gl` | Galician | Latin | ✅ live |
-| `pam` | Kapampangan 🧪 | Latin | ⏳ to do |
+| `pam` | Kapampangan 🧪 | Latin | ✅ live |
 | `kok` | Konkani 🧪 | Devanagari | ⏳ to do |
 | `mk` | Macedonian | Cyrillic | ✅ live |
 | `lv` | Latvian | Latin | ✅ live |
@@ -239,7 +239,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `et` | Estonian | Latin | ✅ live |
 | `sc` | Sardinian 🧪 | Latin | ✅ live |
 | `quc` | K'iche' 🧪 | Latin | ⏳ to do |
-| `tet` | Tetum 🧪 | Latin | ⏳ to do |
+| `tet` | Tetum 🧪 | Latin | ✅ live |
 | `eo` | Esperanto | Latin | ✅ live |
 | `rom` | Romani 🧪 | Latin | ⏳ to do |
 
