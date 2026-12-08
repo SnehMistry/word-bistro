@@ -122,7 +122,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 111 | Slovak | Slovenčina | Europe | Latin | 5M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Slovak%20language) (≈) |
 | 112 | Kyrgyz | Кыргызча | East & Central Asia | Cyrillic | 5M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Kyrgyz%20language) (≈) |
 | 113 | Tatar | Татарча | Europe | Cyrillic | 5M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tatar%20language) (≈) |
-| 114 | Swiss German | Schwiizerdütsch | Europe | Latin | 5M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Swiss%20German%20language) (≈) |
+| 114 | Swiss German | Schwiizerdütsch | Europe | Latin | 5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Swiss%20German%20language) (≈) |
 | 115 | Tamazight | ⵜⴰⵎⴰⵣⵉⵖⵜ | Middle East & North Africa | Tifinagh | 5M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tamazight%20language) (≈) |
 | 116 | Sicilian | Sicilianu | Europe | Latin | 4.7M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sicilian%20language) (≈) |
 | 117 | Tok Pisin | Tok Pisin | Southeast Asia & Pacific | Latin | 4M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tok%20Pisin%20language) (≈) |
@@ -150,7 +150,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 139 | Nahuatl | Nāhuatl | Americas | Latin | 1.7M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Nahuatl%20language) (≈) |
 | 140 | Chechen | Нохчийн | Europe | Cyrillic | 1.7M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Chechen%20language) (≈) |
 | 141 | Yiddish | ייִדיש | Europe | Hebrew | 1.5M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Yiddish%20language) (≈) |
-| 142 | Scots | Scots | Europe | Latin | 1.5M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Scots%20language) (≈) |
+| 142 | Scots | Scots | Europe | Latin | 1.5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Scots%20language) (≈) |
 | 143 | Venda | Tshivenḓa | Sub-Saharan Africa | Latin | 1.3M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Venda%20language) (≈) |
 | 144 | Estonian | Eesti | Europe | Latin | 1.2M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Estonian%20language) (≈) |
 | 145 | Sardinian | Sardu | Europe | Latin | 1M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sardinian%20language) (≈) |
@@ -182,7 +182,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 171 | Kiribati | Taetae ni Kiribati | Southeast Asia & Pacific | Latin | 100k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Kiribati%20language) (≈) |
 | 172 | Ladino | Djudeo-espanyol | Europe | Latin | 100k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ladino%20language) (≈) |
 | 173 | Tahitian | Reo Tahiti | Southeast Asia & Pacific | Latin | 70k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tahitian%20language) (≈) |
-| 174 | Faroese | Føroyskt | Europe | Latin | 70k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Faroese%20language) (≈) |
+| 174 | Faroese | Føroyskt | Europe | Latin | 70k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Faroese%20language) (≈) |
 | 175 | Romansh | Rumantsch | Europe | Latin | 60k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Romansh%20language) (≈) |
 | 176 | Chamorro | Finu' Chamoru | Southeast Asia & Pacific | Latin | 60k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Chamorro%20language) (≈) |
 | 177 | Marshallese | Kajin M̧ajeļ | Southeast Asia & Pacific | Latin | 60k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Marshallese%20language) (≈) |
