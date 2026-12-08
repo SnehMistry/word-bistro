@@ -14,5 +14,6 @@
 - Batches are written by at most 2 helper agents (5 languages each). Every file is then reviewed by hand and validated before commit.
 
 ## Swaps (accuracy rule: if a language can't be written confidently, pick another)
-- **Aymara → Dholuo (Luo)** and **Mapudungun → Fula (Fulfulde)**. Aymara and Mapudungun were left out because the core phrases couldn't be written with confidence. Fula (about 37M speakers) was the biggest gap in the list.
+- **Aymara → Dholuo (Luo)** and **Mapudungun → Fula (Fulfulde) → Neapolitan**. Aymara and Mapudungun were left out because the core phrases couldn't be written with confidence. Fula (about 37M speakers) was the biggest gap in the list.
 - **Tamazight → Algerian Arabic** and **Kikongo → Sudanese Arabic**. Tamazight couldn't reach the minimum with confident items, and "Kikongo" mixes two different varieties (Kituba and Kikongo proper). Both replacements are large languages that were missing from the list (about 36M and 37M speakers).
+- **Fula → Neapolitan.** Fula couldn't be written in one variety with confidence: numbers, greetings and core phrases differ between Pulaar and Fulfulde.

@@ -166,7 +166,7 @@ module.exports = [
   ['is', 'Icelandic', 'Íslenska', 'europe', 'latin', 0.4, 'is-IS', '', 'Skyr', 'cup:#f6eedd:#7a4b8a:#e8b04a'],
   ['ast', 'Asturian', 'Asturianu', 'europe', 'latin', 0.35, 'ast-ES', 'B', 'Fabada', 'stew:#f6eedd:#c0392b:#4e8a3e'],
   ['pap', 'Papiamento', 'Papiamentu', 'americas', 'latin', 0.3, 'pap-CW', 'B', 'Keshi yená', 'pie:#f2d04a:#a0522d:#4e8a3e'],
-  ['ff', 'Fula', 'Fulfulde', 'africa', 'latin', 37, 'ff-SN', 'B', 'Lacciri (millet couscous)', 'bowl:#e3c27a:#fbf4e6:#8a5a2b'],
+  ['nap', 'Neapolitan', 'Napulitano', 'europe', 'latin', 5.7, 'it-IT', 'B', 'Pizza margherita', 'pie:#d9452b:#fbf4e6:#4e8a3e'],
   ['to', 'Tongan', 'lea faka-Tonga', 'sea', 'latin', 0.2, 'to-TO', 'B', "'Ota 'ika", 'bowl:#fbf4e6:#e4572e:#7fbf6a'],
   ['br', 'Breton', 'Brezhoneg', 'europe', 'latin', 0.2, 'br-FR', 'B', 'Galette & crêpes', 'flatbread:#c98a4b:#f2d04a:#4e8a3e'],
   ['mi', 'Māori', 'Te Reo Māori', 'sea', 'latin', 0.19, 'mi-NZ', '', 'Hāngī', 'pan:#a0522d:#f2b632:#7fbf6a'],

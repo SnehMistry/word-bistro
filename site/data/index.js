@@ -104,6 +104,7 @@ WordBistro.setIndex([{"c":"zh","n":"Mandarin Chinese","nn":"中文","r":"eastasi
 {"c":"fi","n":"Finnish","nn":"Suomi","r":"europe","s":"latin","sp":6,"t":"fi-FI","f":"","d":"Karelian pie","k":"pastry:#c98a4b:#fbf4e6:#f2d04a"},
 {"c":"hr","n":"Croatian","nn":"Hrvatski","r":"europe","s":"latin","sp":6,"t":"hr-HR","f":"","d":"Štrukli","k":"pastry:#f6eedd:#e3a857:#fbf4e6"},
 {"c":"mn","n":"Mongolian","nn":"Монгол","r":"eastasia","s":"cyrillic","sp":6,"t":"mn-MN","f":"","d":"Buuz","k":"dumplings:#f6eedd:#a0522d:#4e8a3e"},
+{"c":"nap","n":"Neapolitan","nn":"Napulitano","r":"europe","s":"latin","sp":5.7,"t":"it-IT","f":"B","d":"Pizza margherita","k":"pie:#d9452b:#fbf4e6:#4e8a3e"},
 {"c":"nso","n":"Northern Sotho","nn":"Sesotho sa Leboa","r":"africa","s":"latin","sp":5,"t":"nso-ZA","f":"B","d":"Bogobe","k":"balls:#fbf4e6:#a0522d:#4e8a3e"},
 {"c":"be","n":"Belarusian","nn":"Беларуская","r":"europe","s":"cyrillic","sp":5,"t":"be-BY","f":"B","d":"Draniki","k":"cake:#e3a857:#fbf4e6:#a0522d"},
 {"c":"no","n":"Norwegian","nn":"Norsk","r":"europe","s":"latin","sp":5,"t":"nb-NO","f":"","d":"Salmon","k":"fish:#f28c6b:#fbf4e6:#4e8a3e"},
