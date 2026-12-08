@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**125 / 200 languages live** (10 Full Menu + 115 of 190 Tasting Menu).
+**131 / 200 languages live** (10 Full Menu + 121 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -134,7 +134,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `nan` | Taiwanese Hokkien 🧪 | Chinese (Traditional) | ✅ live |
 | `rn` | Kirundi 🧪 | Latin | ✅ live |
 
-### Batch 8 ⏳
+### Batch 8 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -146,7 +146,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ca` | Catalan | Latin | ✅ live |
 | `sr` | Serbian | Cyrillic | ✅ live |
 | `hil` | Hiligaynon 🧪 | Latin | ✅ live |
-| `tg` | Tajik 🧪 | Cyrillic | ⏳ to do |
+| `tg` | Tajik 🧪 | Cyrillic | ✅ live |
 | `he` | Hebrew | Hebrew | ✅ live |
 
 ### Batch 9 ⏳
@@ -158,10 +158,10 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `kri` | Krio 🧪 | Latin | ⏳ to do |
 | `ki` | Kikuyu 🧪 | Latin | ⏳ to do |
 | `sq` | Albanian | Latin | ✅ live |
-| `hy` | Armenian | Armenian | ⏳ to do |
+| `hy` | Armenian | Armenian | ✅ live |
 | `kab` | Kabyle 🧪 | Latin | ⏳ to do |
 | `ee` | Ewe 🧪 | Latin | ⏳ to do |
-| `tk` | Turkmen 🧪 | Latin | ⏳ to do |
+| `tk` | Turkmen 🧪 | Latin | ✅ live |
 | `kg` | Kikongo 🧪 | Latin | ⏳ to do |
 
 ### Batch 10 ⏳
@@ -172,7 +172,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `da` | Danish | Latin | ✅ live |
 | `fi` | Finnish | Latin | ✅ live |
 | `hr` | Croatian | Latin | ✅ live |
-| `mn` | Mongolian | Cyrillic | ⏳ to do |
+| `mn` | Mongolian | Cyrillic | ✅ live |
 | `bo` | Tibetan 🧪 | Tibetan | ⏳ to do |
 | `ckb` | Kurdish (Sorani) 🧪 | Arabic | ⏳ to do |
 | `nso` | Northern Sotho 🧪 | Latin | ⏳ to do |
@@ -184,13 +184,13 @@ git add -A && git commit -m "Batch N: ..." && git push
 | Code | Language | Script | Status |
 |---|---|---|---|
 | `sk` | Slovak | Latin | ✅ live |
-| `ky` | Kyrgyz 🧪 | Cyrillic | ⏳ to do |
+| `ky` | Kyrgyz 🧪 | Cyrillic | ✅ live |
 | `tt` | Tatar 🧪 | Cyrillic | ⏳ to do |
 | `gsw` | Swiss German 🧪 | Latin | ✅ live |
 | `tzm` | Tamazight 🧪 | Tifinagh | ⏳ to do |
 | `scn` | Sicilian 🧪 | Latin | ⏳ to do |
 | `tpi` | Tok Pisin 🧪 | Latin | ✅ live |
-| `ka` | Georgian | Georgian | ⏳ to do |
+| `ka` | Georgian | Georgian | ✅ live |
 | `ts` | Tsonga 🧪 | Latin | ⏳ to do |
 | `hmn` | Hmong 🧪 | Latin | ⏳ to do |
 
