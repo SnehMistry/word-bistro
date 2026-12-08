@@ -65,7 +65,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 54 | Zulu | isiZulu | Sub-Saharan Africa | Latin | 28M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Zulu%20language) (≈) |
 | 55 | Romanian | Română | Europe | Latin | 25M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Romanian%20language) (≈) |
 | 56 | Dutch | Nederlands | Europe | Latin | 25M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Dutch%20language) (≈) |
-| 57 | Assamese | অসমীয়া | South Asia | Bengali–Assamese | 25M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Assamese%20language) (≈) |
+| 57 | Assamese | অসমীয়া | South Asia | Bengali–Assamese | 25M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Assamese%20language) (≈) |
 | 58 | Malagasy | Malagasy | Sub-Saharan Africa | Latin | 25M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Malagasy%20language) (≈) |
 | 59 | Azerbaijani | Azərbaycanca | Middle East & North Africa | Latin | 24M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Azerbaijani%20language) (≈) |
 | 60 | Somali | Soomaali | Sub-Saharan Africa | Latin | 22M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Somali%20language) (≈) |

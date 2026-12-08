@@ -56,6 +56,7 @@ WordBistro.setIndex([{"c":"zh","n":"Mandarin Chinese","nn":"中文","r":"eastasi
 {"c":"zu","n":"Zulu","nn":"isiZulu","r":"africa","s":"latin","sp":28,"t":"zu-ZA","f":"","d":"Pap & chakalaka","k":"balls:#fbf4e6:#d9452b:#f2b632"},
 {"c":"ro","n":"Romanian","nn":"Română","r":"europe","s":"latin","sp":25,"t":"ro-RO","f":"","d":"Sarmale","k":"roll:#6f8f3e:#a0522d:#fbf4e6"},
 {"c":"nl","n":"Dutch","nn":"Nederlands","r":"europe","s":"latin","sp":25,"t":"nl-NL","f":"","d":"Stroopwafel","k":"pie:#d99a4e:#a0682d:#f2d39a"},
+{"c":"as","n":"Assamese","nn":"অসমীয়া","r":"southasia","s":"bengali","sp":25,"t":"as-IN","f":"B","d":"Masor tenga","k":"stew:#e4572e:#f2b632:#4e8a3e"},
 {"c":"mg","n":"Malagasy","nn":"Malagasy","r":"africa","s":"latin","sp":25,"t":"mg-MG","f":"B","d":"Romazava","k":"stew:#3f7a32:#a0522d:#f2d39a"},
 {"c":"az","n":"Azerbaijani","nn":"Azərbaycanca","r":"mena","s":"latin","sp":24,"t":"az-AZ","f":"","d":"Dolma","k":"roll:#4e7a32:#a0522d:#fbf4e6"},
 {"c":"so","n":"Somali","nn":"Soomaali","r":"africa","s":"latin","sp":22,"t":"so-SO","f":"B","d":"Sambuus","k":"pastry:#e3a857:#a0522d:#4e8a3e"},

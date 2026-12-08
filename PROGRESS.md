@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**71 / 200 languages live** (10 Full Menu + 61 of 190 Tasting Menu).
+**72 / 200 languages live** (10 Full Menu + 62 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -88,7 +88,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ne` | Nepali | Devanagari | ✅ live |
 | `ig` | Igbo 🧪 | Latin | ✅ live |
 
-### Batch 5 ⏳
+### Batch 5 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -98,7 +98,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `zu` | Zulu | Latin | ✅ live |
 | `ro` | Romanian | Latin | ✅ live |
 | `nl` | Dutch | Latin | ✅ live |
-| `as` | Assamese 🧪 | Bengali–Assamese | ⏳ to do |
+| `as` | Assamese 🧪 | Bengali–Assamese | ✅ live |
 | `mg` | Malagasy 🧪 | Latin | ✅ live |
 | `az` | Azerbaijani | Latin | ✅ live |
 | `so` | Somali 🧪 | Latin | ✅ live |
