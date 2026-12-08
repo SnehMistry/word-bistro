@@ -29,4 +29,17 @@ WordBistro.setIndex([{"c":"zh","n":"Mandarin Chinese","nn":"中文","r":"eastasi
 {"c":"ms","n":"Malay","nn":"Bahasa Melayu","r":"sea","s":"latin","sp":80,"t":"ms-MY","f":"","d":"Nasi lemak","k":"rice:#fbf4e6:#d9452b:#4e8a3e"},
 {"c":"am","n":"Amharic","nn":"አማርኛ","r":"africa","s":"ethiopic","sp":78,"t":"am-ET","f":"","d":"Injera with wot","k":"flatbread:#d8c3a0:#a0522d:#d9452b"},
 {"c":"th","n":"Thai","nn":"ไทย","r":"sea","s":"thai","sp":71,"t":"th-TH","f":"N","d":"Pad thai","k":"noodles:#e9b96e:#e4572e:#7fbf6a"},
-{"c":"it","n":"Italian","nn":"Italiano","r":"europe","s":"latin","sp":66,"t":"it-IT","f":"F","d":"Pizza","k":"pizza"}]);
+{"c":"jv","n":"Javanese","nn":"Basa Jawa","r":"sea","s":"latin","sp":69,"t":"jv-ID","f":"B","d":"Gudeg","k":"stew:#8a4b2a:#fbf4e6:#f2b632"},
+{"c":"it","n":"Italian","nn":"Italiano","r":"europe","s":"latin","sp":66,"t":"it-IT","f":"F","d":"Pizza","k":"pizza"},
+{"c":"gu","n":"Gujarati","nn":"ગુજરાતી","r":"southasia","s":"gujarati","sp":62,"t":"gu-IN","f":"","d":"Dhokla","k":"cake:#f2d04a:#e8b830:#4e8a3e"},
+{"c":"kn","n":"Kannada","nn":"ಕನ್ನಡ","r":"southasia","s":"kannada","sp":59,"t":"kn-IN","f":"","d":"Bisi bele bath","k":"rice:#c9782b:#f2b632:#4e8a3e"},
+{"c":"apc","n":"Levantine Arabic","nn":"شامي","r":"mena","s":"arabic","sp":58,"t":"ar-SY","f":"RB","d":"Falafel & hummus","k":"balls:#8a5a2b:#e9cf9a:#4e8a3e"},
+{"c":"bho","n":"Bhojpuri","nn":"भोजपुरी","r":"southasia","s":"devanagari","sp":53,"t":"hi-IN","f":"B","d":"Litti chokha","k":"balls:#c27a3a:#e9b96e:#4e8a3e"},
+{"c":"yo","n":"Yoruba","nn":"Yorùbá","r":"africa","s":"latin","sp":53,"t":"yo-NG","f":"B","d":"Pounded yam & egusi","k":"balls:#f6eedd:#e8a33d:#3f7a32"},
+{"c":"ps","n":"Pashto","nn":"پښتو","r":"southasia","s":"arabic","sp":45,"t":"ps-AF","f":"RB","d":"Kabuli pulao","k":"rice:#b8783e:#e4572e:#f2b632"},
+{"c":"om","n":"Oromo","nn":"Afaan Oromoo","r":"africa","s":"latin","sp":45,"t":"om-ET","f":"B","d":"Chechebsa","k":"flatbread:#e3a857:#a0522d:#f5e6c4"},
+{"c":"my","n":"Burmese","nn":"မြန်မာ","r":"sea","s":"myanmar","sp":43,"t":"my-MM","f":"NB","d":"Mohinga","k":"noodles:#e8b04a:#c9782b:#4e8a3e"},
+{"c":"pl","n":"Polish","nn":"Polski","r":"europe","s":"latin","sp":41,"t":"pl-PL","f":"","d":"Pierogi","k":"dumplings:#f6e3b8:#c98a4b:#4e8a3e"},
+{"c":"uk","n":"Ukrainian","nn":"Українська","r":"europe","s":"cyrillic","sp":39,"t":"uk-UA","f":"","d":"Borscht","k":"bowl:#a3203a:#fbf4e6:#4e8a3e"},
+{"c":"uz","n":"Uzbek","nn":"Oʻzbekcha","r":"eastasia","s":"latin","sp":35,"t":"uz-UZ","f":"","d":"Plov","k":"rice:#e8a33d:#d9452b:#8a5a2b"},
+{"c":"ne","n":"Nepali","nn":"नेपाली","r":"southasia","s":"devanagari","sp":32,"t":"ne-NP","f":"","d":"Momo","k":"dumplings:#fbf4e6:#b9a58a:#d9452b"}]);

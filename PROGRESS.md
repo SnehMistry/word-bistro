@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**30 / 200 languages live** (10 Full Menu + 20 of 190 Tasting Menu).
+**43 / 200 languages live** (10 Full Menu + 33 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -58,20 +58,20 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `am` | Amharic | Ge'ez (Ethiopic) | ✅ live |
 | `th` | Thai | Thai | ✅ live |
 
-### Batch 3 ⏳
+### Batch 3 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `jv` | Javanese 🧪 | Latin | ⏳ to do |
-| `gu` | Gujarati | Gujarati | ⏳ to do |
-| `kn` | Kannada | Kannada | ⏳ to do |
-| `apc` | Levantine Arabic 🧪 | Arabic | ⏳ to do |
-| `bho` | Bhojpuri 🧪 | Devanagari | ⏳ to do |
-| `yo` | Yoruba 🧪 | Latin | ⏳ to do |
-| `ps` | Pashto 🧪 | Arabic | ⏳ to do |
-| `om` | Oromo 🧪 | Latin | ⏳ to do |
-| `my` | Burmese 🧪 | Myanmar | ⏳ to do |
-| `pl` | Polish | Latin | ⏳ to do |
+| `jv` | Javanese 🧪 | Latin | ✅ live |
+| `gu` | Gujarati | Gujarati | ✅ live |
+| `kn` | Kannada | Kannada | ✅ live |
+| `apc` | Levantine Arabic 🧪 | Arabic | ✅ live |
+| `bho` | Bhojpuri 🧪 | Devanagari | ✅ live |
+| `yo` | Yoruba 🧪 | Latin | ✅ live |
+| `ps` | Pashto 🧪 | Arabic | ✅ live |
+| `om` | Oromo 🧪 | Latin | ✅ live |
+| `my` | Burmese 🧪 | Myanmar | ✅ live |
+| `pl` | Polish | Latin | ✅ live |
 
 ### Batch 4 ⏳
 
@@ -80,12 +80,12 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ln` | Lingala 🧪 | Latin | ⏳ to do |
 | `or` | Odia 🧪 | Odia | ⏳ to do |
 | `su` | Sundanese 🧪 | Latin | ⏳ to do |
-| `uk` | Ukrainian | Cyrillic | ⏳ to do |
+| `uk` | Ukrainian | Cyrillic | ✅ live |
 | `ml` | Malayalam | Malayalam | ⏳ to do |
-| `uz` | Uzbek | Latin | ⏳ to do |
+| `uz` | Uzbek | Latin | ✅ live |
 | `mai` | Maithili 🧪 | Devanagari | ⏳ to do |
 | `sd` | Sindhi 🧪 | Arabic | ⏳ to do |
-| `ne` | Nepali | Devanagari | ⏳ to do |
+| `ne` | Nepali | Devanagari | ✅ live |
 | `ig` | Igbo 🧪 | Latin | ⏳ to do |
 
 ### Batch 5 ⏳

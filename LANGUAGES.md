@@ -38,26 +38,26 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 27 | Malay | Bahasa Melayu | Southeast Asia & Pacific | Latin | 80M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Malay%20language) (≈) |
 | 28 | Amharic | አማርኛ | Sub-Saharan Africa | Ge'ez (Ethiopic) | 78M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
 | 29 | Thai | ไทย | Southeast Asia & Pacific | Thai | 71M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 30 | Javanese | Basa Jawa | Southeast Asia & Pacific | Latin | 69M | 🥄 Tasting 🧪 | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 30 | Javanese | Basa Jawa | Southeast Asia & Pacific | Latin | 69M | 🥄 Tasting 🧪 | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
 | 31 | Italian | Italiano | Europe | Latin | 66M | 🍽️ Full | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 32 | Gujarati | ગુજરાતી | South Asia | Gujarati | 62M | 🥄 Tasting | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 33 | Kannada | ಕನ್ನಡ | South Asia | Kannada | 59M | 🥄 Tasting | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 34 | Levantine Arabic | شامي | Middle East & North Africa | Arabic | 58M | 🥄 Tasting 🧪 | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 35 | Bhojpuri | भोजपुरी | South Asia | Devanagari | 53M | 🥄 Tasting 🧪 | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 36 | Yoruba | Yorùbá | Sub-Saharan Africa | Latin | 53M | 🥄 Tasting 🧪 | ⏳ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
-| 37 | Pashto | پښتو | South Asia | Arabic | 45M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Pashto%20language) (≈) |
-| 38 | Oromo | Afaan Oromoo | Sub-Saharan Africa | Latin | 45M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Oromo%20language) (≈) |
-| 39 | Burmese | မြန်မာ | Southeast Asia & Pacific | Myanmar | 43M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Burmese%20language) (≈) |
-| 40 | Polish | Polski | Europe | Latin | 41M | 🥄 Tasting | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Polish%20language) (≈) |
+| 32 | Gujarati | ગુજરાતી | South Asia | Gujarati | 62M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 33 | Kannada | ಕನ್ನಡ | South Asia | Kannada | 59M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 34 | Levantine Arabic | شامي | Middle East & North Africa | Arabic | 58M | 🥄 Tasting 🧪 | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 35 | Bhojpuri | भोजपुरी | South Asia | Devanagari | 53M | 🥄 Tasting 🧪 | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 36 | Yoruba | Yorùbá | Sub-Saharan Africa | Latin | 53M | 🥄 Tasting 🧪 | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
+| 37 | Pashto | پښتو | South Asia | Arabic | 45M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Pashto%20language) (≈) |
+| 38 | Oromo | Afaan Oromoo | Sub-Saharan Africa | Latin | 45M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Oromo%20language) (≈) |
+| 39 | Burmese | မြန်မာ | Southeast Asia & Pacific | Myanmar | 43M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Burmese%20language) (≈) |
+| 40 | Polish | Polski | Europe | Latin | 41M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Polish%20language) (≈) |
 | 41 | Lingala | Lingála | Sub-Saharan Africa | Latin | 40M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lingala%20language) (≈) |
 | 42 | Odia | ଓଡ଼ିଆ | South Asia | Odia | 40M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Odia%20language) (≈) |
 | 43 | Sundanese | Basa Sunda | Southeast Asia & Pacific | Latin | 40M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sundanese%20language) (≈) |
-| 44 | Ukrainian | Українська | Europe | Cyrillic | 39M | 🥄 Tasting | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ukrainian%20language) (≈) |
+| 44 | Ukrainian | Українська | Europe | Cyrillic | 39M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ukrainian%20language) (≈) |
 | 45 | Malayalam | മലയാളം | South Asia | Malayalam | 38M | 🥄 Tasting | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Malayalam%20language) (≈) |
-| 46 | Uzbek | Oʻzbekcha | East & Central Asia | Latin | 35M | 🥄 Tasting | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Uzbek%20language) (≈) |
+| 46 | Uzbek | Oʻzbekcha | East & Central Asia | Latin | 35M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Uzbek%20language) (≈) |
 | 47 | Maithili | मैथिली | South Asia | Devanagari | 34M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Maithili%20language) (≈) |
 | 48 | Sindhi | سنڌي | South Asia | Arabic | 33M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sindhi%20language) (≈) |
-| 49 | Nepali | नेपाली | South Asia | Devanagari | 32M | 🥄 Tasting | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Nepali%20language) (≈) |
+| 49 | Nepali | नेपाली | South Asia | Devanagari | 32M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Nepali%20language) (≈) |
 | 50 | Igbo | Asụsụ Igbo | Sub-Saharan Africa | Latin | 31M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Igbo%20language) (≈) |
 | 51 | Moroccan Arabic | الدارجة | Middle East & North Africa | Arabic | 30M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Moroccan%20Arabic%20language) (≈) |
 | 52 | Lao | ລາວ | Southeast Asia & Pacific | Lao | 30M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lao%20language) (≈) |
