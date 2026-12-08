@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**183 / 200 languages live** (10 Full Menu + 173 of 190 Tasting Menu).
+**189 / 200 languages live** (10 Full Menu + 179 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -279,9 +279,9 @@ git add -A && git commit -m "Batch N: ..." && git push
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `nv` | Navajo 🧪 | Latin | ⏳ to do |
+| `nv` | Navajo 🧪 | Latin | ✅ live |
 | `co` | Corsican 🧪 | Latin | ✅ live |
-| `cr` | Plains Cree 🧪 | Latin | ⏳ to do |
+| `cr` | Plains Cree 🧪 | Latin | ✅ live |
 | `lad` | Ladino 🧪 | Latin | ✅ live |
 | `ty` | Tahitian 🧪 | Latin | ✅ live |
 | `fo` | Faroese 🧪 | Latin | ✅ live |
@@ -294,8 +294,8 @@ git add -A && git commit -m "Batch N: ..." && git push
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `oj` | Ojibwe 🧪 | Latin | ⏳ to do |
-| `iu` | Inuktitut 🧪 | Canadian syllabics | ⏳ to do |
+| `oj` | Ojibwe 🧪 | Latin | ✅ live |
+| `iu` | Inuktitut 🧪 | Canadian syllabics | ✅ live |
 | `sa` | Sanskrit 🧪 | Devanagari | ✅ live |
 | `se` | Northern Sámi 🧪 | Latin | ✅ live |
 | `haw` | Hawaiian 🧪 | Latin | ✅ live |
@@ -303,13 +303,13 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `cho` | Choctaw 🧪 | Latin | ⏳ to do |
 | `tok` | Toki Pona 🧪 | Latin | ✅ live |
 | `kw` | Cornish 🧪 | Latin | ✅ live |
-| `chr` | Cherokee 🧪 | Cherokee syllabary | ⏳ to do |
+| `chr` | Cherokee 🧪 | Cherokee syllabary | ✅ live |
 
 ### Batch 19 ⏳
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `lkt` | Lakota 🧪 | Latin | ⏳ to do |
+| `lkt` | Lakota 🧪 | Latin | ✅ live |
 | `gv` | Manx 🧪 | Latin | ✅ live |
 | `ain` | Ainu 🧪 | Japanese kana & kanji | ⏳ to do |
 | `ia` | Interlingua 🧪 | Latin | ✅ live |
