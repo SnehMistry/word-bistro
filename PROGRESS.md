@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**158 / 200 languages live** (10 Full Menu + 148 of 190 Tasting Menu).
+**163 / 200 languages live** (10 Full Menu + 153 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -152,7 +152,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `hil` | Hiligaynon 🧪 | Latin | ✅ live |
 | `tg` | Tajik 🧪 | Cyrillic | ✅ live |
 
-### Batch 9 ⏳
+### Batch 9 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -163,7 +163,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ki` | Kikuyu 🧪 | Latin | ✅ live |
 | `sq` | Albanian | Latin | ✅ live |
 | `hy` | Armenian | Armenian | ✅ live |
-| `kab` | Kabyle 🧪 | Latin | ⏳ to do |
+| `kab` | Kabyle 🧪 | Latin | ✅ live |
 | `ee` | Ewe 🧪 | Latin | ✅ live |
 | `tk` | Turkmen 🧪 | Latin | ✅ live |
 
@@ -203,11 +203,11 @@ git add -A && git commit -m "Batch N: ..." && git push
 |---|---|---|---|
 | `ts` | Tsonga 🧪 | Latin | ✅ live |
 | `hmn` | Hmong 🧪 | Latin | ⏳ to do |
-| `bem` | Bemba 🧪 | Latin | ⏳ to do |
+| `bem` | Bemba 🧪 | Latin | ✅ live |
 | `war` | Waray 🧪 | Latin | ✅ live |
 | `ban` | Balinese 🧪 | Latin | ⏳ to do |
 | `lt` | Lithuanian | Latin | ✅ live |
-| `jam` | Jamaican Patois 🧪 | Latin | ⏳ to do |
+| `jam` | Jamaican Patois 🧪 | Latin | ✅ live |
 | `bik` | Central Bikol 🧪 | Latin | ⏳ to do |
 | `sl` | Slovenian | Latin | ✅ live |
 | `bs` | Bosnian | Latin | ✅ live |
@@ -216,7 +216,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `ss` | Swati 🧪 | Latin | ⏳ to do |
+| `ss` | Swati 🧪 | Latin | ✅ live |
 | `gl` | Galician | Latin | ✅ live |
 | `pam` | Kapampangan 🧪 | Latin | ⏳ to do |
 | `kok` | Konkani 🧪 | Devanagari | ⏳ to do |
@@ -234,7 +234,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ce` | Chechen 🧪 | Cyrillic | ⏳ to do |
 | `yi` | Yiddish 🧪 | Hebrew | ✅ live |
 | `sco` | Scots 🧪 | Latin | ✅ live |
-| `ve` | Venda 🧪 | Latin | ⏳ to do |
+| `ve` | Venda 🧪 | Latin | ✅ live |
 | `et` | Estonian | Latin | ✅ live |
 | `sc` | Sardinian 🧪 | Latin | ✅ live |
 | `quc` | K'iche' 🧪 | Latin | ⏳ to do |

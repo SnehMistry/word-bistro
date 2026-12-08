@@ -106,7 +106,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 95 | Kikuyu | Gĩkũyũ | Sub-Saharan Africa | Latin | 8M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Kikuyu%20language) (≈) |
 | 96 | Albanian | Shqip | Europe | Latin | 7.5M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Albanian%20language) (≈) |
 | 97 | Armenian | Հայերեն | Europe | Armenian | 7M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Armenian%20language) (≈) |
-| 98 | Kabyle | Taqbaylit | Middle East & North Africa | Latin | 7M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Kabyle%20language) (≈) |
+| 98 | Kabyle | Taqbaylit | Middle East & North Africa | Latin | 7M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Kabyle%20language) (≈) |
 | 99 | Ewe | Eʋegbe | Sub-Saharan Africa | Latin | 7M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ewe%20language) (≈) |
 | 100 | Turkmen | Türkmençe | East & Central Asia | Latin | 7M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Turkmen%20language) (≈) |
 | 101 | Kikongo | Kikongo | Sub-Saharan Africa | Latin | 7M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Kikongo%20language) (≈) |
@@ -131,15 +131,15 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 120 | Georgian | ქართული | Europe | Georgian | 4M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Georgian%20language) (≈) |
 | 121 | Tsonga | Xitsonga | Sub-Saharan Africa | Latin | 4M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tsonga%20language) (≈) |
 | 122 | Hmong | Hmoob | Southeast Asia & Pacific | Latin | 4M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Hmong%20language) (≈) |
-| 123 | Bemba | Ichibemba | Sub-Saharan Africa | Latin | 4M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Bemba%20language) (≈) |
+| 123 | Bemba | Ichibemba | Sub-Saharan Africa | Latin | 4M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Bemba%20language) (≈) |
 | 124 | Waray | Winaray | Southeast Asia & Pacific | Latin | 3.6M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Waray%20language) (≈) |
 | 125 | Balinese | Basa Bali | Southeast Asia & Pacific | Latin | 3.3M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Balinese%20language) (≈) |
 | 126 | Lithuanian | Lietuvių | Europe | Latin | 3M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lithuanian%20language) (≈) |
-| 127 | Jamaican Patois | Patwa | Americas | Latin | 3M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Jamaican%20Patois%20language) (≈) |
+| 127 | Jamaican Patois | Patwa | Americas | Latin | 3M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Jamaican%20Patois%20language) (≈) |
 | 128 | Central Bikol | Bikol Naga | Southeast Asia & Pacific | Latin | 2.5M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Central%20Bikol%20language) (≈) |
 | 129 | Slovenian | Slovenščina | Europe | Latin | 2.5M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Slovenian%20language) (≈) |
 | 130 | Bosnian | Bosanski | Europe | Latin | 2.5M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Bosnian%20language) (≈) |
-| 131 | Swati | siSwati | Sub-Saharan Africa | Latin | 2.5M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Swati%20language) (≈) |
+| 131 | Swati | siSwati | Sub-Saharan Africa | Latin | 2.5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Swati%20language) (≈) |
 | 132 | Galician | Galego | Europe | Latin | 2.4M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Galician%20language) (≈) |
 | 133 | Kapampangan | Kapampangan | Southeast Asia & Pacific | Latin | 2.4M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Kapampangan%20language) (≈) |
 | 134 | Konkani | कोंकणी | South Asia | Devanagari | 2.3M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Konkani%20language) (≈) |
@@ -152,7 +152,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 141 | Chechen | Нохчийн | Europe | Cyrillic | 1.7M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Chechen%20language) (≈) |
 | 142 | Yiddish | ייִדיש | Europe | Hebrew | 1.5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Yiddish%20language) (≈) |
 | 143 | Scots | Scots | Europe | Latin | 1.5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Scots%20language) (≈) |
-| 144 | Venda | Tshivenḓa | Sub-Saharan Africa | Latin | 1.3M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Venda%20language) (≈) |
+| 144 | Venda | Tshivenḓa | Sub-Saharan Africa | Latin | 1.3M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Venda%20language) (≈) |
 | 145 | Estonian | Eesti | Europe | Latin | 1.2M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Estonian%20language) (≈) |
 | 146 | Sardinian | Sardu | Europe | Latin | 1M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sardinian%20language) (≈) |
 | 147 | K'iche' | K'iche' | Americas | Latin | 1M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=K'iche'%20language) (≈) |
