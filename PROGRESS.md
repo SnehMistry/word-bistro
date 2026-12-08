@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**189 / 200 languages live** (10 Full Menu + 179 of 190 Tasting Menu).
+**195 / 200 languages live** (10 Full Menu + 185 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -50,7 +50,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `vi` | Vietnamese | Latin | ✅ live |
 | `te` | Telugu | Telugu | ✅ live |
 
-### Batch 2 ⏳
+### Batch 2 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -62,10 +62,10 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `yue` | Cantonese | Chinese (Traditional) | ✅ live |
 | `fa` | Persian | Arabic | ✅ live |
 | `ms` | Malay | Latin | ✅ live |
-| `wuu` | Wu Chinese (Shanghainese) 🧪 | Chinese (Simplified) | ⏳ to do |
+| `wuu` | Wu Chinese (Shanghainese) 🧪 | Chinese (Simplified) | ✅ live |
 | `am` | Amharic | Ge'ez (Ethiopic) | ✅ live |
 
-### Batch 3 ⏳
+### Batch 3 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -78,7 +78,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `yo` | Yoruba 🧪 | Latin | ✅ live |
 | `ps` | Pashto 🧪 | Arabic | ✅ live |
 | `om` | Oromo 🧪 | Latin | ✅ live |
-| `hak` | Hakka 🧪 | Chinese (Traditional) | ⏳ to do |
+| `hak` | Hakka 🧪 | Chinese (Traditional) | ✅ live |
 
 ### Batch 4 ✅
 
@@ -95,7 +95,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `arq` | Algerian Arabic 🧪 | Arabic | ✅ live |
 | `uz` | Uzbek | Latin | ✅ live |
 
-### Batch 5 ⏳
+### Batch 5 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -105,7 +105,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ig` | Igbo 🧪 | Latin | ✅ live |
 | `ary` | Moroccan Arabic 🧪 | Arabic | ✅ live |
 | `lo` | Lao 🧪 | Lao | ✅ live |
-| `acm` | Iraqi Arabic 🧪 | Arabic | ⏳ to do |
+| `acm` | Iraqi Arabic 🧪 | Arabic | ✅ live |
 | `ceb` | Cebuano 🧪 | Latin | ✅ live |
 | `zu` | Zulu | Latin | ✅ live |
 | `ro` | Romanian | Latin | ✅ live |
@@ -200,7 +200,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `gsw` | Swiss German 🧪 | Latin | ✅ live |
 | `luo` | Dholuo 🧪 | Latin | ✅ live |
 
-### Batch 12 ⏳
+### Batch 12 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -211,7 +211,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `hmn` | Hmong 🧪 | Latin | ✅ live |
 | `bem` | Bemba 🧪 | Latin | ✅ live |
 | `war` | Waray 🧪 | Latin | ✅ live |
-| `ban` | Balinese 🧪 | Latin | ⏳ to do |
+| `ban` | Balinese 🧪 | Latin | ✅ live |
 | `lt` | Lithuanian | Latin | ✅ live |
 | `jam` | Jamaican Patois 🧪 | Latin | ✅ live |
 
@@ -237,7 +237,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `nds` | Low German 🧪 | Latin | ✅ live |
 | `ga` | Irish | Latin | ✅ live |
 | `nah` | Nahuatl 🧪 | Latin | ✅ live |
-| `ce` | Chechen 🧪 | Cyrillic | ⏳ to do |
+| `ce` | Chechen 🧪 | Cyrillic | ✅ live |
 | `yi` | Yiddish 🧪 | Hebrew | ✅ live |
 | `sco` | Scots 🧪 | Latin | ✅ live |
 | `ve` | Venda 🧪 | Latin | ✅ live |
@@ -245,13 +245,13 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `sc` | Sardinian 🧪 | Latin | ✅ live |
 | `quc` | K'iche' 🧪 | Latin | ⏳ to do |
 
-### Batch 15 ⏳
+### Batch 15 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
 | `tet` | Tetum 🧪 | Latin | ✅ live |
 | `eo` | Esperanto | Latin | ✅ live |
-| `rom` | Romani 🧪 | Latin | ⏳ to do |
+| `rom` | Romani 🧪 | Latin | ✅ live |
 | `cy` | Welsh | Latin | ✅ live |
 | `eu` | Basque | Latin | ✅ live |
 | `yua` | Yucatec Maya 🧪 | Latin | ✅ live |

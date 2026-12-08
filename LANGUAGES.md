@@ -36,7 +36,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 25 | Persian | فارسی | Middle East & North Africa | Arabic | 82M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
 | 26 | Korean | 한국어 | East & Central Asia | Hangul | 82M | 🍽️ Full | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
 | 27 | Malay | Bahasa Melayu | Southeast Asia & Pacific | Latin | 80M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Malay%20language) (≈) |
-| 28 | Wu Chinese (Shanghainese) | 上海闲话 | East & Central Asia | Chinese (Simplified) | 80M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Wu%20Chinese%20(Shanghainese)%20language) (≈) |
+| 28 | Wu Chinese (Shanghainese) | 上海闲话 | East & Central Asia | Chinese (Simplified) | 80M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Wu%20Chinese%20(Shanghainese)%20language) (≈) |
 | 29 | Amharic | አማርኛ | Sub-Saharan Africa | Ge'ez (Ethiopic) | 78M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
 | 30 | Thai | ไทย | Southeast Asia & Pacific | Thai | 71M | 🥄 Tasting | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
 | 31 | Javanese | Basa Jawa | Southeast Asia & Pacific | Latin | 69M | 🥄 Tasting 🧪 | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
@@ -48,7 +48,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 37 | Yoruba | Yorùbá | Sub-Saharan Africa | Latin | 53M | 🥄 Tasting 🧪 | ✅ | [Ethnologue 2026 via Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) |
 | 38 | Pashto | پښتو | South Asia | Arabic | 45M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Pashto%20language) (≈) |
 | 39 | Oromo | Afaan Oromoo | Sub-Saharan Africa | Latin | 45M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Oromo%20language) (≈) |
-| 40 | Hakka | 客家話 | East & Central Asia | Chinese (Traditional) | 44M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Hakka%20language) (≈) |
+| 40 | Hakka | 客家話 | East & Central Asia | Chinese (Traditional) | 44M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Hakka%20language) (≈) |
 | 41 | Burmese | မြန်မာ | Southeast Asia & Pacific | Myanmar | 43M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Burmese%20language) (≈) |
 | 42 | Polish | Polski | Europe | Latin | 41M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Polish%20language) (≈) |
 | 43 | Lingala | Lingála | Sub-Saharan Africa | Latin | 40M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lingala%20language) (≈) |
@@ -65,7 +65,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 54 | Igbo | Asụsụ Igbo | Sub-Saharan Africa | Latin | 31M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Igbo%20language) (≈) |
 | 55 | Moroccan Arabic | الدارجة | Middle East & North Africa | Arabic | 30M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Moroccan%20Arabic%20language) (≈) |
 | 56 | Lao | ລາວ | Southeast Asia & Pacific | Lao | 30M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lao%20language) (≈) |
-| 57 | Iraqi Arabic | عراقي | Middle East & North Africa | Arabic | 30M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Iraqi%20Arabic%20language) (≈) |
+| 57 | Iraqi Arabic | عراقي | Middle East & North Africa | Arabic | 30M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Iraqi%20Arabic%20language) (≈) |
 | 58 | Cebuano | Binisaya | Southeast Asia & Pacific | Latin | 28M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Cebuano%20language) (≈) |
 | 59 | Zulu | isiZulu | Sub-Saharan Africa | Latin | 28M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Zulu%20language) (≈) |
 | 60 | Romanian | Română | Europe | Latin | 25M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Romanian%20language) (≈) |
@@ -136,7 +136,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 125 | Hmong | Hmoob | Southeast Asia & Pacific | Latin | 4M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Hmong%20language) (≈) |
 | 126 | Bemba | Ichibemba | Sub-Saharan Africa | Latin | 4M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Bemba%20language) (≈) |
 | 127 | Waray | Winaray | Southeast Asia & Pacific | Latin | 3.6M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Waray%20language) (≈) |
-| 128 | Balinese | Basa Bali | Southeast Asia & Pacific | Latin | 3.3M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Balinese%20language) (≈) |
+| 128 | Balinese | Basa Bali | Southeast Asia & Pacific | Latin | 3.3M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Balinese%20language) (≈) |
 | 129 | Lithuanian | Lietuvių | Europe | Latin | 3M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lithuanian%20language) (≈) |
 | 130 | Jamaican Patois | Patwa | Americas | Latin | 3M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Jamaican%20Patois%20language) (≈) |
 | 131 | Central Bikol | Bikol Naga | Southeast Asia & Pacific | Latin | 2.5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Central%20Bikol%20language) (≈) |
@@ -152,7 +152,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 141 | Low German | Plattdüütsch | Europe | Latin | 2M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Low%20German%20language) (≈) |
 | 142 | Irish | Gaeilge | Europe | Latin | 1.9M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Irish%20language) (≈) |
 | 143 | Nahuatl | Nāhuatl | Americas | Latin | 1.7M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Nahuatl%20language) (≈) |
-| 144 | Chechen | Нохчийн | Europe | Cyrillic | 1.7M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Chechen%20language) (≈) |
+| 144 | Chechen | Нохчийн | Europe | Cyrillic | 1.7M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Chechen%20language) (≈) |
 | 145 | Yiddish | ייִדיש | Europe | Hebrew | 1.5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Yiddish%20language) (≈) |
 | 146 | Scots | Scots | Europe | Latin | 1.5M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Scots%20language) (≈) |
 | 147 | Venda | Tshivenḓa | Sub-Saharan Africa | Latin | 1.3M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Venda%20language) (≈) |
@@ -161,7 +161,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 150 | K'iche' | K'iche' | Americas | Latin | 1M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=K'iche'%20language) (≈) |
 | 151 | Tetum | Tetun | Southeast Asia & Pacific | Latin | 1M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tetum%20language) (≈) |
 | 152 | Esperanto | Esperanto | Classical & Constructed | Latin | 1M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Esperanto%20language) (≈) |
-| 153 | Romani | Romani čhib | Europe | Latin | 900k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Romani%20language) (≈) |
+| 153 | Romani | Romani čhib | Europe | Latin | 900k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Romani%20language) (≈) |
 | 154 | Welsh | Cymraeg | Europe | Latin | 900k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Welsh%20language) (≈) |
 | 155 | Basque | Euskara | Europe | Latin | 900k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Basque%20language) (≈) |
 | 156 | Yucatec Maya | Maaya t'aan | Americas | Latin | 800k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Yucatec%20Maya%20language) (≈) |
