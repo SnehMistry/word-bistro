@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**154 / 200 languages live** (10 Full Menu + 144 of 190 Tasting Menu).
+**158 / 200 languages live** (10 Full Menu + 148 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -232,7 +232,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `sco` | Scots 🧪 | Latin | ✅ live |
 | `ve` | Venda 🧪 | Latin | ⏳ to do |
 | `et` | Estonian | Latin | ✅ live |
-| `sc` | Sardinian 🧪 | Latin | ⏳ to do |
+| `sc` | Sardinian 🧪 | Latin | ✅ live |
 | `quc` | K'iche' 🧪 | Latin | ⏳ to do |
 | `tet` | Tetum 🧪 | Latin | ⏳ to do |
 | `eo` | Esperanto | Latin | ✅ live |
@@ -290,10 +290,10 @@ git add -A && git commit -m "Batch N: ..." && git push
 |---|---|---|---|
 | `iu` | Inuktitut 🧪 | Canadian syllabics | ⏳ to do |
 | `sa` | Sanskrit 🧪 | Devanagari | ⏳ to do |
-| `se` | Northern Sámi 🧪 | Latin | ⏳ to do |
+| `se` | Northern Sámi 🧪 | Latin | ✅ live |
 | `rar` | Cook Islands Māori 🧪 | Latin | ⏳ to do |
 | `haw` | Hawaiian 🧪 | Latin | ✅ live |
-| `hsb` | Upper Sorbian 🧪 | Latin | ⏳ to do |
+| `hsb` | Upper Sorbian 🧪 | Latin | ✅ live |
 | `cho` | Choctaw 🧪 | Latin | ⏳ to do |
 | `tok` | Toki Pona 🧪 | Latin | ✅ live |
 | `kw` | Cornish 🧪 | Latin | ✅ live |
@@ -304,7 +304,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | Code | Language | Script | Status |
 |---|---|---|---|
 | `lkt` | Lakota 🧪 | Latin | ⏳ to do |
-| `gv` | Manx 🧪 | Latin | ⏳ to do |
+| `gv` | Manx 🧪 | Latin | ✅ live |
 | `ain` | Ainu 🧪 | Japanese kana & kanji | ⏳ to do |
 | `ia` | Interlingua 🧪 | Latin | ✅ live |
 | `jbo` | Lojban 🧪 | Latin | ⏳ to do |
