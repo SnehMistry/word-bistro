@@ -87,8 +87,39 @@
       '<path d="M70 36 l14 8 l-12 6z" fill="#f2d39a" stroke="#c4a160" stroke-width="1.5"/>'
   };
 
+  /* ---- Reusable dish kit: "<base>:<c1>:<c2>:<c3>" → a dish drawn from simple parts. ---- */
+  var S = 'stroke="#5a3a26" stroke-width="2.5" stroke-linejoin="round"';
+  var bowl = function (c) { return '<path d="M12 50 Q14 84 50 84 Q86 84 88 50 Z" fill="' + c + '" ' + S + '/>'; };
+  var bowlTop = function (c) { return '<ellipse cx="50" cy="50" rx="38" ry="12" fill="' + c + '" ' + S + '/>'; };
+  var dots = function (c, pts, r) { return '<g fill="' + c + '">' + pts.map(function (p) { return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + (r || 2.5) + '"/>'; }).join('') + '</g>'; };
+  var leaf = function (c, x, y, rot) { return '<path d="M' + x + ' ' + y + ' q6 -8 12 0 q-6 6 -12 0z" fill="' + c + '" transform="rotate(' + (rot || 0) + ' ' + x + ' ' + y + ')"/>'; };
+  var KIT = {
+    bowl: function (a, b, c) { return bowl('#f6eedd') + bowlTop(a) + dots(b, [[36, 48], [56, 46], [64, 52], [44, 53]], 4) + leaf(c, 46, 44, -10) + leaf(c, 60, 50, 20); },
+    noodles: function (a, b, c) { return bowl('#c0392b') + bowlTop(a) + '<path d="M22 50 q8 -6 14 0 t14 0 t14 0 t14 0 M28 54 q8 -6 14 0 t14 0 t14 0" stroke="#e9cf9a" stroke-width="3" fill="none"/>' + dots(b, [[40, 46], [60, 47]], 5) + leaf(c, 48, 42, 0) + '<path d="M70 20 L48 52 M78 22 L56 52" stroke="#8a5a2b" stroke-width="3" stroke-linecap="round"/>'; },
+    rice: function (a, b, c) { return plate() + '<path d="M22 60 Q24 34 50 32 Q76 34 78 60 Q50 70 22 60 Z" fill="' + a + '" ' + S + '/>' + dots('#fff8e6', [[34, 48], [44, 42], [58, 44], [66, 52], [40, 56], [54, 54]], 1.8) + dots(b, [[38, 50], [62, 48], [50, 58]], 4) + leaf(c, 46, 40, -15) + leaf(c, 62, 56, 15); },
+    flatbread: function (a, b, c) { return plate() + '<ellipse cx="50" cy="58" rx="38" ry="20" fill="' + a + '" ' + S + '/>' + dots('#8a5a2b', [[30, 54], [44, 66], [64, 52], [70, 64], [52, 50]], 1.6) + '<ellipse cx="42" cy="56" rx="10" ry="6" fill="' + b + '" ' + S + '/><ellipse cx="62" cy="60" rx="9" ry="5" fill="' + c + '" ' + S + '/>'; },
+    skewer: function (a, b, c) { return plate() + '<path d="M10 74 L90 40" stroke="#8a5a2b" stroke-width="3" stroke-linecap="round"/>' + [[26, 67, a], [40, 61, b], [54, 55, a], [68, 49, c], [80, 44, a]].map(function (p) { return '<rect x="' + (p[0] - 7) + '" y="' + (p[1] - 7) + '" width="14" height="14" rx="4" fill="' + p[2] + '" ' + S + ' transform="rotate(-23 ' + p[0] + ' ' + p[1] + ')"/>'; }).join(''); },
+    dumplings: function (a, b, c) { return plate() + [[32, 60], [52, 54], [68, 64], [48, 70]].map(function (p) { return '<path d="M' + (p[0] - 12) + ' ' + p[1] + ' Q' + p[0] + ' ' + (p[1] - 20) + ' ' + (p[0] + 12) + ' ' + p[1] + ' Q' + p[0] + ' ' + (p[1] + 6) + ' ' + (p[0] - 12) + ' ' + p[1] + 'Z" fill="' + a + '" ' + S + '/><path d="M' + (p[0] - 5) + ' ' + (p[1] - 9) + ' l3 4 l2 -5 l3 5" stroke="' + b + '" stroke-width="1.6" fill="none"/>'; }).join('') + leaf(c, 70, 44, 10); },
+    stew: function (a, b, c) { return '<path d="M14 46 L18 78 Q50 90 82 78 L86 46 Z" fill="#6b3a1f" ' + S + '/><rect x="4" y="46" width="12" height="6" rx="3" fill="#6b3a1f"/><rect x="84" y="46" width="12" height="6" rx="3" fill="#6b3a1f"/>' + '<ellipse cx="50" cy="46" rx="36" ry="11" fill="' + a + '" ' + S + '/>' + dots(b, [[36, 45], [54, 42], [64, 48], [46, 50]], 4.5) + leaf(c, 40, 40, 10) + leaf(c, 58, 50, -20) + '<path d="M38 30 q-4 -6 0 -12 M52 28 q-4 -6 0 -12 M66 30 q-4 -6 0 -12" stroke="#c9b79c" stroke-width="2.5" fill="none" stroke-linecap="round"/>'; },
+    pastry: function (a, b, c) { return plate() + '<path d="M20 64 Q30 34 50 36 Q70 34 80 64 Q50 72 20 64Z" fill="' + a + '" ' + S + '/><path d="M30 60 q8 -14 20 -16 M50 62 q6 -14 18 -14" stroke="' + b + '" stroke-width="2.5" fill="none"/>' + dots(c, [[40, 48], [60, 46], [52, 56]], 2); },
+    cake: function (a, b, c) { return plate() + '<path d="M24 46 L24 64 Q50 74 76 64 L76 46" fill="' + a + '" ' + S + '/><ellipse cx="50" cy="46" rx="26" ry="9" fill="' + c + '" ' + S + '/><path d="M24 56 Q50 66 76 56" stroke="' + b + '" stroke-width="4" fill="none"/>' + dots(b, [[42, 44], [56, 46], [50, 42]], 2.5); },
+    roll: function (a, b, c) { return plate() + [[30, 58], [50, 62], [70, 58]].map(function (p) { return '<ellipse cx="' + p[0] + '" cy="' + p[1] + '" rx="11" ry="9" fill="' + a + '" ' + S + '/><ellipse cx="' + p[0] + '" cy="' + p[1] + '" rx="5" ry="4" fill="' + b + '"/>'; }).join('') + '<path d="M22 46 q28 -10 56 0" stroke="' + c + '" stroke-width="3" fill="none" stroke-linecap="round"/>'; },
+    fish: function (a, b, c) { return plate() + '<path d="M20 58 Q40 40 66 54 L82 44 L80 60 L82 74 L66 64 Q40 78 20 58Z" fill="' + a + '" ' + S + '/><circle cx="30" cy="56" r="2.5" fill="#2d2a3a"/><path d="M44 52 q4 6 0 12 M54 52 q4 6 0 12" stroke="#5a3a26" stroke-width="1.5" fill="none"/>' + '<path d="M60 36 q6 -6 12 0 q-6 6 -12 0z" fill="' + b + '" ' + S + '/>' + leaf(c, 24, 72, -10) + leaf(c, 36, 74, 10); },
+    fruit: function (a, b, c) { return plate() + '<circle cx="36" cy="54" r="12" fill="' + a + '" ' + S + '/><circle cx="58" cy="50" r="11" fill="' + b + '" ' + S + '/><circle cx="54" cy="66" r="10" fill="' + c + '" ' + S + '/><circle cx="72" cy="62" r="8" fill="' + a + '" ' + S + '/>' + leaf('#4e8a3e', 34, 42, -30) + leaf('#4e8a3e', 58, 38, 20); },
+    cup: function (a, b, c) { return '<ellipse cx="50" cy="80" rx="34" ry="8" fill="#fffaf0" stroke="#5a3a26" stroke-width="2.5"/><path d="M26 34 L32 76 Q50 84 68 76 L74 34Z" fill="#fffaf0" ' + S + '/><ellipse cx="50" cy="34" rx="24" ry="7" fill="' + a + '" ' + S + '/>' + dots(b, [[42, 33], [54, 31], [58, 36]], 3.5) + leaf(c, 46, 28, -20); },
+    balls: function (a, b, c) { return bowl('#f6eedd') + bowlTop(b) + '<circle cx="40" cy="42" r="12" fill="' + a + '" ' + S + '/><circle cx="60" cy="40" r="11" fill="' + a + '" ' + S + '/>' + leaf(c, 30, 52, 0) + leaf(c, 62, 52, 15); },
+    bun: function (a, b, c) { return plate() + '<path d="M22 62 Q22 32 50 32 Q78 32 78 62Z" fill="' + a + '" ' + S + '/><rect x="20" y="60" width="60" height="7" rx="3" fill="' + b + '" ' + S + '/>' + leaf(c, 26, 60, 0) + leaf(c, 62, 60, 0) + dots('#fff8e6', [[40, 42], [52, 38], [62, 44]], 1.6); },
+    pan: function (a, b, c) { return '<path d="M84 52 L98 46" stroke="#3a3a3a" stroke-width="7" stroke-linecap="round"/><ellipse cx="46" cy="58" rx="42" ry="24" fill="#3a3a3a" stroke="#222" stroke-width="2"/><ellipse cx="46" cy="55" rx="36" ry="19" fill="' + a + '"/>' + dots(b, [[32, 52], [48, 48], [60, 58], [40, 62], [56, 50]], 5) + leaf(c, 36, 46, 10) + leaf(c, 54, 62, -10); },
+    pie: function (a, b, c) { return plate() + '<ellipse cx="50" cy="58" rx="34" ry="17" fill="' + b + '" ' + S + '/><ellipse cx="50" cy="56" rx="27" ry="12" fill="' + a + '"/><path d="M30 52 L70 60 M34 62 L66 48 M50 44 v24" stroke="' + b + '" stroke-width="3"/>' + dots(c, [[50, 56]], 4); }
+  };
+  function kit(spec) {
+    var p = String(spec).split(':');
+    var f = KIT[p[0]];
+    return f ? f(p[1] || '#f2b632', p[2] || '#d9452b', p[3] || '#4e8a3e') : null;
+  }
+
   function dish(name, label) {
-    var body = D[name] || D.pizza;
+    var body = D[name] || (name && name.indexOf(':') > 0 && kit(name)) || D.pizza;
     return '<svg class="dish-svg" viewBox="0 0 100 100" ' + (label ? 'role="img" aria-label="' + label + '"' : 'aria-hidden="true"') + '>' + body + '</svg>';
   }
 
@@ -126,5 +157,5 @@
     '<text x="24" y="37" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="17" fill="#f4f1e6">WB</text>' +
     '<path d="M12 40 h24" stroke="#f2b632" stroke-width="1.2" stroke-dasharray="2 2"/></svg>';
 
-  root.Icons = { dish: dish, steam: steam, chefHat: chefHat, spoon: spoon, pot: pot, logo: logo, names: Object.keys(D) };
+  root.Icons = { dish: dish, steam: steam, chefHat: chefHat, spoon: spoon, pot: pot, logo: logo, names: Object.keys(D), kits: Object.keys(KIT) };
 })(this);

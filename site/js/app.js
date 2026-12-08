@@ -13,8 +13,52 @@
   var XP = { correct: 2, review: 1, cook: 20, story: 5 };
   var main = document.getElementById('main');
 
-  /* ---------------- Data preparation ---------------- */
-  LANGS.forEach(function (L) {
+  var INDEX = window.WordBistro.index;
+  var meta = window.WordBistro.meta;
+  var FULL_UNITS = ['greetings', 'numbers', 'food', 'travel', 'family', 'daily'];
+  var TASTING_UNITS = ['essentials', 'everyday'];
+  var REGIONS = [
+    ['europe', 'Europe'], ['mena', 'Middle East & North Africa'], ['africa', 'Sub-Saharan Africa'], ['southasia', 'South Asia'],
+    ['eastasia', 'East & Central Asia'], ['sea', 'Southeast Asia & Pacific'], ['americas', 'Americas'], ['classical', 'Classical & Constructed']
+  ];
+  var SCRIPT_NAMES = {
+    latin: 'Latin', cyrillic: 'Cyrillic', greek: 'Greek', arabic: 'Arabic', hebrew: 'Hebrew', devanagari: 'Devanagari', bengali: 'Bengali',
+    gurmukhi: 'Gurmukhi', gujarati: 'Gujarati', oriya: 'Odia', tamil: 'Tamil', telugu: 'Telugu', kannada: 'Kannada', malayalam: 'Malayalam',
+    sinhala: 'Sinhala', thai: 'Thai', lao: 'Lao', khmer: 'Khmer', myanmar: 'Myanmar', tibetan: 'Tibetan', ethiopic: 'Ethiopic',
+    georgian: 'Georgian', armenian: 'Armenian', hangul: 'Hangul', kana: 'Japanese', hans: 'Chinese (Simplified)', hant: 'Chinese (Traditional)',
+    cherokee: 'Cherokee', cans: 'Canadian syllabics', tifinagh: 'Tifinagh'
+  };
+  // Noto font per script, loaded from Google Fonts only when a language using it is opened.
+  var FONTS = {
+    greek: 'Noto Sans', cyrillic: 'Noto Sans', arabic: 'Noto Naskh Arabic', hebrew: 'Noto Sans Hebrew', devanagari: 'Noto Sans Devanagari',
+    bengali: 'Noto Sans Bengali', gurmukhi: 'Noto Sans Gurmukhi', gujarati: 'Noto Sans Gujarati', oriya: 'Noto Sans Oriya',
+    tamil: 'Noto Sans Tamil', telugu: 'Noto Sans Telugu', kannada: 'Noto Sans Kannada', malayalam: 'Noto Sans Malayalam',
+    sinhala: 'Noto Sans Sinhala', thai: 'Noto Sans Thai', lao: 'Noto Sans Lao', khmer: 'Noto Sans Khmer', myanmar: 'Noto Sans Myanmar',
+    tibetan: 'Noto Serif Tibetan', ethiopic: 'Noto Sans Ethiopic', georgian: 'Noto Sans Georgian', armenian: 'Noto Sans Armenian',
+    hangul: 'Noto Sans KR', kana: 'Noto Sans JP', hans: 'Noto Sans SC', hant: 'Noto Sans TC', cherokee: 'Noto Sans Cherokee',
+    cans: 'Noto Sans Canadian Aboriginal', tifinagh: 'Noto Sans Tifinagh'
+  };
+  var fontsLoaded = {};
+  function ensureFont(code) {
+    var m = meta(code); if (!m || fontsLoaded[code]) return;
+    fontsLoaded[code] = true;
+    var fam = FONTS[m.script]; if (!fam) return;
+    var id = 'font-' + fam.replace(/ /g, '-');
+    if (!document.getElementById(id)) {
+      var l = document.createElement('link');
+      l.id = id; l.rel = 'stylesheet';
+      l.href = 'https://fonts.googleapis.com/css2?family=' + fam.replace(/ /g, '+') + ':wght@400;700&display=swap';
+      document.head.appendChild(l);
+    }
+    var st = document.getElementById('lang-fonts');
+    if (!st) { st = document.createElement('style'); st.id = 'lang-fonts'; document.head.appendChild(st); }
+    st.textContent += '[lang="' + code + '"]{font-family:"' + fam + '",var(--font-body)' + (m.script === 'arabic' ? ';font-size:1.12em;line-height:1.8' : '') + '}\n';
+  }
+
+  /* ---------------- Data preparation (runs once per language, when its file loads) ---------------- */
+  function prepLang(L) {
+    if (L._prepped) return L;
+    L._prepped = true;
     L.items = [];
     L.byId = {};
     L.units.forEach(function (u, ui) {
@@ -34,8 +78,10 @@
       });
       u.items.forEach(function (it) { L.items.push(it); L.byId[it.id] = it; });
     });
-  });
-  function itemById(id) { var L = getLang(id.split(':')[0]); return L ? L.byId[id] : null; }
+    ensureFont(L.code);
+    return L;
+  }
+  function itemById(id) { var L = getLang(id.split(':')[0]); return L && L.byId ? L.byId[id] : null; }
 
   /* ---------------- State ---------------- */
   var storageOK = true;
@@ -88,6 +134,24 @@
   function unitKey(L, u) { return L.code + ':' + u.id; }
   function unitDone(L, u) { var s = state.units[unitKey(L, u)]; return !!(s && s.done); }
   function unitsDone(L) { return L.units.filter(function (u) { return unitDone(L, u); }).length; }
+  // Work from saved state + the menu index, so the menu doesn't need every data file.
+  function unitIdsOf(code) { var L = getLang(code); if (L) return L.units.map(function (u) { return u.id; }); var m = meta(code); return m && m.full ? FULL_UNITS : TASTING_UNITS; }
+  function doneCount(code) { return unitIdsOf(code).filter(function (id) { var s = state.units[code + ':' + id]; return s && s.done; }).length; }
+  function startedCodes() {
+    var seen = {};
+    Object.keys(state.cards).concat(Object.keys(state.units)).forEach(function (k) { seen[k.split(':')[0]] = 1; });
+    if (state.lang) seen[state.lang] = 1;
+    return INDEX.filter(function (m) { return seen[m.code]; }).map(function (m) { return m.code; });
+  }
+  function dueCodes() {
+    var d = today(), seen = {};
+    Object.keys(state.cards).forEach(function (id) { if (state.cards[id].due <= d) seen[id.split(':')[0]] = 1; });
+    return Object.keys(seen).filter(function (c) { return meta(c); });
+  }
+  function dueCount(code) {
+    var d = today();
+    return Object.keys(state.cards).filter(function (id) { return (!code || id.indexOf(code + ':') === 0) && state.cards[id].due <= d && meta(id.split(':')[0]); }).length;
+  }
   function nextUnit(L) { for (var i = 0; i < L.units.length; i++) if (!unitDone(L, L.units[i])) return L.units[i]; return null; }
   function dueItems(code) {
     var d = today();
@@ -146,15 +210,29 @@
   }
   function announce(msg) { var l = document.getElementById('live'); l.textContent = ''; setTimeout(function () { l.textContent = msg; }, 30); }
   function voiceNote(L) { return '<div data-voice-note="' + L.code + '"></div>'; }
+  // true = a voice exists, false = definitely none, null = unknown yet (voices still loading)
+  function audioFor(tag) {
+    if (!tag || !Speech.supported) return false;
+    if (!Speech.voicesLoaded()) return null;
+    return Speech.hasVoice(tag);
+  }
+  function canHear(L) { return audioFor(L.speech) !== false; }
   function refreshVoiceNotes() {
-    var nodes = document.querySelectorAll('[data-voice-note]');
-    Array.prototype.forEach.call(nodes, function (n) {
-      var L = getLang(n.getAttribute('data-voice-note'));
+    Array.prototype.forEach.call(document.querySelectorAll('[data-voice-note]'), function (n) {
+      var L = getLang(n.getAttribute('data-voice-note')) || meta(n.getAttribute('data-voice-note'));
+      if (!L) return;
       var msg = '';
-      if (!Speech.supported) msg = 'Your browser can’t read text aloud, so listening is off. Everything else still works. For audio, try Chrome, Edge or Safari.';
-      else if (Speech.voicesLoaded() && !Speech.hasVoice(L.speech)) msg = 'No ' + L.name + ' voice is installed on this device, so audio may be missing or sound English. Tip: add a ' + L.name + ' voice in your system’s language or speech settings, or try Chrome or Edge, which include free online voices.';
+      if (!Speech.supported) msg = 'No voice on this device: your browser can’t read text aloud, so the speaker buttons are hidden. Everything else still works. For audio, try Chrome, Edge or Safari.';
+      else if (!L.speech) msg = 'No voice on this device: there is no text-to-speech voice for ' + L.name + ', so the speaker buttons are hidden.';
+      else if (audioFor(L.speech) === false) msg = 'No voice on this device for ' + L.name + ', so the speaker buttons are hidden. Tip: add a ' + L.name + ' voice in your system’s language or speech settings, or try Chrome or Edge, which include free online voices.';
       n.innerHTML = msg ? '<p class="note" role="note">🔇 ' + esc(msg) + '</p>' : '';
     });
+    // Hide every speaker button whose language has no voice here.
+    Array.prototype.forEach.call(document.querySelectorAll('.say[data-tag]'), function (b) {
+      b.hidden = audioFor(b.getAttribute('data-tag')) === false;
+    });
+    var f = document.getElementById('f-audio');
+    if (f && f.checked && f._refilter) f._refilter();
   }
   if (window.speechSynthesis) { try { speechSynthesis.addEventListener('voiceschanged', refreshVoiceNotes); } catch (e) {} }
 
@@ -188,10 +266,28 @@
 
   /* ---------------- Router ---------------- */
   var cleanup = null;
+  // Which language data files a route needs before it can draw.
+  function neededCodes(parts) {
+    if ((parts[0] === 'lang' || parts[0] === 'session' || parts[0] === 'review') && parts[1]) return meta(parts[1]) ? [parts[1]] : [];
+    if (parts[0] === 'review') return dueCodes();
+    if (parts[0] === 'session' && state.lang && meta(state.lang)) return [state.lang];
+    return [];
+  }
+  var loadToken = 0;
   function route() {
     if (cleanup) { try { cleanup(); } catch (e) {} cleanup = null; }
     hideGloss();
     var parts = (location.hash.replace(/^#\/?/, '') || '').split('/').filter(Boolean);
+    var missing = neededCodes(parts).filter(function (c) { return !getLang(c); });
+    if (missing.length) {
+      var tok = ++loadToken, hash = location.hash;
+      main.innerHTML = '<div class="view loading" role="status"><p class="center muted" style="margin:60px 0">🍳 Warming up the kitchen…</p></div>';
+      missing.forEach(ensureFont);
+      Promise.all(missing.map(function (c) { return window.WordBistro.load(c).catch(function (e) { console.warn(e.message); }); }))
+        .then(function () { if (tok === loadToken && location.hash === hash) route(); });
+      return;
+    }
+    LANGS.forEach(prepLang);
     var navKey = 'home', view;
     try {
       if (!parts.length) view = viewHome();
@@ -229,22 +325,35 @@
   window.addEventListener('hashchange', route);
 
   /* ---------------- Shared view pieces ---------------- */
+  function badgesHTML(m) {
+    return '<span class="badges">' + (m.full ? '<span class="badge-pill full">Full Menu</span>' : '<span class="badge-pill tasting">Tasting Menu</span>') +
+      (m.beta ? '<span class="badge-pill beta" title="Not yet checked by a native speaker">Beta: help us check</span>' : '') + '</span>';
+  }
+  function dishItemHTML(m) {
+    var n = m.full ? 6 : 2, done = doneCount(m.code);
+    var price = done === n ? '★ cooked' : done ? done + '/' + n + ' courses' : (state.cards && Object.keys(state.cards).some(function (k) { return k.indexOf(m.code + ':') === 0; }) ? 'started' : (m.full ? '6 courses' : '2 courses'));
+    var c = m.colors || ['#f2b632', '#d9452b'];
+    return '<a class="dish-item" href="#/lang/' + m.code + '" data-code="' + m.code + '" style="--lc1:' + c[0] + ';--lc2:' + c[1] + '">' + Icons.dish(m.dish) +
+      '<span><span class="name">' + esc(m.name) + ' <span class="native">· <span lang="' + m.code + '" dir="' + m.dir + '">' + esc(m.native) + '</span></span></span>' +
+      '<span class="desc">' + esc(m.dishName) + '</span>' + badgesHTML(m) + '</span>' +
+      '<span class="price">' + price + '</span></a>';
+  }
+  function recommended() {
+    var mine = startedCodes().map(meta);
+    var chef = INDEX.filter(function (m) { return m.full && mine.indexOf(m) < 0; });
+    return mine.concat(chef).slice(0, 10);
+  }
   function menuHTML(compact) {
+    var recs = recommended();
     return '<section class="menu" aria-labelledby="menu-h">' +
-      '<div class="menu-head"><p class="flourish" aria-hidden="true">✦ ✦ ✦</p><h2 id="menu-h">' + (compact ? 'Tonight’s Menu' : 'À la carte') + '</h2>' +
-      '<p class="muted small">Pick a cuisine. Every dish is a language, and every course is a unit.</p></div>' +
-      '<div class="dish-list">' + LANGS.map(function (L) {
-        var done = unitsDone(L);
-        var price = done === L.units.length ? '★ cooked' : done ? done + '/' + L.units.length + ' courses' : (cardCount(L.code) ? 'started' : 'new');
-        return '<a class="dish-item" href="#/lang/' + L.code + '" style="--lc1:' + L.colors[0] + ';--lc2:' + L.colors[1] + '">' + Icons.dish(L.dish) +
-          '<span><span class="name">' + esc(L.name) + ' <span class="native">· ' + T(L, L.native) + '</span></span>' +
-          '<span class="desc">' + esc(L.dishName) + '. ' + esc(L.blurb) + '</span></span>' +
-          '<span class="price">' + price + '</span></a>';
-      }).join('') + '</div></section>';
+      '<div class="menu-head"><p class="flourish" aria-hidden="true">✦ ✦ ✦</p><h2 id="menu-h">' + (compact ? 'Chef’s Recommendations' : 'À la carte') + '</h2>' +
+      '<p class="muted small">Every dish is a language, and every course is a unit. ' + INDEX.length + ' languages on the menu.</p></div>' +
+      (compact ? '<div class="dish-list">' + recs.map(dishItemHTML).join('') + '</div><p class="center" style="margin-top:14px"><a class="btn btn-primary" href="#/languages">See the full menu: all ' + INDEX.length + ' languages →</a></p>'
+        : '') + '</section>';
   }
   function chalkboardHTML() {
-    var L = state.lang && getLang(state.lang);
-    var due = dueItems().length;
+    var L = state.lang && meta(state.lang);
+    var due = dueCount();
     var goal = state.goal, xp = xpToday();
     var pct = Math.min(100, Math.round(xp / goal * 100));
     var s = currentStreak(), hat = hatFor(s);
@@ -256,29 +365,82 @@
       '</section>';
   }
   function continueHref() {
-    var L = state.lang && getLang(state.lang);
-    if (!L) return '#/languages';
-    var u = nextUnit(L);
-    return u ? '#/lang/' + L.code + '/unit/' + u.index : '#/session/' + L.code;
+    var m = state.lang && meta(state.lang);
+    if (!m) return '#/languages';
+    var ids = unitIdsOf(m.code);
+    for (var i = 0; i < ids.length; i++) { var st = state.units[m.code + ':' + ids[i]]; if (!(st && st.done)) return '#/lang/' + m.code + '/unit/' + i; }
+    return '#/session/' + m.code;
   }
 
   /* ---------------- Views ---------------- */
   function viewHome() {
-    var L = state.lang && getLang(state.lang);
+    var L = state.lang && meta(state.lang);
     var label = L ? 'Continue cooking ' + L.name : 'Start cooking: pick a language';
     var hero = '<section class="hero"><div>' +
       '<p class="eyebrow">Bienvenue! Welcome to the bistro.</p>' +
       '<h1 class="hero-title">Cook up a new language, <em>one bite at a time.</em></h1>' +
-      '<p class="muted">Ten world cuisines on one cosy menu, small daily portions, and a recipe built on research: spaced repetition, active recall, easy stories and shadowing. Free, with no sign-up.</p>' +
+      '<p class="muted">' + INDEX.length + ' world cuisines on one cosy menu, small daily portions, and a recipe built on research: spaced repetition, active recall, easy stories and shadowing. Free, with no sign-up.</p>' +
       '<div class="btn-row"><a class="btn btn-primary btn-big" href="' + continueHref() + '">▶ ' + esc(label) + '</a>' +
       '<a class="btn btn-ghost" href="#/method">How it works</a></div>' +
-      '<div class="hero-dishes" aria-hidden="true" style="margin-top:18px">' + LANGS.map(function (x) { return Icons.dish(x.dish); }).join('') + '</div>' +
+      '<div class="hero-dishes" aria-hidden="true" style="margin-top:18px">' + INDEX.filter(function (m) { return m.full; }).slice(0, 10).map(function (x) { return Icons.dish(x.dish); }).join('') + '</div>' +
       '</div>' + chalkboardHTML() + '</section>';
     return { title: 'Home', html: hero + '<div class="section">' + menuHTML(true) + '</div>' };
   }
 
   function viewLanguages() {
-    return { title: 'Choose a language', html: '<h1>Choose your cuisine</h1><p class="muted">Each language is a dish with six courses: greetings, numbers, food, travel, family and daily life. You can switch any time, and progress is saved for each language.</p>' + menuHTML(false) };
+    var scripts = {};
+    INDEX.forEach(function (m) { scripts[m.script] = (scripts[m.script] || 0) + 1; });
+    var scriptOpts = Object.keys(scripts).sort(function (a, b) { return a === 'latin' ? -1 : b === 'latin' ? 1 : (SCRIPT_NAMES[a] || a).localeCompare(SCRIPT_NAMES[b] || b); });
+    var fullN = INDEX.filter(function (m) { return m.full; }).length;
+    var html = '<h1>Choose your cuisine</h1><p class="muted">' + INDEX.length + ' languages. <b>Full Menu</b> languages have six courses (greetings, numbers, food, travel, family and daily life). <b>Tasting Menu</b> languages have two (greetings and essentials, then numbers, food and everyday words). Progress is saved for each language.</p>' +
+      '<div class="menu-search card">' +
+      '<label for="q" class="sr-only">Search languages</label><input id="q" class="input search-input" type="search" placeholder="🔍 Search ' + INDEX.length + ' languages, e.g. Swahili, हिन्दी, Asia, Cyrillic…" autocomplete="off">' +
+      '<div class="filters">' +
+      '<label><span class="sr-only">Region</span><select class="select" id="f-region"><option value="">All regions</option>' + REGIONS.map(function (r) { return '<option value="' + r[0] + '">' + esc(r[1]) + '</option>'; }).join('') + '</select></label>' +
+      '<label><span class="sr-only">Script</span><select class="select" id="f-script"><option value="">All scripts</option>' + scriptOpts.map(function (k) { return '<option value="' + k + '">' + esc(SCRIPT_NAMES[k] || k) + ' (' + scripts[k] + ')</option>'; }).join('') + '</select></label>' +
+      '<label><span class="sr-only">Menu type</span><select class="select" id="f-level"><option value="">Full &amp; Tasting</option><option value="full">Full Menu (' + fullN + ')</option><option value="tasting">Tasting Menu (' + (INDEX.length - fullN) + ')</option></select></label>' +
+      '<label class="check"><input type="checkbox" id="f-audio"> Has audio on this device</label>' +
+      '</div><p class="small muted" id="menu-count" role="status" aria-live="polite"></p></div>' +
+      '<section class="menu" aria-labelledby="rec-h" id="recs"><div class="menu-head"><p class="flourish" aria-hidden="true">✦ ✦ ✦</p><h2 id="rec-h">Chef’s Recommendations</h2></div>' +
+      '<div class="dish-list">' + recommended().map(dishItemHTML).join('') + '</div></section>' +
+      '<div id="regions">' + REGIONS.map(function (r) {
+        var list = INDEX.filter(function (m) { return m.region === r[0]; });
+        if (!list.length) return '';
+        return '<details class="region" data-region="' + r[0] + '"><summary><span class="rname">' + esc(r[1]) + '</span> <span class="rcount">' + list.length + '</span></summary>' +
+          '<div class="dish-list">' + list.map(dishItemHTML).join('') + '</div></details>';
+      }).join('') + '</div><p class="muted center" id="no-results" hidden>No dishes match. Try another spelling, or clear the filters.</p>';
+    function mount(root) {
+      var q = root.querySelector('#q'), fr = root.querySelector('#f-region'), fs = root.querySelector('#f-script'), fl = root.querySelector('#f-level'), fa = root.querySelector('#f-audio');
+      var count = root.querySelector('#menu-count');
+      var hay = {};
+      INDEX.forEach(function (m) { hay[m.code] = norm([m.name, m.native, m.code, m.dishName, SCRIPT_NAMES[m.script], REGIONS.filter(function (r) { return r[0] === m.region; })[0][1]].join(' ')) + ' ' + m.native.toLowerCase(); });
+      function apply() {
+        var term = norm(q.value), raw = q.value.trim().toLowerCase();
+        var active = !!(term || raw || fr.value || fs.value || fl.value || fa.checked);
+        var shown = 0;
+        Array.prototype.forEach.call(root.querySelectorAll('#regions .region'), function (sec) {
+          var n = 0;
+          Array.prototype.forEach.call(sec.querySelectorAll('.dish-item'), function (a) {
+            var m = meta(a.getAttribute('data-code'));
+            var ok = (!term || hay[m.code].indexOf(term) >= 0 || (raw && hay[m.code].indexOf(raw) >= 0)) &&
+              (!fr.value || m.region === fr.value) && (!fs.value || m.script === fs.value) && (!fl.value || m.level === fl.value) &&
+              (!fa.checked || audioFor(m.speech) !== false);
+            a.hidden = !ok; if (ok) n++;
+          });
+          sec.hidden = !n;
+          if (active) sec.open = n > 0 && (n <= 40 || !!fr.value);
+          sec.querySelector('.rcount').textContent = n;
+          shown += n;
+        });
+        root.querySelector('#recs').hidden = active;
+        root.querySelector('#no-results').hidden = shown > 0;
+        count.textContent = active ? shown + ' of ' + INDEX.length + ' languages' : '';
+      }
+      fa._refilter = apply;
+      q.addEventListener('input', apply);
+      [fr, fs, fl, fa].forEach(function (el) { el.addEventListener('change', apply); });
+    }
+    return { title: 'Choose a language', html: html, mount: mount };
   }
 
   function viewDashboard(L) {
@@ -286,14 +448,15 @@
     var nu = nextUnit(L);
     var html = '<a class="back-link" href="#/languages">← Menu</a>' +
       '<section class="lang-hero" style="--lc1:' + L.colors[0] + ';--lc2:' + L.colors[1] + '">' + Icons.dish(L.dish, L.dishName) +
-      '<div><h1>' + esc(L.name) + '</h1><p>' + T(L, L.native) + ' · ' + esc(L.dishName) + '</p><p>' + done + ' of ' + L.units.length + ' courses cooked · ' + known + ' ingredients learned</p></div></section>' +
+      '<div><h1>' + esc(L.name) + '</h1><p>' + T(L, L.native) + ' · ' + esc(L.dishName) + '</p><p>' + done + ' of ' + L.units.length + ' courses cooked · ' + known + ' ingredients learned</p>' + badgesHTML(meta(L.code) || L) + '</div></section>' +
+      (L.beta ? '<p class="note beta-note" role="note">🧪 <b>Beta: help us check.</b> This tasting menu hasn’t been checked by a native speaker yet. We used only very common words, but if you spot a mistake, please tell us on <a href="https://github.com/SnehMistry/word-bistro/issues" target="_blank" rel="noopener">GitHub</a>.</p>' : '') +
       voiceNote(L) +
       '<div class="btn-row" style="margin:16px 0"><a class="btn btn-primary btn-big" href="' + (nu ? '#/lang/' + L.code + '/unit/' + nu.index : '#/session/' + L.code) + '">▶ ' + (nu ? 'Continue: ' + esc(nu.title) : 'Daily session') + '</a></div>' +
       '<div class="quick-actions">' +
       '<a class="qa" href="#/session/' + L.code + '"><span class="qi" aria-hidden="true">⏱️</span>5-min session<span class="qs">reviews + new words</span></a>' +
       '<a class="qa" href="#/review/' + L.code + '"><span class="qi" aria-hidden="true">🃏</span>Review<span class="qs">' + due + ' due today</span></a>' +
       '<a class="qa" href="#/lang/' + L.code + '/practice"><span class="qi" aria-hidden="true">🍳</span>Practice<span class="qs">quizzes</span></a>' +
-      '<a class="qa" href="#/lang/' + L.code + '/stories"><span class="qi" aria-hidden="true">📚</span>Story Corner<span class="qs">' + L.stories.length + ' tiny stories</span></a>' +
+      '<a class="qa" href="#/lang/' + L.code + '/stories"><span class="qi" aria-hidden="true">📚</span>Story Corner<span class="qs">' + L.stories.length + (L.stories.length === 1 ? ' tiny story' : ' tiny stories') + '</span></a>' +
       '</div>' +
       (L.script ? '<p style="margin-top:14px"><a class="btn btn-ghost" href="#/lang/' + L.code + '/script">✍️ ' + esc(L.script.title) + '</a></p>' : '') +
       '<section class="section"><h2>The recipe card</h2><div class="recipe-card">' +
@@ -443,7 +606,7 @@
     return items.map(function (it, i) {
       var type = types[i % types.length];
       if (type === 'build' && tilesOf(L, it.kind === 'p' ? it.t : (it.xt || it.t)).length < 2) type = 'mc';
-      if (type === 'listen' && !Speech.supported) type = 'mc';
+      if (type === 'listen' && !canHear(L)) type = 'mc';
       if (type === 'speak' && !Speech.canListen()) type = 'type';
       return { type: type, item: it };
     });
@@ -615,9 +778,9 @@
       { id: 'mixed', icon: '🍲', name: 'Chef’s mix', d: 'A bit of everything' },
       { id: 'type', icon: '⌨️', name: 'Type the answer', d: 'Strongest recall' },
       { id: 'mc', icon: '🔘', name: 'Multiple choice', d: 'Quick warm-up' },
-      { id: 'listen', icon: '👂', name: 'Listen & pick', d: 'Train your ear' },
+      canHear(L) ? { id: 'listen', icon: '👂', name: 'Listen & pick', d: 'Train your ear' } : null,
       { id: 'build', icon: '🧩', name: 'Build the sentence', d: 'Word tiles' }
-    ];
+    ].filter(Boolean);
     if (Speech.canListen()) modes.push({ id: 'speak', icon: '🎤', name: 'Shadow & speak', d: 'Pronunciation check' });
     var html = '<a class="back-link" href="#/lang/' + L.code + '">← ' + esc(L.name) + '</a><h1>Practice kitchen</h1>' +
       '<p class="muted">Active recall: test yourself instead of re-reading. Wrong answers go back into your review deck sooner.</p>' + voiceNote(L) +
@@ -867,16 +1030,18 @@
     var mastered = Object.keys(state.cards).filter(function (k) { return state.cards[k].int >= 21; }).length;
     var week = [], max = state.goal;
     for (var k = 6; k >= 0; k--) { var v = state.daily[d - k] || 0; week.push({ v: v, d: d - k }); if (v > max) max = v; }
+    var started = startedCodes();
+    var book = (started.length ? started : INDEX.filter(function (m) { return m.full; }).map(function (m) { return m.code; })).map(meta);
     var dayName = function (n) { return new Date(n * 86400000 + new Date().getTimezoneOffset() * 60000 + 43200000).toLocaleDateString(undefined, { weekday: 'short' }); };
     var html = '<h1>My Recipe Book</h1>' + (!storageOK ? '<p class="note">⚠️ This browser is blocking storage (private mode?), so progress won’t be saved after you close the tab. Use Export to keep a copy.</p>' : '') +
       '<div class="stat-grid"><div class="card stat"><span class="sv">' + state.xp + '</span><span class="sl">spoons (XP)</span></div><div class="card stat"><span class="sv">🔥 ' + s + '</span><span class="sl">day streak</span></div><div class="card stat"><span class="sv">' + learned + '</span><span class="sl">ingredients learned</span></div><div class="card stat"><span class="sv">' + mastered + '</span><span class="sl">mastered (21+ days)</span></div></div>' +
       '<section class="section card"><h2>Chef’s hat: ' + esc(hat.name) + '</h2><ol class="hat-ladder">' + HATS.map(function (h) { return '<li class="' + (h === hat ? 'on' : '') + '"' + (h === hat ? ' aria-current="step"' : '') + '>' + esc(h.name) + ' <span class="small">(' + h.min + '+ days)</span></li>'; }).join('') + '</ol>' +
       '<h3 style="margin-top:18px">Last 7 days</h3><div class="week" role="img" aria-label="Spoons earned in the last 7 days: ' + week.map(function (w) { return w.v; }).join(', ') + '">' + week.map(function (w) { return '<div class="bar" style="height:' + Math.max(3, Math.round(w.v / max * 100)) + '%" title="' + w.v + ' spoons"></div>'; }).join('') + '</div>' +
       '<div class="week-labels" aria-hidden="true">' + week.map(function (w) { return '<span>' + dayName(w.d) + '</span>'; }).join('') + '</div></section>' +
-      '<section class="section"><h2>Dishes collected</h2><p class="muted">Cook a course to light up a cuisine’s dish. Every course you finish adds a ★.</p><div class="book">' +
-      LANGS.map(function (L) {
-        var n = unitsDone(L);
-        return '<a class="badge' + (n ? '' : ' locked') + '" href="#/lang/' + L.code + '" style="text-decoration:none;color:inherit">' + Icons.dish(L.dish) + '<span class="bname">' + esc(L.dishName) + '</span><span class="bsub">' + esc(L.name) + '</span><br><span class="stars" aria-label="' + n + ' of ' + L.units.length + ' courses">' + '★'.repeat(n) + '<span style="opacity:.3">' + '★'.repeat(L.units.length - n) + '</span></span></a>';
+      '<section class="section"><h2>Dishes collected</h2><p class="muted">Cook a course to light up a cuisine’s dish. Every course you finish adds a ★.' + (started.length ? '' : ' Start any language from the <a href="#/languages">menu</a> and its dish will appear here.') + '</p><div class="book">' +
+      book.map(function (m) {
+        var n = doneCount(m.code), total = unitIdsOf(m.code).length;
+        return '<a class="badge' + (n ? '' : ' locked') + '" href="#/lang/' + m.code + '" style="text-decoration:none;color:inherit">' + Icons.dish(m.dish) + '<span class="bname">' + esc(m.dishName) + '</span><span class="bsub">' + esc(m.name) + '</span><br><span class="stars" aria-label="' + n + ' of ' + total + ' courses">' + '★'.repeat(n) + '<span style="opacity:.3">' + '★'.repeat(total - n) + '</span></span></a>';
       }).join('') + '</div></section>' +
       '<section class="section card"><h2>Kitchen settings</h2>' +
       '<p><label for="goal"><b>Daily goal</b></label><br><select class="select" id="goal">' + [10, 20, 30, 50, 80].map(function (g) { return '<option value="' + g + '"' + (g === state.goal ? ' selected' : '') + '>' + g + ' spoons/day' + (g === 30 ? ' (about 5–10 min)' : '') + '</option>'; }).join('') + '</select></p>' +

@@ -4,9 +4,15 @@
   var synth = root.speechSynthesis || null;
   var voices = [];
   function loadVoices() { try { voices = synth ? synth.getVoices() : []; } catch (e) { voices = []; } }
+  var settled = false; // true once voices arrived, or after a short wait with none (some browsers never fire voiceschanged)
+  function onVoices() { loadVoices(); if (voices.length) settled = true; }
   if (synth) {
     loadVoices();
-    try { synth.addEventListener('voiceschanged', loadVoices); } catch (e) { synth.onvoiceschanged = loadVoices; }
+    try { synth.addEventListener('voiceschanged', onVoices); } catch (e) { synth.onvoiceschanged = onVoices; }
+    setTimeout(function () {
+      loadVoices(); settled = true;
+      try { synth.dispatchEvent(new Event('voiceschanged')); } catch (e) {}
+    }, 1500);
   }
 
   /** Best voice for a BCP-47 tag like "es-ES": exact match, then same language. */
@@ -75,6 +81,6 @@
   root.Speech = {
     supported: !!synth, speak: speak, hasVoice: hasVoice, pickVoice: pickVoice,
     canListen: canListen, listen: listen,
-    setRate: function (r) { rate = r; }, voicesLoaded: function () { if (!voices.length) loadVoices(); return voices.length > 0; }
+    setRate: function (r) { rate = r; }, voicesLoaded: function () { if (!voices.length) loadVoices(); return voices.length > 0 || settled; }
   };
 })(this);

@@ -1,0 +1,14 @@
+## Setup (done)
+- ✅ 200-language list in `tools/languages.js`, which generates `LANGUAGES.md`
+- ✅ Menu redesign: regional collapsible sections, search, filters (region, script, menu type, has audio) and Chef's Recommendations
+- ✅ Lazy loading: `site/data/index.js` is the menu index, and language files load only when opened
+- ✅ Noto fonts load per script only when needed, RTL comes from the index, and speaker buttons hide when the device has no voice
+- ✅ Reusable SVG dish kit in `site/js/icons.js`
+- ✅ Tasting Menu support (2 courses) with badges and "Beta: help us check"
+- ✅ Validator `tools/validate.js` and browser test `tools/test-batch.js`
+
+## Decisions
+- English isn't on the menu because it's the teaching language.
+- The "East Asia" section is called **East & Central Asia** so Kazakh, Uzbek, Mongolian, Tibetan and similar languages have a home. Armenian and Georgian are in Europe.
+- Languages with fewer resources, plus every Tasting Menu language not reviewed by a native speaker, are flagged 🧪 **Beta**. Big national languages written with high confidence are not flagged, but they still carry the general "not yet checked by a native speaker" note in their data file.
+- Batches are written by at most 2 helper agents (5 languages each). Every file is then reviewed by hand and validated before commit.
