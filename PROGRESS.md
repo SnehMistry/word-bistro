@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**72 / 200 languages live** (10 Full Menu + 62 of 190 Tasting Menu).
+**77 / 200 languages live** (10 Full Menu + 67 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -169,21 +169,21 @@ git add -A && git commit -m "Batch N: ..." && git push
 | Code | Language | Script | Status |
 |---|---|---|---|
 | `gn` | Guarani 🧪 | Latin | ⏳ to do |
-| `da` | Danish | Latin | ⏳ to do |
-| `fi` | Finnish | Latin | ⏳ to do |
-| `hr` | Croatian | Latin | ⏳ to do |
+| `da` | Danish | Latin | ✅ live |
+| `fi` | Finnish | Latin | ✅ live |
+| `hr` | Croatian | Latin | ✅ live |
 | `mn` | Mongolian | Cyrillic | ⏳ to do |
 | `bo` | Tibetan 🧪 | Tibetan | ⏳ to do |
 | `ckb` | Kurdish (Sorani) 🧪 | Arabic | ⏳ to do |
 | `nso` | Northern Sotho 🧪 | Latin | ⏳ to do |
 | `be` | Belarusian 🧪 | Cyrillic | ⏳ to do |
-| `no` | Norwegian | Latin | ⏳ to do |
+| `no` | Norwegian | Latin | ✅ live |
 
 ### Batch 11 ⏳
 
 | Code | Language | Script | Status |
 |---|---|---|---|
-| `sk` | Slovak | Latin | ⏳ to do |
+| `sk` | Slovak | Latin | ✅ live |
 | `ky` | Kyrgyz 🧪 | Cyrillic | ⏳ to do |
 | `tt` | Tatar 🧪 | Cyrillic | ⏳ to do |
 | `gsw` | Swiss German 🧪 | Latin | ⏳ to do |

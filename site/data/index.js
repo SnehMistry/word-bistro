@@ -71,4 +71,9 @@ WordBistro.setIndex([{"c":"zh","n":"Mandarin Chinese","nn":"中文","r":"eastasi
 {"c":"sr","n":"Serbian","nn":"Српски","r":"europe","s":"cyrillic","sp":10,"t":"sr-RS","f":"","d":"Pljeskavica","k":"bun:#d99a4e:#8a4b2a:#4e8a3e"},
 {"c":"he","n":"Hebrew","nn":"עברית","r":"mena","s":"hebrew","sp":9,"t":"he-IL","f":"R","d":"Shakshuka","k":"pan:#d9452b:#fbf4e6:#4e8a3e"},
 {"c":"bg","n":"Bulgarian","nn":"Български","r":"europe","s":"cyrillic","sp":8,"t":"bg-BG","f":"","d":"Banitsa","k":"pastry:#e3a857:#fbf4e6:#a0682d"},
-{"c":"sq","n":"Albanian","nn":"Shqip","r":"europe","s":"latin","sp":7.5,"t":"sq-AL","f":"","d":"Byrek","k":"pie:#e3a857:#4e8a3e:#fbf4e6"}]);
+{"c":"sq","n":"Albanian","nn":"Shqip","r":"europe","s":"latin","sp":7.5,"t":"sq-AL","f":"","d":"Byrek","k":"pie:#e3a857:#4e8a3e:#fbf4e6"},
+{"c":"da","n":"Danish","nn":"Dansk","r":"europe","s":"latin","sp":6,"t":"da-DK","f":"","d":"Smørrebrød","k":"bun:#6b3f1f:#f28c6b:#4e8a3e"},
+{"c":"fi","n":"Finnish","nn":"Suomi","r":"europe","s":"latin","sp":6,"t":"fi-FI","f":"","d":"Karelian pie","k":"pastry:#c98a4b:#fbf4e6:#f2d04a"},
+{"c":"hr","n":"Croatian","nn":"Hrvatski","r":"europe","s":"latin","sp":6,"t":"hr-HR","f":"","d":"Štrukli","k":"pastry:#f6eedd:#e3a857:#fbf4e6"},
+{"c":"no","n":"Norwegian","nn":"Norsk","r":"europe","s":"latin","sp":5,"t":"nb-NO","f":"","d":"Salmon","k":"fish:#f28c6b:#fbf4e6:#4e8a3e"},
+{"c":"sk","n":"Slovak","nn":"Slovenčina","r":"europe","s":"latin","sp":5,"t":"sk-SK","f":"","d":"Bryndzové halušky","k":"bowl:#f6eedd:#a0522d:#4e8a3e"}]);
