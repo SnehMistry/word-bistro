@@ -158,7 +158,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 147 | Venda | Tshivenḓa | Sub-Saharan Africa | Latin | 1.3M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Venda%20language) (≈) |
 | 148 | Estonian | Eesti | Europe | Latin | 1.2M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Estonian%20language) (≈) |
 | 149 | Sardinian | Sardu | Europe | Latin | 1M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sardinian%20language) (≈) |
-| 150 | K'iche' | K'iche' | Americas | Latin | 1M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=K'iche'%20language) (≈) |
+| 150 | K'iche' | K'iche' | Americas | Latin | 1M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=K'iche'%20language) (≈) |
 | 151 | Tetum | Tetun | Southeast Asia & Pacific | Latin | 1M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Tetum%20language) (≈) |
 | 152 | Esperanto | Esperanto | Classical & Constructed | Latin | 1M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Esperanto%20language) (≈) |
 | 153 | Romani | Romani čhib | Europe | Latin | 900k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Romani%20language) (≈) |
@@ -171,7 +171,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 160 | Samoan | Gagana Sāmoa | Southeast Asia & Pacific | Latin | 500k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Samoan%20language) (≈) |
 | 161 | West Frisian | Frysk | Europe | Latin | 500k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=West%20Frisian%20language) (≈) |
 | 162 | Occitan | Occitan | Europe | Latin | 500k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Occitan%20language) (≈) |
-| 163 | Okinawan | ウチナーグチ | East & Central Asia | Japanese kana & kanji | 500k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Okinawan%20language) (≈) |
+| 163 | Okinawan | ウチナーグチ | East & Central Asia | Japanese kana & kanji | 500k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Okinawan%20language) (≈) |
 | 164 | Icelandic | Íslenska | Europe | Latin | 400k | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Icelandic%20language) (≈) |
 | 165 | Asturian | Asturianu | Europe | Latin | 350k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Asturian%20language) (≈) |
 | 166 | Papiamento | Papiamentu | Americas | Latin | 300k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Papiamento%20language) (≈) |
@@ -187,7 +187,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 176 | Faroese | Føroyskt | Europe | Latin | 70k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Faroese%20language) (≈) |
 | 177 | Romansh | Rumantsch | Europe | Latin | 60k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Romansh%20language) (≈) |
 | 178 | Chamorro | Finu' Chamoru | Southeast Asia & Pacific | Latin | 60k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Chamorro%20language) (≈) |
-| 179 | Greenlandic | Kalaallisut | Americas | Latin | 60k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Greenlandic%20language) (≈) |
+| 179 | Greenlandic | Kalaallisut | Americas | Latin | 60k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Greenlandic%20language) (≈) |
 | 180 | Scottish Gaelic | Gàidhlig | Europe | Latin | 60k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Scottish%20Gaelic%20language) (≈) |
 | 181 | Ojibwe | Anishinaabemowin | Americas | Latin | 50k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ojibwe%20language) (≈) |
 | 182 | Inuktitut | ᐃᓄᒃᑎᑐᑦ | Americas | Canadian syllabics | 40k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Inuktitut%20language) (≈) |
@@ -195,13 +195,13 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 184 | Northern Sámi | Davvisámegiella | Europe | Latin | 25k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Northern%20S%C3%A1mi%20language) (≈) |
 | 185 | Hawaiian | ʻŌlelo Hawaiʻi | Southeast Asia & Pacific | Latin | 20k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Hawaiian%20language) (≈) |
 | 186 | Upper Sorbian | Hornjoserbšćina | Europe | Latin | 13k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Upper%20Sorbian%20language) (≈) |
-| 187 | Choctaw | Chahta | Americas | Latin | 10k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Choctaw%20language) (≈) |
+| 187 | Choctaw | Chahta | Americas | Latin | 10k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Choctaw%20language) (≈) |
 | 188 | Toki Pona | toki pona | Classical & Constructed | Latin | 5k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Toki%20Pona%20language) (≈) |
 | 189 | Cornish | Kernewek | Europe | Latin | 3k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Cornish%20language) (≈) |
 | 190 | Cherokee | ᏣᎳᎩ | Americas | Cherokee syllabary | 2k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Cherokee%20language) (≈) |
 | 191 | Lakota | Lakȟótiyapi | Americas | Latin | 2k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lakota%20language) (≈) |
 | 192 | Manx | Gaelg | Europe | Latin | 2k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Manx%20language) (≈) |
-| 193 | Ainu | アイヌ・イタㇰ | East & Central Asia | Japanese kana & kanji | 1k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ainu%20language) (≈) |
+| 193 | Ainu | アイヌ・イタㇰ | East & Central Asia | Japanese kana & kanji | 1k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ainu%20language) (≈) |
 | 194 | Interlingua | Interlingua | Classical & Constructed | Latin | 1k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Interlingua%20language) (≈) |
 | 195 | Lojban | la .lojban. | Classical & Constructed | Latin | 1k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lojban%20language) (≈) |
 | 196 | Latin | Latina | Classical & Constructed | Latin | no native speakers | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Latin%20language) (≈) |

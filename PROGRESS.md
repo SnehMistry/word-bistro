@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**195 / 200 languages live** (10 Full Menu + 185 of 190 Tasting Menu).
+**200 / 200 languages live** (10 Full Menu + 190 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -230,7 +230,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `lv` | Latvian | Latin | ✅ live |
 | `nd` | Northern Ndebele 🧪 | Latin | ✅ live |
 
-### Batch 14 ⏳
+### Batch 14 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -243,7 +243,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ve` | Venda 🧪 | Latin | ✅ live |
 | `et` | Estonian | Latin | ✅ live |
 | `sc` | Sardinian 🧪 | Latin | ✅ live |
-| `quc` | K'iche' 🧪 | Latin | ⏳ to do |
+| `quc` | K'iche' 🧪 | Latin | ✅ live |
 
 ### Batch 15 ✅
 
@@ -260,13 +260,13 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `mt` | Maltese 🧪 | Latin | ✅ live |
 | `sm` | Samoan 🧪 | Latin | ✅ live |
 
-### Batch 16 ⏳
+### Batch 16 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
 | `fy` | West Frisian 🧪 | Latin | ✅ live |
 | `oc` | Occitan 🧪 | Latin | ✅ live |
-| `ryu` | Okinawan 🧪 | Japanese kana & kanji | ⏳ to do |
+| `ryu` | Okinawan 🧪 | Japanese kana & kanji | ✅ live |
 | `is` | Icelandic | Latin | ✅ live |
 | `ast` | Asturian 🧪 | Latin | ✅ live |
 | `pap` | Papiamento 🧪 | Latin | ✅ live |
@@ -275,7 +275,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `bi` | Bislama 🧪 | Latin | ✅ live |
 | `mi` | Māori | Latin | ✅ live |
 
-### Batch 17 ⏳
+### Batch 17 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -287,10 +287,10 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `fo` | Faroese 🧪 | Latin | ✅ live |
 | `rm` | Romansh 🧪 | Latin | ✅ live |
 | `ch` | Chamorro 🧪 | Latin | ✅ live |
-| `kl` | Greenlandic 🧪 | Latin | ⏳ to do |
+| `kl` | Greenlandic 🧪 | Latin | ✅ live |
 | `gd` | Scottish Gaelic 🧪 | Latin | ✅ live |
 
-### Batch 18 ⏳
+### Batch 18 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -300,18 +300,18 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `se` | Northern Sámi 🧪 | Latin | ✅ live |
 | `haw` | Hawaiian 🧪 | Latin | ✅ live |
 | `hsb` | Upper Sorbian 🧪 | Latin | ✅ live |
-| `cho` | Choctaw 🧪 | Latin | ⏳ to do |
+| `cho` | Choctaw 🧪 | Latin | ✅ live |
 | `tok` | Toki Pona 🧪 | Latin | ✅ live |
 | `kw` | Cornish 🧪 | Latin | ✅ live |
 | `chr` | Cherokee 🧪 | Cherokee syllabary | ✅ live |
 
-### Batch 19 ⏳
+### Batch 19 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
 | `lkt` | Lakota 🧪 | Latin | ✅ live |
 | `gv` | Manx 🧪 | Latin | ✅ live |
-| `ain` | Ainu 🧪 | Japanese kana & kanji | ⏳ to do |
+| `ain` | Ainu 🧪 | Japanese kana & kanji | ✅ live |
 | `ia` | Interlingua 🧪 | Latin | ✅ live |
 | `jbo` | Lojban 🧪 | Latin | ✅ live |
 | `la` | Latin 🧪 | Latin | ✅ live |
