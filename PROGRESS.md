@@ -26,6 +26,9 @@ git add -A && git commit -m "Batch N: ..." && git push
 - Languages with fewer resources, plus every Tasting Menu language not reviewed by a native speaker, are flagged 🧪 **Beta**. Big national languages written with high confidence are not flagged, but they still carry the general "not yet checked by a native speaker" note in their data file.
 - Batches are written by at most 2 helper agents (5 languages each). Every file is then reviewed by hand and validated before commit.
 
+## Swaps (accuracy rule: if a language can't be written confidently, pick another)
+- **Aymara → Dholuo (Luo)** and **Mapudungun → Fula (Fulfulde)**. Aymara and Mapudungun were left out because the core phrases couldn't be written with confidence. Fula (about 37M speakers) was the biggest gap in the list.
+
 ## Batches (Tasting Menu, most-spoken first)
 
 
@@ -74,7 +77,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `my` | Burmese 🧪 | Myanmar | ✅ live |
 | `pl` | Polish | Latin | ✅ live |
 
-### Batch 4 ✅
+### Batch 4 ⏳
 
 | Code | Language | Script | Status |
 |---|---|---|---|
@@ -83,16 +86,17 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `su` | Sundanese 🧪 | Latin | ✅ live |
 | `uk` | Ukrainian | Cyrillic | ✅ live |
 | `ml` | Malayalam | Malayalam | ✅ live |
+| `ff` | Fula 🧪 | Latin | ⏳ to do |
 | `uz` | Uzbek | Latin | ✅ live |
 | `mai` | Maithili 🧪 | Devanagari | ✅ live |
 | `sd` | Sindhi 🧪 | Arabic | ✅ live |
 | `ne` | Nepali | Devanagari | ✅ live |
-| `ig` | Igbo 🧪 | Latin | ✅ live |
 
 ### Batch 5 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
+| `ig` | Igbo 🧪 | Latin | ✅ live |
 | `ary` | Moroccan Arabic 🧪 | Arabic | ✅ live |
 | `lo` | Lao 🧪 | Lao | ✅ live |
 | `ceb` | Cebuano 🧪 | Latin | ✅ live |
@@ -102,12 +106,12 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `as` | Assamese 🧪 | Bengali–Assamese | ✅ live |
 | `mg` | Malagasy 🧪 | Latin | ✅ live |
 | `az` | Azerbaijani | Latin | ✅ live |
-| `so` | Somali 🧪 | Latin | ✅ live |
 
 ### Batch 6 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
+| `so` | Somali 🧪 | Latin | ✅ live |
 | `wo` | Wolof 🧪 | Latin | ✅ live |
 | `ak` | Twi (Akan) 🧪 | Latin | ✅ live |
 | `xh` | Xhosa 🧪 | Latin | ✅ live |
@@ -117,12 +121,12 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `kk` | Kazakh | Cyrillic | ✅ live |
 | `ku` | Kurdish (Kurmanji) 🧪 | Latin | ✅ live |
 | `bm` | Bambara 🧪 | Latin | ✅ live |
-| `rw` | Kinyarwanda 🧪 | Latin | ✅ live |
 
 ### Batch 7 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
+| `rw` | Kinyarwanda 🧪 | Latin | ✅ live |
 | `ny` | Chichewa 🧪 | Latin | ✅ live |
 | `sn` | Shona 🧪 | Latin | ✅ live |
 | `st` | Sesotho 🧪 | Latin | ✅ live |
@@ -132,12 +136,12 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `sv` | Swedish | Latin | ✅ live |
 | `ht` | Haitian Creole 🧪 | Latin | ✅ live |
 | `nan` | Taiwanese Hokkien 🧪 | Chinese (Traditional) | ✅ live |
-| `rn` | Kirundi 🧪 | Latin | ✅ live |
 
 ### Batch 8 ✅
 
 | Code | Language | Script | Status |
 |---|---|---|---|
+| `rn` | Kirundi 🧪 | Latin | ✅ live |
 | `cs` | Czech | Latin | ✅ live |
 | `lg` | Luganda 🧪 | Latin | ✅ live |
 | `ilo` | Ilocano 🧪 | Latin | ✅ live |
@@ -147,12 +151,12 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `sr` | Serbian | Cyrillic | ✅ live |
 | `hil` | Hiligaynon 🧪 | Latin | ✅ live |
 | `tg` | Tajik 🧪 | Cyrillic | ✅ live |
-| `he` | Hebrew | Hebrew | ✅ live |
 
 ### Batch 9 ⏳
 
 | Code | Language | Script | Status |
 |---|---|---|---|
+| `he` | Hebrew | Hebrew | ✅ live |
 | `qu` | Quechua 🧪 | Latin | ✅ live |
 | `bg` | Bulgarian | Cyrillic | ✅ live |
 | `kri` | Krio 🧪 | Latin | ✅ live |
@@ -162,12 +166,12 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `kab` | Kabyle 🧪 | Latin | ⏳ to do |
 | `ee` | Ewe 🧪 | Latin | ✅ live |
 | `tk` | Turkmen 🧪 | Latin | ✅ live |
-| `kg` | Kikongo 🧪 | Latin | ⏳ to do |
 
 ### Batch 10 ⏳
 
 | Code | Language | Script | Status |
 |---|---|---|---|
+| `kg` | Kikongo 🧪 | Latin | ⏳ to do |
 | `gn` | Guarani 🧪 | Latin | ✅ live |
 | `da` | Danish | Latin | ✅ live |
 | `fi` | Finnish | Latin | ✅ live |
@@ -177,27 +181,28 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `ckb` | Kurdish (Sorani) 🧪 | Arabic | ⏳ to do |
 | `nso` | Northern Sotho 🧪 | Latin | ✅ live |
 | `be` | Belarusian 🧪 | Cyrillic | ✅ live |
-| `no` | Norwegian | Latin | ✅ live |
 
 ### Batch 11 ⏳
 
 | Code | Language | Script | Status |
 |---|---|---|---|
+| `no` | Norwegian | Latin | ✅ live |
 | `sk` | Slovak | Latin | ✅ live |
 | `ky` | Kyrgyz 🧪 | Cyrillic | ✅ live |
 | `tt` | Tatar 🧪 | Cyrillic | ✅ live |
 | `gsw` | Swiss German 🧪 | Latin | ✅ live |
+| `luo` | Dholuo 🧪 | Latin | ⏳ to do |
 | `tzm` | Tamazight 🧪 | Tifinagh | ⏳ to do |
 | `scn` | Sicilian 🧪 | Latin | ✅ live |
 | `tpi` | Tok Pisin 🧪 | Latin | ✅ live |
 | `ka` | Georgian | Georgian | ✅ live |
-| `ts` | Tsonga 🧪 | Latin | ✅ live |
-| `hmn` | Hmong 🧪 | Latin | ⏳ to do |
 
 ### Batch 12 ⏳
 
 | Code | Language | Script | Status |
 |---|---|---|---|
+| `ts` | Tsonga 🧪 | Latin | ✅ live |
+| `hmn` | Hmong 🧪 | Latin | ⏳ to do |
 | `bem` | Bemba 🧪 | Latin | ⏳ to do |
 | `war` | Waray 🧪 | Latin | ✅ live |
 | `ban` | Balinese 🧪 | Latin | ⏳ to do |
@@ -206,28 +211,27 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `bik` | Central Bikol 🧪 | Latin | ⏳ to do |
 | `sl` | Slovenian | Latin | ✅ live |
 | `bs` | Bosnian | Latin | ✅ live |
-| `ss` | Swati 🧪 | Latin | ⏳ to do |
-| `gl` | Galician | Latin | ✅ live |
 
 ### Batch 13 ⏳
 
 | Code | Language | Script | Status |
 |---|---|---|---|
+| `ss` | Swati 🧪 | Latin | ⏳ to do |
+| `gl` | Galician | Latin | ✅ live |
 | `pam` | Kapampangan 🧪 | Latin | ⏳ to do |
 | `kok` | Konkani 🧪 | Devanagari | ⏳ to do |
 | `mk` | Macedonian | Cyrillic | ✅ live |
 | `lv` | Latvian | Latin | ✅ live |
-| `ay` | Aymara 🧪 | Latin | ⏳ to do |
 | `nd` | Northern Ndebele 🧪 | Latin | ✅ live |
 | `nds` | Low German 🧪 | Latin | ✅ live |
 | `ga` | Irish | Latin | ✅ live |
 | `nah` | Nahuatl 🧪 | Latin | ✅ live |
-| `ce` | Chechen 🧪 | Cyrillic | ⏳ to do |
 
 ### Batch 14 ⏳
 
 | Code | Language | Script | Status |
 |---|---|---|---|
+| `ce` | Chechen 🧪 | Cyrillic | ⏳ to do |
 | `yi` | Yiddish 🧪 | Hebrew | ✅ live |
 | `sco` | Scots 🧪 | Latin | ✅ live |
 | `ve` | Venda 🧪 | Latin | ⏳ to do |
@@ -237,12 +241,12 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `tet` | Tetum 🧪 | Latin | ⏳ to do |
 | `eo` | Esperanto | Latin | ✅ live |
 | `rom` | Romani 🧪 | Latin | ⏳ to do |
-| `cy` | Welsh | Latin | ✅ live |
 
 ### Batch 15 ⏳
 
 | Code | Language | Script | Status |
 |---|---|---|---|
+| `cy` | Welsh | Latin | ✅ live |
 | `eu` | Basque | Latin | ✅ live |
 | `yua` | Yucatec Maya 🧪 | Latin | ✅ live |
 | `lb` | Luxembourgish 🧪 | Latin | ✅ live |
@@ -252,15 +256,14 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `fy` | West Frisian 🧪 | Latin | ✅ live |
 | `oc` | Occitan 🧪 | Latin | ✅ live |
 | `ryu` | Okinawan 🧪 | Japanese kana & kanji | ⏳ to do |
-| `is` | Icelandic | Latin | ✅ live |
 
 ### Batch 16 ⏳
 
 | Code | Language | Script | Status |
 |---|---|---|---|
+| `is` | Icelandic | Latin | ✅ live |
 | `ast` | Asturian 🧪 | Latin | ✅ live |
 | `pap` | Papiamento 🧪 | Latin | ✅ live |
-| `arn` | Mapudungun 🧪 | Latin | ⏳ to do |
 | `to` | Tongan 🧪 | Latin | ⏳ to do |
 | `br` | Breton 🧪 | Latin | ✅ live |
 | `bi` | Bislama 🧪 | Latin | ✅ live |

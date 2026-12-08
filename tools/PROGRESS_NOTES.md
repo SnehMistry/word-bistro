@@ -12,3 +12,6 @@
 - The "East Asia" section is called **East & Central Asia** so Kazakh, Uzbek, Mongolian, Tibetan and similar languages have a home. Armenian and Georgian are in Europe.
 - Languages with fewer resources, plus every Tasting Menu language not reviewed by a native speaker, are flagged 🧪 **Beta**. Big national languages written with high confidence are not flagged, but they still carry the general "not yet checked by a native speaker" note in their data file.
 - Batches are written by at most 2 helper agents (5 languages each). Every file is then reviewed by hand and validated before commit.
+
+## Swaps (accuracy rule: if a language can't be written confidently, pick another)
+- **Aymara → Dholuo (Luo)** and **Mapudungun → Fula (Fulfulde)**. Aymara and Mapudungun were left out because the core phrases couldn't be written with confidence. Fula (about 37M speakers) was the biggest gap in the list.
