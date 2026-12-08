@@ -1,0 +1,18 @@
+# Build output / archives
+*.zip
+
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Temp, test and tool files
+node_modules/
+*.log
+*.tmp
+tmp/
+temp/
+test-results/
+screenshots/
+*.png.tmp
+.claude/settings.local.json
+.env
