@@ -79,7 +79,7 @@ const done = tasting.filter(r => r.exists).length;
 let pg = `# Word Bistro: 200 languages progress\n\n` +
   `**${live.length} / ${rows.length} languages live** (${rows.filter(r => r.full).length} Full Menu + ${done} of ${tasting.length} Tasting Menu).\n\n` +
   `To resume, find the first batch below with ⏳ entries, write those files (see \`tools/TASTING_TEMPLATE.md\`), then run:\n` +
-  '```bash\nnode tools/validate.js <codes>   # must report 0 errors\ngit add site/data/<codes>.js node tools/build.js              # regenerates index, LANGUAGES.md, PROGRESS.mdnode tools/build.js              # regenerates index, LANGUAGES.md, PROGRESS.md node tools/build.js --git   # regenerates index, LANGUAGES.md, PROGRESS.md from reviewed files only\nnode tools/test-batch.js <codes> # browser tests (needs a local server, see file header)\ngit add -A && git commit -m "Batch N: ..." && git push\n```\n\n' +
+  '```bash\nnode tools/validate.js <codes>          # must report 0 errors\ngit add site/data/<codes>.js            # stage the reviewed files\nnode tools/build.js --git                # regenerates index, LANGUAGES.md, PROGRESS.md (reviewed files only)\nnode tools/test-batch.js <codes>        # browser tests (needs a local server, see file header)\ngit add -A && git commit -m "Batch N: ..." && git push\n```\n\n' +
   notes + '\n## Batches (Tasting Menu, most-spoken first)\n\n';
 let b = 0;
 tasting.forEach(r => {

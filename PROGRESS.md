@@ -4,9 +4,10 @@
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
-node tools/validate.js <codes>   # must report 0 errors
-git add site/data/<codes>.js node tools/build.js              # regenerates index, LANGUAGES.md, PROGRESS.mdnode tools/build.js              # regenerates index, LANGUAGES.md, PROGRESS.md node tools/build.js --git   # regenerates index, LANGUAGES.md, PROGRESS.md from reviewed files only
-node tools/test-batch.js <codes> # browser tests (needs a local server, see file header)
+node tools/validate.js <codes>          # must report 0 errors
+git add site/data/<codes>.js            # stage the reviewed files
+node tools/build.js --git                # regenerates index, LANGUAGES.md, PROGRESS.md (reviewed files only)
+node tools/test-batch.js <codes>        # browser tests (needs a local server, see file header)
 git add -A && git commit -m "Batch N: ..." && git push
 ```
 
