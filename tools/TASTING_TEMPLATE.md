@@ -7,7 +7,7 @@ Each new language is one file: `site/data/<code>.js`. Menu info (dish, region, c
 - `roman: true` for every non-Latin script (romanisation column added). `roman: false` for Latin-script languages.
 - Romanisation: use the standard, learner-friendly system (e.g. ISO/IAST-lite without special symbols for Indic, common scholarly transliteration for Arabic-script, BGN/PCGN-style for Cyrillic, Hepburn, pinyin, RTGS for Thai). Keep it consistent.
 - Write numbers as **words** in the language's own script (not digits).
-- English meanings must be **unique** within the language. Use `' / '` for alternatives (`'sorry / excuse me'`) and `( )` for notes (`'please (to a man)'`). Text in brackets is shown but ignored when answers are checked.
+- English meanings must be **unique** within the language, including the first meaning before any ` / ` (two entries can share "you" only if a bracket note tells them apart, e.g. `you (polite)` and `you (informal)`). Use `' / '` for alternatives (`'sorry / excuse me'`) and `( )` for notes (`'please (to a man)'`). Text in brackets is shown but ignored when answers are checked.
 - Where a form depends on gender or politeness, use the most neutral/polite common form and note it in brackets.
 - `dir: 'rtl'` for Arabic-script, Hebrew-script and Thaana. Otherwise `'ltr'`.
 - `noSpaces: true` only for scripts written without spaces (Thai, Lao, Khmer, Burmese, Tibetan, Chinese, Japanese). In those languages, put `/` between words in **phrases** (hidden on screen; used for word tiles).

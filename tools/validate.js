@@ -54,8 +54,8 @@ for (const code of codes) {
       else {
         if (r.some(x => typeof x !== 'string' || !x.trim())) E(`${u.id} word ${i}: empty value ${JSON.stringify(r)}`);
         const en = L.roman ? r[2] : r[1];
-        const k = (en || '').toLowerCase();
-        if (seenE[k]) W(`duplicate English meaning "${en}" (makes multiple choice ambiguous)`); seenE[k] = 1;
+        const k = (en || '').split(' / ')[0].trim().toLowerCase();
+        if (seenE[k]) W(`duplicate first English meaning "${k}" (makes quizzes ambiguous; add a (note) to tell them apart)`); seenE[k] = 1;
         if (seenT[r[0]]) W(`duplicate word "${r[0]}"`); seenT[r[0]] = 1;
         if (!full && meta.script !== 'latin' && latinRe.test(r[0])) W(`word "${r[0]}" contains Latin letters but script is ${meta.script}`);
       }
