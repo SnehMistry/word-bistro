@@ -58,7 +58,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 47 | Maithili | मैथिली | South Asia | Devanagari | 34M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Maithili%20language) (≈) |
 | 48 | Sindhi | سنڌي | South Asia | Arabic | 33M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sindhi%20language) (≈) |
 | 49 | Nepali | नेपाली | South Asia | Devanagari | 32M | 🥄 Tasting | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Nepali%20language) (≈) |
-| 50 | Igbo | Asụsụ Igbo | Sub-Saharan Africa | Latin | 31M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Igbo%20language) (≈) |
+| 50 | Igbo | Asụsụ Igbo | Sub-Saharan Africa | Latin | 31M | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Igbo%20language) (≈) |
 | 51 | Moroccan Arabic | الدارجة | Middle East & North Africa | Arabic | 30M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Moroccan%20Arabic%20language) (≈) |
 | 52 | Lao | ລາວ | Southeast Asia & Pacific | Lao | 30M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lao%20language) (≈) |
 | 53 | Cebuano | Binisaya | Southeast Asia & Pacific | Latin | 28M | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Cebuano%20language) (≈) |
