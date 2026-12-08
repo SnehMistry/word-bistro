@@ -155,6 +155,7 @@ WordBistro.setIndex([{"c":"zh","n":"Mandarin Chinese","nn":"中文","r":"eastasi
 {"c":"fo","n":"Faroese","nn":"Føroyskt","r":"europe","s":"latin","sp":0.07,"t":"fo-FO","f":"B","d":"Ræst fish","k":"fish:#c0c8cc:#f6eedd:#4e8a3e"},
 {"c":"rm","n":"Romansh","nn":"Rumantsch","r":"europe","s":"latin","sp":0.06,"t":"rm-CH","f":"B","d":"Capuns","k":"roll:#3f7a32:#f6eedd:#a0522d"},
 {"c":"gd","n":"Scottish Gaelic","nn":"Gàidhlig","r":"europe","s":"latin","sp":0.06,"t":"gd-GB","f":"B","d":"Porridge & oatcakes","k":"cup:#f3e1b8:#a0682d:#7a4b8a"},
+{"c":"sa","n":"Sanskrit","nn":"संस्कृतम्","r":"classical","s":"devanagari","sp":0.03,"t":"hi-IN","f":"B","d":"Kheer","k":"cup:#f6eedd:#e8b04a:#4e8a3e"},
 {"c":"se","n":"Northern Sámi","nn":"Davvisámegiella","r":"europe","s":"latin","sp":0.025,"t":"se-NO","f":"B","d":"Bidos (reindeer stew)","k":"stew:#8a4b2a:#f2b632:#c0392b"},
 {"c":"haw","n":"Hawaiian","nn":"ʻŌlelo Hawaiʻi","r":"sea","s":"latin","sp":0.02,"t":"haw-US","f":"B","d":"Poke bowl","k":"bowl:#f28c6b:#fbf4e6:#4e8a3e"},
 {"c":"hsb","n":"Upper Sorbian","nn":"Hornjoserbšćina","r":"europe","s":"latin","sp":0.013,"t":"hsb-DE","f":"B","d":"Kartoffeln mit Quark","k":"balls:#f2d04a:#f6eedd:#4e8a3e"},
@@ -162,4 +163,9 @@ WordBistro.setIndex([{"c":"zh","n":"Mandarin Chinese","nn":"中文","r":"eastasi
 {"c":"kw","n":"Cornish","nn":"Kernewek","r":"europe","s":"latin","sp":0.003,"t":"en-GB","f":"B","d":"Cornish pasty","k":"pastry:#e3a857:#a0682d:#f6eedd"},
 {"c":"gv","n":"Manx","nn":"Gaelg","r":"europe","s":"latin","sp":0.002,"t":"gv-IM","f":"B","d":"Spuds & herrin","k":"fish:#c0c8cc:#f2d04a:#4e8a3e"},
 {"c":"ia","n":"Interlingua","nn":"Interlingua","r":"classical","s":"latin","sp":0.001,"t":"it-IT","f":"B","d":"Pan e caseo","k":"bun:#e3a857:#f2d04a:#4e8a3e"},
-{"c":"la","n":"Latin","nn":"Latina","r":"classical","s":"latin","sp":0,"t":"it-IT","f":"B","d":"Moretum & panis","k":"bun:#c98a4b:#f6eedd:#4e8a3e"}]);
+{"c":"jbo","n":"Lojban","nn":"la .lojban.","r":"classical","s":"latin","sp":0.001,"t":"","f":"B","d":"Logic loaf","k":"bun:#c98a4b:#7a4b8a:#f2d04a"},
+{"c":"la","n":"Latin","nn":"Latina","r":"classical","s":"latin","sp":0,"t":"it-IT","f":"B","d":"Moretum & panis","k":"bun:#c98a4b:#f6eedd:#4e8a3e"},
+{"c":"grc","n":"Ancient Greek","nn":"Ἑλληνική","r":"classical","s":"greek","sp":0,"t":"el-GR","f":"B","d":"Olives, figs & bread","k":"fruit:#6b7a2b:#7a2b4a:#e3a857"},
+{"c":"pi","n":"Pali","nn":"Pāḷi","r":"classical","s":"latin","sp":0,"t":"","f":"B","d":"Almsbowl rice","k":"rice:#fbf4e6:#e8b04a:#4e8a3e"},
+{"c":"ang","n":"Old English","nn":"Ænglisc","r":"classical","s":"latin","sp":0,"t":"","f":"B","d":"Pottage & bread","k":"stew:#8a6a4b:#e9cf9a:#4e8a3e"},
+{"c":"non","n":"Old Norse","nn":"Dǫnsk tunga","r":"classical","s":"latin","sp":0,"t":"","f":"B","d":"Skyr & flatbrauð","k":"flatbread:#c98a4b:#f6eedd:#7a4b8a"}]);

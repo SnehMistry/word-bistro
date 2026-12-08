@@ -190,7 +190,7 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 179 | Scottish Gaelic | Gàidhlig | Europe | Latin | 60k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Scottish%20Gaelic%20language) (≈) |
 | 180 | Ojibwe | Anishinaabemowin | Americas | Latin | 50k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ojibwe%20language) (≈) |
 | 181 | Inuktitut | ᐃᓄᒃᑎᑐᑦ | Americas | Canadian syllabics | 40k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Inuktitut%20language) (≈) |
-| 182 | Sanskrit | संस्कृतम् | Classical & Constructed | Devanagari | 30k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sanskrit%20language) (≈) |
+| 182 | Sanskrit | संस्कृतम् | Classical & Constructed | Devanagari | 30k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Sanskrit%20language) (≈) |
 | 183 | Northern Sámi | Davvisámegiella | Europe | Latin | 25k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Northern%20S%C3%A1mi%20language) (≈) |
 | 184 | Cook Islands Māori | Te reo Māori Kūki ʻĀirani | Southeast Asia & Pacific | Latin | 20k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Cook%20Islands%20M%C4%81ori%20language) (≈) |
 | 185 | Hawaiian | ʻŌlelo Hawaiʻi | Southeast Asia & Pacific | Latin | 20k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Hawaiian%20language) (≈) |
@@ -203,9 +203,9 @@ Ordered by approximate **total speakers** (first + second language), most-spoken
 | 192 | Manx | Gaelg | Europe | Latin | 2k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Manx%20language) (≈) |
 | 193 | Ainu | アイヌ・イタㇰ | East & Central Asia | Japanese kana & kanji | 1k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ainu%20language) (≈) |
 | 194 | Interlingua | Interlingua | Classical & Constructed | Latin | 1k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Interlingua%20language) (≈) |
-| 195 | Lojban | la .lojban. | Classical & Constructed | Latin | 1k | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lojban%20language) (≈) |
+| 195 | Lojban | la .lojban. | Classical & Constructed | Latin | 1k | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Lojban%20language) (≈) |
 | 196 | Latin | Latina | Classical & Constructed | Latin | no native speakers | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Latin%20language) (≈) |
-| 197 | Ancient Greek | Ἑλληνική | Classical & Constructed | Greek | no native speakers | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ancient%20Greek%20language) (≈) |
-| 198 | Pali | Pāḷi | Classical & Constructed | Latin | no native speakers | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Pali%20language) (≈) |
-| 199 | Old English | Ænglisc | Classical & Constructed | Latin | no native speakers | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Old%20English%20language) (≈) |
-| 200 | Old Norse | Dǫnsk tunga | Classical & Constructed | Latin | no native speakers | 🥄 Tasting 🧪 | ⏳ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Old%20Norse%20language) (≈) |
+| 197 | Ancient Greek | Ἑλληνική | Classical & Constructed | Greek | no native speakers | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Ancient%20Greek%20language) (≈) |
+| 198 | Pali | Pāḷi | Classical & Constructed | Latin | no native speakers | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Pali%20language) (≈) |
+| 199 | Old English | Ænglisc | Classical & Constructed | Latin | no native speakers | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Old%20English%20language) (≈) |
+| 200 | Old Norse | Dǫnsk tunga | Classical & Constructed | Latin | no native speakers | 🥄 Tasting 🧪 | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Special:Search?search=Old%20Norse%20language) (≈) |

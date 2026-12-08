@@ -1,6 +1,6 @@
 # Word Bistro: 200 languages progress
 
-**163 / 200 languages live** (10 Full Menu + 153 of 190 Tasting Menu).
+**169 / 200 languages live** (10 Full Menu + 159 of 190 Tasting Menu).
 
 To resume, find the first batch below with ⏳ entries, write those files (see `tools/TASTING_TEMPLATE.md`), then run:
 ```bash
@@ -292,7 +292,7 @@ git add -A && git commit -m "Batch N: ..." && git push
 | Code | Language | Script | Status |
 |---|---|---|---|
 | `iu` | Inuktitut 🧪 | Canadian syllabics | ⏳ to do |
-| `sa` | Sanskrit 🧪 | Devanagari | ⏳ to do |
+| `sa` | Sanskrit 🧪 | Devanagari | ✅ live |
 | `se` | Northern Sámi 🧪 | Latin | ✅ live |
 | `rar` | Cook Islands Māori 🧪 | Latin | ⏳ to do |
 | `haw` | Hawaiian 🧪 | Latin | ✅ live |
@@ -310,12 +310,12 @@ git add -A && git commit -m "Batch N: ..." && git push
 | `gv` | Manx 🧪 | Latin | ✅ live |
 | `ain` | Ainu 🧪 | Japanese kana & kanji | ⏳ to do |
 | `ia` | Interlingua 🧪 | Latin | ✅ live |
-| `jbo` | Lojban 🧪 | Latin | ⏳ to do |
+| `jbo` | Lojban 🧪 | Latin | ✅ live |
 | `la` | Latin 🧪 | Latin | ✅ live |
-| `grc` | Ancient Greek 🧪 | Greek | ⏳ to do |
-| `pi` | Pali 🧪 | Latin | ⏳ to do |
-| `ang` | Old English 🧪 | Latin | ⏳ to do |
-| `non` | Old Norse 🧪 | Latin | ⏳ to do |
+| `grc` | Ancient Greek 🧪 | Greek | ✅ live |
+| `pi` | Pali 🧪 | Latin | ✅ live |
+| `ang` | Old English 🧪 | Latin | ✅ live |
+| `non` | Old Norse 🧪 | Latin | ✅ live |
 
 ## Full Menu (done)
 
